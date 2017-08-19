@@ -14,4 +14,7 @@
 
 # 2. Projeto
 <p align = "justify"> O projeto Sistema de Gerênciamento de Infraestrutura -
- Operativo (SiGI-OP) consiste em criar um website com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga. E também automatizar as atividades que são realizadas atualmente, na qual todo o gerenciamento da rede é feito por planilhas eletrônicas, dificultando o reuso desses dados em outros sistemas de informação. Com esse projeto web, a equipe GigaCandanga conseguirá realizar diversas atividades que vai desde a realização de cadastramentos, exclusões, leitura dos itens que fazem parte do seu escopo, até a visualização de toda sua rede.
+ Operativo (SiGI-OP) consiste em criar um website com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga. Com esse projeto web, a equipe GigaCandanga conseguirá realizar diversas atividades que vai desde a realização de cadastramentos, exclusões, leitura dos itens que fazem parte do seu escopo, até a visualização de toda sua rede.
+
+# 3. Justificativa
+<p align = "justify"> Atualmente, o gerenciamento dos dados em relação a estrutura da rede GigaCandanga é feito por meio de planilhas eletrônicas, na qual dificulta a integração e reuso desses dados em outros sistemas de informação
