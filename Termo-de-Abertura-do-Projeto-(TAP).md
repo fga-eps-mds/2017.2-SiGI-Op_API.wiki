@@ -9,4 +9,9 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 
 # 1. Introdução
-<p align = "justify"> O TAP visa autorizar formalmente o início do projeto **XXX**. Esse documento possibilita o gerente de projeto utilizar os recursos organizacionais que foram planejados para as atividades do projeto, contendo informações resumidas porém o suficiente para aprovação ou não do projeto. Algumas dessas informações constará o estudo de riscos, objetivos e justificativa do projeto, custos e entre outras.
+<p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
+ Operativo (SiGI-OP). Esse documento possibilita o gerente de projeto utilizar os recursos organizacionais que foram planejados para as atividades do projeto, contendo informações resumidas porém o suficiente para aprovação ou não do projeto. Algumas dessas informações constará o estudo de riscos, objetivos e justificativa do projeto, custos e entre outras.
+
+# 2. Projeto
+<p align = "justify"> O projeto Sistema de Gerênciamento de Infraestrutura -
+ Operativo (SiGI-OP) consiste em criar um website com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga. E também automatizar as atividades que são realizadas atualmente, na qual todo o gerenciamento da rede é feito por planilhas eletrônicas, dificultando o reuso desses dados em outros sistemas de informação. Com esse projeto web, a equipe GigaCandanga conseguirá realizar diversas atividades que vai desde a realização de cadastramentos, exclusões, leitura dos itens que fazem parte do seu escopo, até a visualização de toda sua rede.
