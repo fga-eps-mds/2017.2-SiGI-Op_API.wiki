@@ -10,7 +10,12 @@
 
 * [Especificação Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Especificação-Casos-Uso)
 
+* [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Especificação-Casos-De-Teste)
+
+* [Relatório de Execução dos Testes](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Relatorio-de-Execucao-dos-Casos-de--Teste)
+
 ----
+
 **GPP**
 
 * [Termo de Abertura do Projeto]()
