@@ -2,10 +2,6 @@
 
 ----
 
-[Glossário]()
-
-----
-
 **MDS**
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Documento-de-Visao)
@@ -47,6 +43,8 @@
 * [Cronograma]()
 
 * [Folha de Estilo]()
+
+* [Glossário]()
 
 ----
 
