@@ -12,44 +12,42 @@
 
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Especificação-Casos-De-Teste)
 
-* [Relatório de Execução dos Testes](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Relatorio-de-Execucao-dos-Casos-de--Teste)
+* [Relatório de Execução dos Testes](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Relatorio-de-Execucao-dos-Casos-de-Teste)
 
 ----
 
 **GPP**
 
-* [Termo de Abertura do Projeto]()
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto)
 
-* [Plano de Gerenciamento do Projeto]()
+* [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Projeto)
 
-* [Plano de Gerenciamento do Escopo]()
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Escopo)
 
-* [Plano de Gerenciamento do Tempo]()
+* [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo)
 
-* [Plano de Gerenciamento de Riscos]()
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-* [Plano de Gerenciamento de Custos]()
+* [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Custos)
 
-* [Plano de Gerenciamento de Qualidade]()
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
-* [Plano de Gerenciamento de Recursos Humanos]()
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
-* [Plano de Gerenciamento de Configuração]()
+* [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Configuração)
 
-* [Plano de Gerenciamento de Integração]()
+* [Plano de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Integração)
 
-* [Plano de Gerenciamento de Integração]()
-
-* [Plano de Gerenciamento de Partes Interessadas]()
+* [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 ----
 
 **Organização da equipe**
 
-* [Cronograma]()
+* [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Cronograma)
 
-* [Folha de Estilo]()
+* [Folha de Estilo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Folha-de-Estilo)
 
-* [Glossário]()
+* [Glossário](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Glossário)
 
 ----
 
