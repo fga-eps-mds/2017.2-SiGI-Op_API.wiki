@@ -2,9 +2,9 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-19/08/2017 | 0.1      | Inicio do TAP | Harrison Pedro
+19/08/2017 | 0.1      | Início do documento | Harrison Pedro
 
 ## Sumario
 
 # 1. Introdução
-<p align = "justify"> O TAP visa autorizar formalmente o início do projeto **XXX**. Esse documento possibilita o gerente de projeto utilizar os recursos organizacionais que foram planejados para as atividades do projeto.
+<p align = "justify"> O TAP visa autorizar formalmente o início do projeto **XXX**. Esse documento possibilita o gerente de projeto utilizar os recursos organizacionais que foram planejados para as atividades do projeto, contendo informações resumidas porém o suficiente para aprovação ou não do projeto. Algumas dessas informações será o estudo de riscos, objetivos e justificativa do projeto, custos e entre outras.
