@@ -18,7 +18,7 @@
 
 **GPP**
 
-* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto)
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP))
 
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Projeto)
 
