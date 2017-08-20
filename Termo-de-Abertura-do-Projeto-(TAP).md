@@ -12,6 +12,9 @@
 2. [Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-projeto)
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
 4. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
+5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
+6. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
+7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-riscos-de-alto-nível)
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
@@ -27,5 +30,22 @@
 
 # 4. Objetivo do Projeto
 <p align = "justify"> O objetivo do projeto é criar uma aplicação web com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga e informar de forma automatizada o que é afetado na rede, com entrega final até o dia 08/12/2017. Como critério o sistema deverá atender os requisitos levantados e o sistema estar 90% testado.
+
+# 5. Produto do Projeto
+TODO -> Levantar Escopo, Requisitos mais prioritários
+
+# 6. Restrições
+
+- O projeto deve ser construído utilizando tecnologia Python junto à Django Web;
+- O projeto deve ser realizado apenas por membros das disciplinas de MDS e GPP;
+- O projeto deve ser realizado durante o período de 4 meses;
+
+# 7. Riscos de alto nível
+
+**Nível** | **Descrição** | **Plano de Ação** 
+----------|-------------------|-------------------|
+Alto      |Quantidade de membros que pode dificultar uma comunicação/gerência eficaz | Sempre manter um bom relacionamento entre os membros junto a reuniões semanais
+Alto      |Falta de conhecimento da tecnologia escolhida da maioria dos membros | Realizar dojos e treinamentos semanais sobre a tecnologia escolhida e sempre estar disponível para sanar dúvidas
+Alto      |Problema com os equipamentos necessários | Emprestar um notebook secundário em horas marcadas para que o membro que possui o equipamento defeituoso não fique todo o tempo sem desenvolver.
 
 
