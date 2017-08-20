@@ -13,7 +13,8 @@
 O objetivo desse documento é planejar o tempo dedicado para as atividades que serão executadas pelos integrantes do time, tais como treinamentos, produção de documentos, reuniões com o cliente e com a equipe, ao decorrer da disciplina
 
 # 2. Processo de Gerenciamento de Tempo
-
+## 2.1 Planejar o Gerenciamento do Cronograma
+O gerenciamento do cronograma nada mais é do que estabelecer as diretrizes e documentos necessários para gerenciar as etapas de desenvolvimento do cronograma do projeto. Esta atividade é de extrema importância pois sem ela não a uma forma de gerenciamento do cronograma estabelecida entre os integrantes da equipe, o que impossibilita que atividades sejam futuramente remanejadas, caso necessário, com segurança.
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
 
