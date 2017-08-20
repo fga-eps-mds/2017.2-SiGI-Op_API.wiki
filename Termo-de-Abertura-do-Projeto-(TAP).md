@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 19/08/2017 | 0.1      | Início do documento e Introdução | Harrison Pedro
 19/08/2017 | 0.2      | Projeto e Justificativa | Harrison Pedro
+19/08/2017 | 0.3      | Revisão dos tópicos Introdução, Projeto e Justificativa | Mateus Andrade
 
 ## Sumario
 
@@ -17,8 +18,11 @@
 
 # 2. Projeto
 <p align = "justify"> O projeto Sistema de Gerênciamento de Infraestrutura -
- Operativo (SiGI-OP) consiste em criar um website com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga. Com esse projeto web, a equipe GigaCandanga conseguirá realizar diversas atividades que vai desde a realização de cadastramentos, exclusões, leitura dos itens que fazem parte do seu escopo, até a visualização de toda sua rede.
+ Operativo (SiGI-OP) consiste em criar um website com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga e informar de forma automatizada o que é afetado na rede. Com esse projeto web, a equipe GigaCandanga conseguirá realizar diversas atividades que vai desde a realização de cadastramentos, exclusões, leitura dos itens que fazem parte do seu escopo, até a visualização de toda sua rede.
 
 # 3. Justificativa
 <p align = "justify"> A rede chamada de Rede comunitária de Ensino e Pesquisa do Distrito Federal (Redecomep-DF), também conhecida como GigaCandanga, foi um dos projetos implantados pelo Ministério da Ciência e Tecnologia, que teve como objetivo disponibilizar recursos a implantação de redes de alta capacidade, integrando instituições de pesquisa e de ensino superior.  
-<p align = "justify"> Atualmente, o gerenciamento dos dados em relação a estrutura da rede GigaCandanga é feito por meio de planilhas eletrônicas baseados em banco de dados, na qual dificulta a integração e reuso desses dados em outros sistemas de informação.
+<p align = "justify"> Atualmente, o gerenciamento dos dados em relação a estrutura da rede GigaCandanga é feito por meio de planilhas eletrônicas baseados em banco de dados, na qual dificulta a integração e reuso desses dados em outros sistemas de informação. E um outro problema é o que é afetado na rede e o que deverá ser feito fica a cargo da mente do técnico e as planilhas não são muito eficientes, pois contém apenas informação bruta.
+
+# 4. Objetivo do Projeto
+<p align = "justify"> O objetivo do projeto é criar uma aplicação web
