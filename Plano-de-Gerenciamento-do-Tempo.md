@@ -8,7 +8,7 @@
 
 
 # 1. Objetivo
-<p>    O objetivo desse documento é planejar os documentos que serão desenvolvidos ao decorrer da disciplina</p>
+<p>    O objetivo desse documento é planejar o tempo dedicado para as atividades que serão executadas pelos integrantes do time, tais como treinamentos, produção de documentos, reuniões com o cliente e com a equipe, ao decorrer da disciplina</p>
 
 # 2. Processo de Gerenciamento de Tempo
 
