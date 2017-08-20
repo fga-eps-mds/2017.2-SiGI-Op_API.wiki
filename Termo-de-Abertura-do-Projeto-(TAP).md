@@ -6,6 +6,7 @@
 19/08/2017 | 0.2      | Projeto e Justificativa | Harrison Pedro
 19/08/2017 | 0.3      | Revisão dos tópicos Introdução, Projeto e Justificativa | Mateus Andrade
 20/08/2017 | 0.4      | Objetivo do projeto, restrições e riscos | Harrison Pedro
+20/08/2017 | 0.5      | Resumo do cronograma e marcos | Mateus Andrade
 
 ## Sumario
 
@@ -16,6 +17,7 @@
 5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
 7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-de-alto-nível)
+8. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-do-cronograma-e-marcos)
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
@@ -49,5 +51,10 @@ Alto      |Quantidade de membros que pode dificultar uma comunicação/gerência
 Alto      |Falta de conhecimento da tecnologia escolhida da maioria dos membros | Realizar dojos e treinamentos semanais sobre a tecnologia escolhida e sempre estar disponível para sanar dúvidas
 Alto      |Problema com os equipamentos necessários | Emprestar um notebook secundário em horas marcadas para que o membro que possui o equipamento defeituoso não fique todo o tempo sem desenvolver.
 
+# 8. Resumo do Cronograma e Marcos
 
+O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas Gestão de Portifólio e Projeto e Métodos de Desenvolvimento de Software as quais tevem seu início no dia 08/08/2017. No dercorrer do semestre letivo ocorrerão duas entregas sendo a primeira parcial a qual será adotado o RUP como metodologia de desenvolvimento e o projeto deverá contar com ao menos 30% de cobertura de testes nesta primeira etapa e a segunda será uma entrega final adotando-se métodos ágeis como metodologia com aspectos do Scrum e do XP (Extreme Programming), deverá contar com o mínimo 90% de cobertura de testes juntamente com testes de aceitação.
 
+**Pontos de controle**|**Data**|**Descrição**
+Release 01            | 16/09  | Entrega dos documentos previstos e entrega parcial do sistema
+Release 02            | 14/12  | Entrega total da aplicação
