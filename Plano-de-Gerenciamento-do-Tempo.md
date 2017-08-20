@@ -15,6 +15,7 @@ O objetivo desse documento é planejar o tempo dedicado para as atividades que s
 # 2. Processo de Gerenciamento de Tempo
 
 # 3. Cronograma
-O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter] (https://gantter.com). Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
+O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
 
 # 4. Gráfico Gantter
+No gráfico da ferramente gantter será possível observar a ordem de execução de cada atividade, a dependência de cada atividade,sua hora de início e término.
