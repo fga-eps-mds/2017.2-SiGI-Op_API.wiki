@@ -11,7 +11,7 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-projeto)
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
-3. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
+4. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
