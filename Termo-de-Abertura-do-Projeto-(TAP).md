@@ -13,8 +13,8 @@
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
 4. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
 5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
-6. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
-7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-riscos-de-alto-nível)
+6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
+7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-de-alto-nível)
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
