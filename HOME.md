@@ -1,1 +1,0 @@
-Welcome to 2017.2-Grupo9 wiki!
