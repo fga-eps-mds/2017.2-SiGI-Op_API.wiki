@@ -55,6 +55,7 @@ Alto      |Problema com os equipamentos necessários | Emprestar um notebook sec
 
 O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas Gestão de Portifólio e Projeto e Métodos de Desenvolvimento de Software as quais tevem seu início no dia 08/08/2017. No dercorrer do semestre letivo ocorrerão duas entregas sendo a primeira parcial a qual será adotado o RUP como metodologia de desenvolvimento e o projeto deverá contar com ao menos 30% de cobertura de testes nesta primeira etapa e a segunda será uma entrega final adotando-se métodos ágeis como metodologia com aspectos do Scrum e do XP (Extreme Programming), deverá contar com o mínimo 90% de cobertura de testes juntamente com testes de aceitação.
 
-**Pontos de controle**|**Data**|**Descrição**
-Release 01            | 16/09  | Entrega dos documentos previstos e entrega parcial do sistema
-Release 02            | 14/12  | Entrega total da aplicação
+| **Pontos de controle** | **Data** | **Descrição** |
+| ------- | ---- | --- |
+| Release 01            | 16/09  | Entrega dos documentos previstos e entrega parcial do sistema |
+| Release 02            | 14/12  | Entrega total da aplicação |
