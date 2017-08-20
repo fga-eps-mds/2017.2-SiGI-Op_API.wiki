@@ -11,6 +11,7 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-projeto)
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
+3. [Objetivo do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
@@ -25,4 +26,6 @@
 <p align = "justify"> Atualmente, o gerenciamento dos dados em relação a estrutura da rede GigaCandanga é feito por meio de planilhas eletrônicas baseados em banco de dados, na qual dificulta a integração e reuso desses dados em outros sistemas de informação. E um outro problema é o que é afetado na rede e o que deverá ser feito fica a cargo da mente do técnico e as planilhas não são muito eficientes, pois contém apenas informação bruta.
 
 # 4. Objetivo do Projeto
-<p align = "justify"> O objetivo do projeto é criar uma aplicação web
+<p align = "justify"> O objetivo do projeto é criar uma aplicação web com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga e informar de forma automatizada o que é afetado na rede, com entrega final até o dia 08/12/2017. Como critério o sistema deverá atender os requisitos levantados e o sistema estar 90% testado.
+
+
