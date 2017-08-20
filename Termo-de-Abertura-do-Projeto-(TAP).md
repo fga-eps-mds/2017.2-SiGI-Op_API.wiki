@@ -50,3 +50,4 @@ Alto      |Falta de conhecimento da tecnologia escolhida da maioria dos membros 
 Alto      |Problema com os equipamentos necessários | Emprestar um notebook secundário em horas marcadas para que o membro que possui o equipamento defeituoso não fique todo o tempo sem desenvolver.
 
 
+
