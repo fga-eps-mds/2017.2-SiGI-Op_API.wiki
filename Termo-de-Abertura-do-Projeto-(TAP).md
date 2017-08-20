@@ -5,6 +5,7 @@
 19/08/2017 | 0.1      | Início do documento e Introdução | Harrison Pedro
 19/08/2017 | 0.2      | Projeto e Justificativa | Harrison Pedro
 19/08/2017 | 0.3      | Revisão dos tópicos Introdução, Projeto e Justificativa | Mateus Andrade
+20/08/2017 | 0.4      | Objetivo do projeto, restrições e riscos | Harrison Pedro
 
 ## Sumario
 
