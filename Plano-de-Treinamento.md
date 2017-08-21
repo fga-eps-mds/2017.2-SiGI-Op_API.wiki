@@ -1,3 +1,7 @@
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+21/08/2017 | 0.1      | Cronograma e Quadro de Presença | Felipe Osório
+
 ## 1. Quadro de Presença
 
 | - | Dojo 1 | Dojo 2 | Dojo 3 | Dojo 4 | Dojo 5 |
