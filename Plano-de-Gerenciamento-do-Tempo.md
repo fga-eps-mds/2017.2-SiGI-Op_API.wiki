@@ -4,8 +4,8 @@
 |20/08/2017| 1.0 | Criando documento | Guilherme Sant'Ana |
 
 ## Sumário
-1. [Objetivo](#objetivo)
-2. Processo de Gerenciamento de Tempo
+1. [Objetivo](#1.objetivo)
+2. Processo de Gerenciamento de Tempo(#2.processo_de_gerenciamento_de_tempo)
 3. [Cronograma](#3.cronograma)
 
 
@@ -13,8 +13,16 @@
 O objetivo desse documento é planejar o tempo dedicado para as atividades que serão executadas pelos integrantes do time, tais como treinamentos, produção de documentos, reuniões com o cliente e com a equipe, ao decorrer da disciplina
 
 # 2. Processo de Gerenciamento de Tempo
+
 ## 2.1 Planejar o Gerenciamento do Cronograma
 O gerenciamento do cronograma nada mais é do que estabelecer as diretrizes e documentos necessários para gerenciar as etapas de desenvolvimento do cronograma do projeto. Esta atividade é de extrema importância pois sem ela não a uma forma de gerenciamento do cronograma estabelecida entre os integrantes da equipe, o que impossibilita que atividades sejam futuramente remanejadas, caso necessário, com segurança.
+
+## 2.2 Definir as Atividades
+Essa etapa corresponde as atividades necessárias para produzir entregas incrementais do produto, para tal, os principais documentos de entrada necessário para essa atividade são o cronograma e a estrutura analítica do projeto. Para alcançar esse objetivo as atividades são divididas em pequenas iterações de trabalho, que são estimadas, programadas e monitoradas, isso permite que o desenvolvimento do produto seja controlado e não apresente um alto nível de risco.
+
+## 2.3 Sequenciar as Atividades
+Na etapa anterior as atividades necessárias para execução do projeto foram separadas em pequenas partes. O objetivo dessa etapa é priorizar essas atividades. Para isso é utilizado o método de diagrama de precedência (MDP) que é responsável por encontrar relacionamentos entre as atividades e construir uma sequência de execução dessas atividades.
+
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
 
