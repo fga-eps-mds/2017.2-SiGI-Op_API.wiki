@@ -7,6 +7,7 @@
 19/08/2017 | 0.3      | Revisão dos tópicos Introdução, Projeto e Justificativa | Mateus Andrade
 20/08/2017 | 0.4      | Objetivo do projeto, restrições e riscos | Harrison Pedro
 20/08/2017 | 0.5      | Resumo do cronograma e marcos | Mateus Andrade
+21/08/2017 | 0.6      | Tópico de definição dos Stakeholders| Gustavo Lopes e Guilherme Sant'Ana
 
 ## Sumário
 
@@ -20,7 +21,7 @@
 8. [Resumo, cronograma e marcos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-cronograma-e-marcos)
 9. [Custos estimados do projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-custos-estimados-do-projeto)
 10. [Stakeholders](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-Stakeholders)
-11. [Referências](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-Referência-Bibliográfica)
+11. [Referências Biblográficas](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-Referências-Bibliográficas)
 
 
 # 1. Introdução
@@ -68,4 +69,35 @@ O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas
 
 # 10. Stakeholders
 
-# 11. Referência Bibliográfica
+## 10.1. Cliente
+
+Rede Comunitária de Ensino e Pesquisa – (Redecomep-DF) GigaCandanga, Leonardo Lazarte, Presidente do Comitê Gestor.
+
+## 10.2. Equipe de Gerência
+
+Os alunos de Gestão de Projetos e Portifólio de Software(GPP) atuarão como equipe de gerência do projeto, a fim de planejar, monitorar e realizar as decisões relacionadas ao produto a ser desenvolvido.
+
+
+| Nome               | Email                          | Github    |
+| ------------------ | ------------------------------ | --------- |
+| Felipe Osório      | felipe.osorio72@outlook.com.br | [@felipe72](https://github.com/felipe72)             |
+| Harrison Pedro     | hpedro1195@gmail.com           | [@peddrro](https://github.com/peddrro)               |
+| Gustavo Lopes      | gustavo.ldbrito@gmail.com      | [@lopes05](https://github.com/lopes05)               |
+| Guilherme Sant'Ana | guilherme.sant_ana@outlook.com | [@GDSRS](https://github.com/GDSRS)                   |
+| Mateus Andrade     | mateusandrade080@gmail.com     | [@mateus-andrade](https://github.com/mateus-andrade) |
+
+## 10.3. Equipe de Desenvolvimento
+
+Os alunos da disciplina de Metodologias de Desenvolvimento de Software(MDS) atuarão como os desenvolvedores do produto, isso quer dizer, devem documentar os artefatos relacionados ao escopo do produto e produzir o que foi proposto pelo cliente.
+
+| Nome               | Email                          | Github    |
+| ------------------ | ------------------------------ | --------- |
+| João Pedro de Aquino Corrêa Martins | connorclone201@gmail.com |jpmartins201|
+| Lucas Vitor de Paula | lucasvitorifg@gmail.com |Lucas362|
+| Andrew Lucas Guedes de Souza | anlugueso@gmail.com |andrewlucasgs|
+| William Silva de Almeida | will.allmeida@gmail.com | WillAllmeida|
+| Filipe Toyoshima Silva | filipetoyoshima@gmail.com |filipetoyoshima|
+| Eduardo Lima Ribeiro | eduardolimrib@gmail.com |Eduardolimr|
+| Gabriel Alves S. de Souza | gabrielsoares.prog@gmail.com |gitgabiru|
+
+# 11. Referências Bibliográficas
