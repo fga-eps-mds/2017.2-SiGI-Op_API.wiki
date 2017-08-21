@@ -23,6 +23,9 @@ Essa etapa corresponde as atividades necessárias para produzir entregas increme
 ## 2.3 Sequenciar as Atividades
 Na etapa anterior as atividades necessárias para execução do projeto foram separadas em pequenas partes. O objetivo dessa etapa é priorizar essas atividades. Para isso é utilizado o método de diagrama de precedência (MDP) que é responsável por encontrar relacionamentos entre as atividades e construir uma sequência de execução dessas atividades.
 
+## 2.4 Estimar os Recursos das Atividades
+Essa atividade é responsável por alocar recursos como tempo, pessoas e material que serão necessários para a execução de cada atividade dentro de cada pacote de trabalho
+
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
 
