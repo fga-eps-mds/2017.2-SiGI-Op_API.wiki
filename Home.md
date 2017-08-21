@@ -16,3 +16,4 @@ Bem vindo a wiki do projeto ???.
 
 | Nome               | Email                          | Github    |
 | ------------------ | ------------------------------ | --------- |
+| Andrew Lucas       | anlugueso@gmail.com            |[@andrewlucasgs](https://github.com/andrewlucasgs)    |
