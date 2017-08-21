@@ -101,3 +101,5 @@ Os alunos da disciplina de Metodologias de Desenvolvimento de Software(MDS) atua
 | Gabriel Alves S. de Souza | gabrielsoares.prog@gmail.com |gitgabiru|
 
 # 11. Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
