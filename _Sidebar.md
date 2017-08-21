@@ -34,6 +34,8 @@
 
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
+  - [Plano de treinamento](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Treinamento)
+
 * [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Configuração)
 
 * [Plano de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Integração)
