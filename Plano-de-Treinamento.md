@@ -1,6 +1,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-21/08/2017 | 0.1      | Cronograma e Quadro de Presença | Felipe Osório
+21/08/2017 | 0.1      | Quadro de Presença | Felipe Osório
+21/08/2017 | 0.2      | Cronograma | Felipe Osório
 
 ## 1. Quadro de Presença
 
