@@ -8,6 +8,7 @@
 20/08/2017 | 0.4      | Objetivo do projeto, restrições e riscos | Harrison Pedro
 20/08/2017 | 0.5      | Resumo do cronograma e marcos | Mateus Andrade
 21/08/2017 | 0.6      | Tópico de definição dos Stakeholders| Gustavo Lopes e Guilherme Sant'Ana
+21/08/2017 | 0.7      | Tópico de orçamento | Gustavo Lopes e Guilherme Sant'Ana
 
 ## Sumário
 
