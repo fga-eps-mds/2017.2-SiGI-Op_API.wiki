@@ -8,7 +8,7 @@
 20/08/2017 | 0.4      | Objetivo do projeto, restrições e riscos | Harrison Pedro
 20/08/2017 | 0.5      | Resumo do cronograma e marcos | Mateus Andrade
 
-## Sumario
+## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-projeto)
@@ -17,7 +17,11 @@
 5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
 7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-de-alto-nível)
-8. [Resumo cronograma e marcos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-cronograma-e-marcos)
+8. [Resumo, cronograma e marcos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-cronograma-e-marcos)
+9. [Custos estimados do projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-custos-estimados-do-projeto)
+10. [Stakeholders](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-Stakeholders)
+11. [Referências](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-Referência-Bibliográfica)
+
 
 # 1. Introdução
 <p align = "justify"> O TAP visa autorizar formalmente o início do projeto Sistema de Gerênciamento de Infraestrutura -
@@ -59,3 +63,9 @@ O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas
 | ------- | ---- | --- |
 | Release 01            | 16/09  | Entrega dos documentos previstos e entrega parcial do sistema |
 | Release 02            | 14/12  | Entrega total da aplicação |
+
+# 9. Custos estimados do projeto
+
+# 10. Stakeholders
+
+# 11. Referência Bibliográfica
