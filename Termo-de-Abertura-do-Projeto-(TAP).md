@@ -18,7 +18,7 @@
 5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
 7. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-de-alto-nível)
-8. [Resumo, cronograma e marcos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-cronograma-e-marcos)
+8. [Resumo do cronograma e marcos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-resumo-do-cronograma-e-marcos)
 9. [Custos estimados do projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-custos-estimados-do-projeto)
 10. [Stakeholders](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-Stakeholders)
 11. [Referências Biblográficas](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-Referências-Bibliográficas)
@@ -56,7 +56,7 @@ Alto      |Quantidade de membros que pode dificultar uma comunicação/gerência
 Alto      |Falta de conhecimento da tecnologia escolhida da maioria dos membros | Realizar dojos e treinamentos semanais sobre a tecnologia escolhida e sempre estar disponível para sanar dúvidas
 Alto      |Problema com os equipamentos necessários | Emprestar um notebook secundário em horas marcadas para que o membro que possui o equipamento defeituoso não fique todo o tempo sem desenvolver.
 
-# 8. Resumo cronograma e marcos
+# 8. Resumo do cronograma e marcos
 
 O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas Gestão de Portifólio e Projeto e Métodos de Desenvolvimento de Software as quais tevem seu início no dia 08/08/2017. No dercorrer do semestre letivo ocorrerão duas entregas sendo a primeira parcial a qual será adotado o RUP como metodologia de desenvolvimento e o projeto deverá contar com ao menos 30% de cobertura de testes nesta primeira etapa e a segunda será uma entrega final adotando-se métodos ágeis como metodologia com aspectos do Scrum e do XP (Extreme Programming), deverá contar com o mínimo 90% de cobertura de testes juntamente com testes de aceitação.
 
@@ -66,6 +66,30 @@ O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas
 | Release 02            | 14/12  | Entrega total da aplicação |
 
 # 9. Custos estimados do projeto
+
+## 9.1. Recursos Humanos
+
+|            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
+|---|:---:|:---:|:---:|:---:|-----------------|
+Membro (Metodologia Tradicional)|   12    |          x          |      x      |      R$ 15,30    |   R$ x  |
+Membro (Metodologia Ágil)|       12       |         x          |      x     |      R$ 15,30    |   R$ x  |
+Coach         |            1              |          2           |      16     |      R$ 15,30    |   R$ x   |
+Custo Estimado|                           |                      |             |                  |   R$ x  |
+
+## 9.2. Equipamentos e Serviços
+
+ **Descrição**| **Preço Unitários** | **Quantidade** | **Preço Final** |  
+--------------|---------------------|----------------|-----------------|
+Notebook Dell Inspiron 15 | R$ 4.000,00  |          12 |    R$ 48.000,00 |      
+Banda Larga 25 MB       | R$ 70,00     | 4 meses | R$ 280,00  |      
+Transporte       | R$ 10,00 (Ida e volta)   | 12 pessoas * 4 meses(26 dias úteis) | R$ 12480,00   | 
+Custo Estimado          |              |                | R$ 60.760,00 |
+
+## 9.3. Custo Total
+
+ **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
+------------------------------|--------------------------------------|--------------------------|
+R$ x                  |              R$ 60.760,00            |       R$ x       |
 
 # 10. Stakeholders
 
