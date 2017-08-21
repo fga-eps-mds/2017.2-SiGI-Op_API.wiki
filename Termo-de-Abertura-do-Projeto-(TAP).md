@@ -69,12 +69,12 @@ O cronograma é baseado nas datas previstas nos planos de ensino das disciplinas
 
 ## 9.1. Recursos Humanos
 
-|            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
+|            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço da hora por pessoa | Custo Final     |
 |---|:---:|:---:|:---:|:---:|-----------------|
-Membro (Metodologia Tradicional)|   12    |          x          |      x      |      R$ 15,30    |   R$ x  |
-Membro (Metodologia Ágil)|       12       |         x          |      x     |      R$ 15,30    |   R$ x  |
-Coach         |            1              |          2           |      16     |      R$ 15,30    |   R$ x   |
-Custo Estimado|                           |                      |             |                  |   R$ x  |
+Membro (Metodologia Tradicional)|   12    |          10          |     6      |      R$ 15,30    |   R$ 11.016,00  |
+Membro (Metodologia Ágil)|       12       |         10          |      17     |      R$ 15,30    |   R$ 31.212,00  | 
+Coach         |            1              |          2           |      23 |      R$ 15,30    |   R$ 703,80  |
+Custo Estimado|                           |                      |             |                  |   R$ 42.950,80  |
 
 ## 9.2. Equipamentos e Serviços
 
@@ -89,7 +89,7 @@ Custo Estimado          |              |                | R$ 60.760,00 |
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ x                  |              R$ 60.760,00            |       R$ x       |
+R$ 42.950,80                   |              R$ 60.760,00            |       R$ 103.710,80       |
 
 # 10. Stakeholders
 
