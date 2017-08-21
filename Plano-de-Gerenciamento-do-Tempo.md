@@ -5,8 +5,8 @@
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
-2. Processo de Gerenciamento de Tempo(#2.processo_de_gerenciamento_de_tempo)
-3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo##3-cronograma)
+2. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
+3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
 
 
 # 1. Objetivo
