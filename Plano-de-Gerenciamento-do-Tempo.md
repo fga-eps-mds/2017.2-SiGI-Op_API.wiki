@@ -6,6 +6,10 @@
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
 2. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
+2.1[Planejar o Gerenciamento do Cronograma] [##2-1-planejar-o-gerenciamento-do-cronograma]
+2.2[Definir as Atividades] [##2-2-definir-as-atividades]
+2.3[Sequenciar as Atividades] [##2-3-sequenciar-as-atividades]
+2.4[Estimar os Recursos das Atividades] [##2-4-estimar-os-recursos-das-atividades]
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
 
 
@@ -24,7 +28,7 @@ Essa etapa corresponde as atividades necessárias para produzir entregas increme
 Na etapa anterior as atividades necessárias para execução do projeto foram separadas em pequenas partes. O objetivo dessa etapa é priorizar essas atividades. Para isso é utilizado o método de diagrama de precedência (MDP) que é responsável por encontrar relacionamentos entre as atividades e construir uma sequência de execução dessas atividades.
 
 ## 2.4 Estimar os Recursos das Atividades
-Essa atividade é responsável por alocar recursos como tempo, pessoas e material que serão necessários para a execução de cada atividade dentro de cada pacote de trabalho
+Essa atividade é responsável por alocar recursos como tempo, pessoas e material que serão necessários para a execução de cada atividade dentro de cada pacote de trabalho. Ao final dessa atividade além da expecificação de recursos para cada atividade também será produzido uma estrutura analítica dos recursos, que é uma estrutura hierárquica dos mesmos, organizados por categoria ou tipo.
 
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
