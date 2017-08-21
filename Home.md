@@ -17,3 +17,9 @@ Bem vindo a wiki do projeto ???.
 | Nome               | Email                          | Github    |
 | ------------------ | ------------------------------ | --------- |
 | Andrew Lucas       | anlugueso@gmail.com            |[@andrewlucasgs](https://github.com/andrewlucasgs)    |
+| João Pedro de Aquino Corrêa Martins | connorclone201@gmail.com |[@jpmartins201](https://github.com/jpmartins201)|
+| Lucas Vitor de Paula | lucasvitorifg@gmail.com |[@Lucas362](https://github.com/Lucas362)|
+| William Silva de Almeida | will.allmeida@gmail.com | [@WillAllmeida](https://github.com/WillAllmeida)|
+| Filipe Toyoshima Silva | filipetoyoshima@gmail.com |[@filipetoyoshima](https://github.com/filipetoyoshima)|
+| Eduardo Lima Ribeiro | eduardolimrib@gmail.com |[@Eduardolimr](https://github.com/Eduardolimr)|
+| Gabriel Alves S. de Souza | gabrielsoares.prog@gmail.com |[@gitgabiru](https://github.com/gitgabiru)|
