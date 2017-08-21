@@ -9,7 +9,7 @@ Bem vindo a wiki do projeto ???.
 | Felipe Osório      | felipe.osorio72@outlook.com.br | [@felipe72](https://github.com/felipe72)             |
 | Harrison Pedro     | hpedro1195@gmail.com           | [@peddrro](https://github.com/peddrro)               |
 | Gustavo Lopes      | gustavo.ldbrito@gmail.com      | [@lopes05](https://github.com/lopes05)               |
-| Guilherme Sant'Ana |                                | [@GDSRS](https://github.com/GDSRS)                   |
+| Guilherme Sant'Ana | guilherme.sant_ana@outlook.com | [@GDSRS](https://github.com/GDSRS)                   |
 | Mateus Andrade     | mateusandrade080@gmail.com     | [@mateus-andrade](https://github.com/mateus-andrade) |
 
 ## Equipe de Desenvolvimento
