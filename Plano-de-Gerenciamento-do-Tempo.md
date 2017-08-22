@@ -3,17 +3,24 @@
 |------|--------|------------------------|-------|
 |20/08/2017| 1.0 | Criando documento | Guilherme Sant'Ana |
 |21/08/2017|1.1|Estipular duração das atividades| Guilherme Sant'Ana|
+|21/08/2017|1.2|Desenvolver Cronograma| Guilherme Sant'Ana|
 ## Sumário
 
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
 
-2. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
+2. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)  
+  2.1 [Planejar o Gerenciamento do Cronograma](##2-1-planejar-o-gerenciamento-do-cronograma)  
+  2.2 [Definir as Atividades](##2-2-definir-as-atividades)  
+  2.3 [Sequenciar as Atividades](##2-3-sequenciar-as-atividades)  
+  2.4 [Estimar os Recursos das Atividades](##2-4-estimar-os-recursos-das-atividades)  
+  2.5 [Estimar as Durações das Atividades](##2-5-estimar-durações-das-atividades)  
+  2.6 [Desenvolver Cronograma](##2-6-desenvolver-cronograma)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
 
 
 # 1. Objetivo
-O objetivo desse documento é planejar o tempo dedicado para as atividades que serão executadas pelos integrantes do time, tais como treinamentos, produção de documentos, reuniões com o cliente e com a equipe, ao decorrer da disciplina
+O objetivo desse documento é planejar o tempo dedicado para as atividades que serão executadas pelos integrantes do time, tais como treinamentos, produção de documentos, reuniões com o cliente e com a equipe, ao decorrer da disciplina.
 
 # 2. Processo de Gerenciamento de Tempo
 
@@ -35,6 +42,9 @@ Essa etapa do processo consiste na estipulação de tempo para conclusão das at
 Outra técnica que pode ser utilizada é a estimativa de três pontos. Nesta técnica são levados em consideração o grau de incerteza e risco de uma estimativa. As três estimativas consideradas por essa técnica são o **mais provável(tM)**, que leva em consideração os recursos prováveis, a produtividade etc, o **otimista (tO)**, que leva em consideração o melhor cenário da atividade, e o **pessimista (tP)**, que leva em consideração o pior cenário da atividade. Por meio desse método a **duração esperada (tE)** pode ser calculada por meio da equação de distribuição beta:
 
     tE = (tO+ 4tM + tP)/6
+
+## 2.6 Desenvolver Cronograma
+Essa etapa visa a construção do cronograma detalhado do projeto analisando todos os artefatos produzidos nas atividades anteriormente descritas. O artefato produzido por essa atividade é um modelo de cronograma que expõe as relações existentes entre as atividades bem como datas, durações e recursos planejados. Outro artefato produzido por essa etapa que pode ser citado aqui são os calendários do projeto. Esse artefato é responsável por expor as datas das atividades planejadas e apresenta a diferença dos dias disponíveis para completar atividades planejadas, dos dias não disponíveis.
 
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
