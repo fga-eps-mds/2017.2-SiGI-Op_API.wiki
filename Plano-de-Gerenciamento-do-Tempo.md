@@ -9,11 +9,11 @@
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
 
 2. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)  
-  2.1 [Planejar o Gerenciamento do Cronograma](##2-1-planejar-o-gerenciamento-do-cronograma)  
-  2.2 [Definir as Atividades](##2-2-definir-as-atividades)  
-  2.3 [Sequenciar as Atividades](##2-3-sequenciar-as-atividades)  
-  2.4 [Estimar os Recursos das Atividades](##2-4-estimar-os-recursos-das-atividades)  
-  2.5 [Estimar as Durações das Atividades](##2-5-estimar-durações-das-atividades)  
+  2.1 [Planejar o Gerenciamento do Cronograma](##21planejar-o-gerenciamento-do-cronograma)  
+  2.2 [Definir as Atividades](##22-definir-as-atividades)  
+  2.3 [Sequenciar as Atividades](##23-sequenciar-as-atividades)  
+  2.4 [Estimar os Recursos das Atividades](##24-estimar-os-recursos-das-atividades)  
+  2.5 [Estimar as Durações das Atividades](##25-estimar-durações-das-atividades)  
   2.6 [Desenvolver Cronograma](##2-6-desenvolver-cronograma)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
