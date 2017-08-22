@@ -2,6 +2,8 @@
 
 ----
 
+<img src="logo_gigacandanga.png" alt="GigaCandanga logo">
+
 **MDS**
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Documento-de-Visao)
