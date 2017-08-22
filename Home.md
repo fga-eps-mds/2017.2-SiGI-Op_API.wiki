@@ -1,6 +1,8 @@
-## Projeto ???
+## SiGI-Op - GigaCandanga
 
-Bem vindo a wiki do projeto ???.
+![GigaCandanga logo](./logo_gigacandanga.png)
+
+Bem vindo a wiki do projeto SiGI-Op - GigaCandanga.
 
 ## Equipe de Gestão
 
