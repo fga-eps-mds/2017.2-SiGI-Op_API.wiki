@@ -1,8 +1,8 @@
 [[HOME]]
 
-----
-
 <img src="logo_gigacandanga.png" alt="GigaCandanga logo">
+
+----
 
 **MDS**
 
