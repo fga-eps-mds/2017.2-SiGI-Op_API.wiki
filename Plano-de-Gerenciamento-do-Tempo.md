@@ -4,6 +4,7 @@
 |20/08/2017| 1.0 | Criando documento | Guilherme Sant'Ana |
 |21/08/2017|1.1|Estipular duração das atividades| Guilherme Sant'Ana|
 |21/08/2017|1.2|Desenvolver Cronograma| Guilherme Sant'Ana|
+|22/08/2017|1.3|Controlar Cronograma|Guilherme Sant'Ana|
 ## Sumário
 
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
@@ -14,10 +15,12 @@
   2.3 [Sequenciar as Atividades](#23-sequenciar-as-atividades)  
   2.4 [Estimar os Recursos das Atividades](#24-estimar-os-recursos-das-atividades)  
   2.5 [Estimar as Durações das Atividades](#25-estimar-as-dura%C3%A7%C3%B5es-das-atividades)  
-  2.6 [Desenvolver Cronograma](#26-desenvolver-cronograma)
-  2.7 [Controlar o Cronograma](#27-controlar-o-cronograma)
+  2.6 [Desenvolver Cronograma](#26-desenvolver-cronograma)  
+  2.7 [Controlar o Cronograma](#27-controlar-o-cronograma)  
 
-3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
+3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)  
+4. [Gráfico Gantter](#4-gráfico-gantter)  
+5. [Referência Bibliográfica](#5-refer%C3%AAncia-bibliogr%C3%A1fica)  
 
 
 # 1. Objetivo
@@ -56,3 +59,6 @@ O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter]
 
 # 4. Gráfico Gantter
 No gráfico da ferramente gantter será possível observar a ordem de execução de cada atividade, a dependência de cada atividade,sua hora de início e término.
+
+# 5. Referência Bibliográfica
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
