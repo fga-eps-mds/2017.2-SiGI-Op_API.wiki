@@ -1,6 +1,6 @@
 ## SiGI-Op - GigaCandanga
 
-![GigaCandanga logo](./logo_gigacandanga.png)
+<center>![GigaCandanga logo](./logo_gigacandanga.png)</center>
 
 Bem vindo a wiki do projeto SiGI-Op - GigaCandanga.
 
