@@ -15,6 +15,7 @@
   2.4 [Estimar os Recursos das Atividades](#24-estimar-os-recursos-das-atividades)  
   2.5 [Estimar as Durações das Atividades](#25-estimar-as-dura%C3%A7%C3%B5es-das-atividades)  
   2.6 [Desenvolver Cronograma](#26-desenvolver-cronograma)
+  2.7 [Controlar o Cronograma](#27-controlar-o-cronograma)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
 
@@ -44,7 +45,11 @@ Outra técnica que pode ser utilizada é a estimativa de três pontos. Nesta té
     tE = (tO+ 4tM + tP)/6
 
 ## 2.6 Desenvolver Cronograma
-Essa etapa visa a construção do cronograma detalhado do projeto analisando todos os artefatos produzidos nas atividades anteriormente descritas. O artefato produzido por essa atividade é um modelo de cronograma que expõe as relações existentes entre as atividades bem como datas, durações e recursos planejados. Outro artefato produzido por essa etapa que pode ser citado aqui são os calendários do projeto. Esse artefato é responsável por expor as datas das atividades planejadas e apresenta a diferença dos dias disponíveis para completar atividades planejadas, dos dias não disponíveis.
+Essa etapa visa a construção do cronograma detalhado do projeto analisando todos os artefatos produzidos nas atividades anteriormente descritas. O artefato produzido por essa atividade é um modelo de cronograma que expõe as relações existentes entre as atividades bem como datas, durações e recursos planejados. Outro artefato produzido por essa etapa que pode ser citado aqui são os calendários do projeto. Esse artefato é responsável por expor as datas das atividades planejadas e apresenta a diferença dos dias disponíveis para completar atividades planejadas, dos dias não disponíveis.  
+
+## 2.7 Controlar o Cronograma
+Essa etapa é responsável por monitorar o execução das atividades previstas no cronograma. O objetivo dessa atividade é promover uma forma de verificar se as atividades estão sendo executado como planejado e, caso não estejam, propor medidas corretivas e de redução de riscos.  
+....  
 
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
