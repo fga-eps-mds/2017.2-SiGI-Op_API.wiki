@@ -13,7 +13,7 @@
   2.2 [Definir as Atividades](#22-definir-as-atividades)  
   2.3 [Sequenciar as Atividades](#23-sequenciar-as-atividades)  
   2.4 [Estimar os Recursos das Atividades](#24-estimar-os-recursos-das-atividades)  
-  2.5 [Estimar as Durações das Atividades](#25-estimar-dura%C3%A7%C3%B5es-das-atividades)  
+  2.5 [Estimar as Durações das Atividades](#25-estimar-as-dura%C3%A7%C3%B5es-das-atividades)  
   2.6 [Desenvolver Cronograma](#26-desenvolver-cronograma)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#3-cronograma)
