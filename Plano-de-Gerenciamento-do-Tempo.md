@@ -1,10 +1,11 @@
 #### Histórico de Versão
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
-|20/08/2017| 1.0 | Criando documento | Guilherme Sant'Ana |
-|21/08/2017|1.1|Estipular duração das atividades| Guilherme Sant'Ana|
-|21/08/2017|1.2|Desenvolver Cronograma| Guilherme Sant'Ana|
-|22/08/2017|1.3|Controlar Cronograma|Guilherme Sant'Ana|
+|20/08/2017|0.1| Criando documento | Guilherme Sant'Ana |
+|21/08/2017|0.2|Estipular duração das atividades| Guilherme Sant'Ana|
+|21/08/2017|0.3|Desenvolver Cronograma| Guilherme Sant'Ana|
+|22/08/2017|0.4|Controlar Cronograma| Guilherme Sant'Ana|
+|22/08/2017|0.5|Controlar Cronograma| Guilherme Sant'Ana|
 ## Sumário
 
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo#1-objetivo)
@@ -51,8 +52,13 @@ Outra técnica que pode ser utilizada é a estimativa de três pontos. Nesta té
 Essa etapa visa a construção do cronograma detalhado do projeto analisando todos os artefatos produzidos nas atividades anteriormente descritas. O artefato produzido por essa atividade é um modelo de cronograma que expõe as relações existentes entre as atividades bem como datas, durações e recursos planejados. Outro artefato produzido por essa etapa que pode ser citado aqui são os calendários do projeto. Esse artefato é responsável por expor as datas das atividades planejadas e apresenta a diferença dos dias disponíveis para completar atividades planejadas, dos dias não disponíveis.  
 
 ## 2.7 Controlar o Cronograma
-Essa etapa é responsável por monitorar o execução das atividades previstas no cronograma. O objetivo dessa atividade é promover uma forma de verificar se as atividades estão sendo executado como planejado e, caso não estejam, propor medidas corretivas e de redução de riscos.  
-....  
+Essa etapa é responsável por monitorar o execução das atividades previstas no cronograma. O objetivo dessa etapa é promover uma forma de verificar se as atividades estão sendo executado como planejado e, caso não estejam, propor medidas corretivas e de redução de riscos.  
+Uma técnica que pode ser usada para o controle do cronograma é a **otimização de recursos**, que leva em consideração a disponibilidade dos mesmo com o tempo do projeto. Outras técnicas que podem ser utilizadas são as análises de desempenho, algumas dessas técnicas são:  
+* Análise de Tendência: Verifica se o desempenho do cronograma está melhorando ou piorando. 
+* Método do caminho crítico: Avalia o desempenho da equipe o longo do caminho crítico, ajuda a prever a data de término do projeto.
+* Método da corrente crítica: Avalia o espaço de tempo restante com o espaço de tempo necessário para que a data de entrega esteja a uma distância segura do tempo de finalização do projeto.  
+
+Ao final dessa etapa serão produzidos alguns artefatos, dentre eles as **informações sobre desempenho do trabalho**, que aplica os indicadores, variação de prazo e índice de desempenho de prazos, aos pacotes de trabalho da EAP, e as **previsões de cronograma**, que indicam eventos futuros do projeto com base nas informações atuais, dessa forma essas previsões são refinadas a cada novas informações de desempenho disponíveis.  
 
 # 3. Cronograma
 O cronograma utilizado pelos times GPP e MDS será feito na ferramenta [Gantter](https://gantter.com/) . Nesse documento deverão estar contidas todas as atividades que serão executadas por ambas as equipes bem como os integrantes de cada atividade
