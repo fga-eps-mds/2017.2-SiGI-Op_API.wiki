@@ -22,15 +22,15 @@
 
     3.5. [Chef + Chake](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#35-chef--chake)
 
-4. [Políticas de Versionamento]()
+4. [Políticas de Versionamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#4-pol%C3%ADticas-de-versionamento)
 
-   4.1[Política de Commits]()
+   4.1[Política de Commits](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#41-pol%C3%ADtica-de-commits)
 
-   4.2[Política de branches, tags e versões]()
+   4.2[Política de branches, tags e versões](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#42-pol%C3%ADtica-de-branches-tags-e-vers%C3%B5es)
 
-5. [Integração e Deploy contínuo (CI/CD)]()
-6. [Revisão de Código]()
-7. [Referências]()
+5. [Integração e Deploy contínuo (CI/CD)](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#5-integra%C3%A7%C3%A3o-cont%C3%ADnua-e-deploy-cont%C3%ADnuocicd)
+6. [Revisão de Código](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#6-revis%C3%A3o-de-c%C3%B3digo)
+7. [Referências](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#7-refer%C3%AAncias)
 
 
 # 1. Introdução
@@ -87,7 +87,7 @@ O Chef será utilizado para a automatização da preparação do ambiente e conf
 # 4. Políticas de Versionamento
 
 <p align="justify">
-Serão mantidos 2 repositórios na organização _fga-gpp-mds_ relativos a REST API e o front-end do projeto e outro na organização para manter a receita para a configuração do ambiente pelo Chef e outros arquivos de configuração relacionados. Abaixo será descrita e detalhada a política de _commits_ e de _branches_ que será adotada pelos integrantes:
+Serão mantidos 2 repositórios na organização `fga-gpp-mds` relativos a REST API e o front-end do projeto e outro na organização para manter a receita para a configuração do ambiente pelo Chef e outros arquivos de configuração relacionados. Abaixo será descrita e detalhada a política de commits e de branches que será adotada pelos integrantes:
 </p>
 
 # 4.1 Política de Commits
@@ -125,7 +125,7 @@ E.g:
 # 5. Integração Contínua e Deploy Contínuo(CI/CD)
 
 <p align="justify">
-Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [https://www.heroku.com/](Heroku).
+Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [Heroku](https://www.heroku.com/).
 </p>
 
 <p align="justify">
