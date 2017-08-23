@@ -4,7 +4,7 @@
 <img src="logo_gigacandanga.png" alt="GigaCandanga logo">
 </p>
 
-O Projeto Sistema de Gerenciamento de Infraestrutura (SiGI) consiste do desenvolvimento de uma aplicação com o objetivo de subsidiar a operação e a gestão da rede GigaCandanga.
+<p>O Projeto Sistema de Gerenciamento de Infraestrutura (SiGI) consiste do desenvolvimento de uma aplicação com o objetivo de subsidiar a operação e a gestão da rede GigaCandanga.</p>
 
 ## Equipe de Gestão
 
