@@ -32,6 +32,8 @@
 
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Riscos)
 
+   - [Riscos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Riscos-do-Projeto)
+
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Custos)
 
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Qualidade)
