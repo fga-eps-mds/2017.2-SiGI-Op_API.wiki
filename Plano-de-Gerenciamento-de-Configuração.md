@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 22/08/2017 | 0.1      | Estrutura do documento e Introdução | Mateus Andrade
 22/08/2017 | 0.2      | Objetivo e Ferramentas | Mateus Andrade
+22/08/2017 | 0.3      | Políticas, CI/CD, revisão de código e referências | Mateus Andrade
 
 ## Sumário
 
@@ -22,6 +23,11 @@
     3.5. [Chef + Chake](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#35-chef--chake)
 
 4. [Políticas de Versionamento]()
+
+   4.1[Política de Commits]()
+
+   4.2[Política de branches, tags e versões]()
+
 5. [Integração e Deploy contínuo (CI/CD)]()
 6. [Revisão de Código]()
 7. [Referências]()
@@ -77,3 +83,62 @@ O Docker é um plataforma que permite que a criação, execute e faça deploy de
 <p  align="justify">
 O Chef será utilizado para a automatização da preparação do ambiente e configuração da aplicação, o Chake é por sua vez é uma ferramenta que permite executar a receita em vários locais, sem a necessidade do Chef-Server cujo é um serviço pago.
 </p>
+
+# 4. Políticas de Versionamento
+
+<p align="justify">
+Serão mantidos 2 repositórios na organização _fga-gpp-mds_ relativos a REST API e o front-end do projeto e outro na organização para manter a receita para a configuração do ambiente pelo Chef e outros arquivos de configuração relacionados. Abaixo será descrita e detalhada a política de _commits_ e de _branches_ que será adotada pelos integrantes:
+</p>
+
+# 4.1 Política de Commits
+
+<p align="justify">
+* As mensagens do commit deverão ser em inglês iniciando com o verbo no infinitivo do que foi realizado
+* Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
+
+` $ GIT_COMMITTER_NAME='Jose Silva' GIT_COMMITTER_EMAIL='jose@dominio.com' git commit -m "..." `
+
+* Caso algum bug urgente seja necessário ser corrigido em alguma versão marcada por uma tag deverá ser realizado o `cherry-pick` do commit referenciando o hash do commit e depois disponibilizado diretamente na tag referente a última release.
+
+E.g:
+
+`$ git cherry-pick -x COMMITHASH`
+
+`$ git pull origin v.x.x.x`
+
+</p>
+
+# 4.2 Política de branches, tags e versões
+
+<p align="justify">
+* Ao final de uma iteração será criada uma tag a partir da branch master, referenciando uma versão ou uma subversão.
+
+* O nomeamento das tags será baseado no [http://semver.org/lang/pt-BR/](Versionamento Semântico 2.0.0), contendo o número da release, e o número da iteração da seguinte maneira: `v.x.x`
+
+* A tag criada relacionada a última versão servirá como referência de baseline para o estado estável do projeto invés da branch master.
+
+* Novas features são desenvolvidas a partir da branch master e devem ser mergidas nesta.
+
+* As alterações referentes a bugs corrigidos devem ser mergidas na master, entrando em uma versão de produção somente ao final da iteração, quando uma tag nova será criada.
+</p>
+
+# 5. Integração Contínua e Deploy Contínuo(CI/CD)
+
+<p align="justify">
+Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [https://www.heroku.com/](Heroku).
+</p>
+
+<p align="justify">
+Os testes contidos no CI no repositório da API contará com os testes unitários, verificação de folha de estilo e lint em geral. Já no repositório do front-end contará com os mesmos testes com a inclusão dos testes funcionais. A cada criação de uma nova tag referente a uma nova versão, o deploy será realizado de acordo com a tag mais recente.
+</p>
+
+# 6. Revisão de Código
+
+<p align=justify>
+Para as alterações serem mergidas, o último passo será a revisão de código por um integrante da equipe que não fez parte do desenvolvimento do que foi implementado, o GitHub será utilizado como ferramente de revisão de código o qual vai ocorrer a cada _pull_ _request_ criado por algum membro da equipe, este será reponsável por atribuir como revisor algum membro e o revisor se aprovar o que foi desenvolvido aprovará e somente depois da aprovação será habilitado a opção de mergir para a branch master, o que deverá ser feito pelo próprio revisor.
+</p>
+
+# 7. Referências
+
+* ISO/IEC 25000 - Software engineering - Software product Quality Requirements and Evaluation (SQuaRE) - Guide to SQuaRE
+* WERNER, T. P., Versionamento Semântico 2.0.0, Acessado em 23/08/2017 às 19:43 em <http://semver.org/lang/pt-BR/>
