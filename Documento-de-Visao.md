@@ -1,7 +1,12 @@
+
+# Documento de Visão
+
 ### Histórico de Recisões
 | Data | Versão | Descrição | Autor |
 |  :-: |   :-:  |    :-:    |  :-:  |
 |21/08/2017| 0.1 | Criação do Documento| Andrew Lucas|
+|22/08/2017| 0.2 | Elaboração do Documento| Toda a equipe de MDS|
+
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
@@ -25,63 +30,175 @@
 4.1. [Perspectiva do produto](#41-perspectiva-do-produto)  
 4.2. [Resumo de recursos](#42-resumo-de-recursos)  
 4.3. [Premissas e dependências](#43-premissas-e-depend%C3%AAncias)  
-4.4. [Custo e Preço](#44-custo-e-pre%C3%A7o)  
-4.5. [Licença e Instalação](#45-licen%C3%A7a-e-instala%C3%A7%C3%A3o)  
 5. [Recursos do produto](#5-recursos-do-produto)  
+(Não fazer agora)  
 6. [Restrições](#6-restri%C3%A7%C3%B5es)  
-7. [Intervalos de qualidade](#7-intervalos-de-qualidade)  
-8. [Outros requisitos do produto](#8-outros-requisitos-do-produto)  
-8.1. [Requisitos de usuabilidade](#81-requisitos-de-usuabilidade)  
-8.2. [Requisitos do sistema](#82-requisitos-de-sistema)  
-8.3. [Requisitos de desempenho](#83-requisitos-de-desempenho)  
-8.4. [Requisitos de confiabilidade](#84-requisitos-de-confiabilidade)  
+(Não fazer agora)
+7. [Outros requisitos do produto](#7-outros-requisitos-do-produto) 
+(Não fazer agora)  
+7.1. [Requisitos de usuabilidade](#71-requisitos-de-usuabilidade)  
+7.2. [Requisitos do sistema](#72-requisitos-de-sistema)  
+7.3. [Requisitos de desempenho](#73-requisitos-de-desempenho)  
+7.4. [Requisitos de confiabilidade](#74-requisitos-de-confiabilidade)  
+8. [Referências Bibliográficas](#8-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## 1. Introdução
 ### 1.1. Objetivo
-Este documento visa fornecer uma ampla visão acerca do projeto Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP). Definindo e organizando as características sobre o desenvolvimento do mesmo.
+<p style="text-align: justify;"> O objetivo deste documento é coletar, analisar e definir necessidades e recursos de alto-nível acerca do projeto do Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP). 
 
 ### 1.2. Escopo
+<p style="text-align: justify;">
+A GigaCandanga oferece uma infraestrutura avançada de conexão de dados ao longo de todo o Distrito Federal, dando suporte a instituições ligadas ao ensino superior e pesquisa, além de parcerias com as redes do Governo do Distrito Federal e do Ministério do Planejamento. A rede possibilita a transferência de dados entre as instituições participantes. A capacidade de transferência atual de dados varia entre 1Gbps e 40Gbps, podendo ser expandida de acordo com o local e os equipamentos da instituição.<br>
+
+
+<p style="text-align: justify;">A equipe técnica da GigaCandanga faz uso de várias planilhas e sistemas de informação baseados em banco de dados para realizar o gerenciamento dos dados relacionados à rede GigaCandanga. Estes dados estão organizados de maneira a subsidiar a operação da rede, mas, de modo geral, seu estado original dificulta sua utilização como recurso estratégico, em decorrência da falta de integração entre as diversas fontes de dados da GigaCandanga.<br>
+
+<p style="text-align: justify;">Assim o Projeto SiGI-Op visa o desenvolvimento de um sistema de informação computadorizado a ser implantado em ambiente Web composto por uma base de dados relacional, para manipular e armazenar os dados relativos à estrutura da rede GigaCandanga. Assim como, para dar suporte aos seus decisores estratégicos, proporcionando a melhoria, de forma contínua, para a gestão da infraestrutura da rede GigaCandanga.
+
 ### 1.3. Visão Geral
+<p style="text-align: justify;">
+Este documento contém as características e objetivos do software a ser construído, resgistrando as informações e resultados esperados acerca do produto final.<br>
+
+<p style="text-align: justify;">Assim este documento introduz qual é a posição da solução frente ao problema, ao mercado e ao cliente, descreve de forma detalhada como ocorre a participação dos envolvidos no projeto e, por fim, fornece uma visão geral do produto, descrevendo os requisitos, as restrições e os recursos do produto.</p>
+
 ## 2. Posicionamento
+
 ### 2.1. Oportunidade de Negócio
+<p style="text-align: justify;">
+A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga não é a mais adequada à quantidade de dados com o qual devem lidar. Isso se deve ao fato de ser feita através de planilhas eletrônicas. Dessa forma, o sistema SiGI-Op visa auxiliar os administradores da rede no controle dos dados relativos à sua estrutura de sua rede através da informatização.</p>
+
 ### 2.2. Declaração do problema
-|  **O problema de** ||
+|||
 |-:|:-|
-| **que afeta** ||
-| **com impacto na**||
-| **uma solução bem-sucedida seria** ||
+|  **O problema de** | Atualmente o gerenciamento dos dados relativos à estrutura da rede GigaCandanga é feito por meio de planilhas eletrônicas dificultando a integração, o entendimento e  posterior reuso desses dados em outros sistemas de informação.|
+| **que afeta** |Todos os membros da GigaCandanga.|
+| **com impacto no**|Controle e gestão da rede.|
+| **uma solução bem-sucedida seria** | A disponibilização de um sistema de informação computadorizado em ambiente Web para subsidiar o controle dos dados relativos à estrutura da rede GigaCandanga|
 ### 2.3. Descrição da posição do produto
-|  **Para** ||
+|||
 |-:|:-|
-| **quem** ||
-| **o**||
-| **que** ||
-| **diferente**||
-| **nosso produto** ||
+|  **Para** | os membros da GigaCandanga|
+| **que** |necessitam de um sistema de informação computadorizado que gerencie dados relativos à estrutura de sua rede|
+| **o**|SiGI-Op é um sistema web|
+| **que** |gerencia os dados da estrutura da rede GigaCandanga|
+| **diferente**|do método já utilizado por eles|
+| **nosso produto** |permitirá uma melhor gerência dos dados da rede, e por consegquencia, uma melhor integração, entendimento e reuso dos dados|
 ## 3. Descrição das partes associadas e dos usuários
-|  Nome | Descrição | Responsabilidade |
-| :- | :- | :- |
-| Equipe de desenvolvimento | Alunos da disciplina de MDS na Universidade de Brasília | Desenvolver, Implementar e Implantar o *software* |  
-|Equipe de Gestão de Projeto|Alunos da disciplina de GPP na Universidade de Brasília|Gerir o desenvolvimento do produto, identificando problema e apontando soluções|
+
 ### 3.1. Demográficos de mercado
+<p style="text-align: justify;">Manter uma extensa rede de qualquer tipo pode trazer um alto custo, principalmente no que diz respeito a saber em tempo real o que está acontecendo em cada ponto dessa rede, pois a falha em um ponto dela pode causar prejuízos de magnitude potencialmente alta. Para auxiliar nesta manutenção, cria-se o SiGI-OP, disponibilizando ao técnico o acesso e controle a um Sistema Gerenciador de Banco de Dados para manter as informações organizadas e seguras, e um sistema de monitoramento para agilizar consertos quando necessários.
+
 ### 3.2. Resumo das partes associadas
+| Parte | Quem são | Responsabilidade |
+|  :-: |   :-:  |    :-:    |
+|Equipe de Desenvolvimento | Estudantes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília |Desenvolver, testar e implementar as soluções para o cliente|
+|Equipe de Gestão do Projeto|Estudantes da disciplina de Gestão de Projeto e Portifólio da Universidade de Brasília|Gerenciar o andamento do projeto, bem como garantir agilidade e qualidade do resultado final|
+|Avaliador|Professora Doutora Carla Rocha|Avaliar o processo de desenvolvimento e resultado final gerado pelo trabalho em conjunto pelas Equipes de Desenvolvimento e de Gestão|
+|Suporte|Coaches|Auxiliar em questões referentes às disciplinas das equipes de desenvolvimento e de gestão que dificultem o andamento do projeto|
+|Cliente|Giga Candanga / Professor Lazerte|Prover as informações necessárias sobre os requisitos de software para que o resultado final atenda suficientemente o usuário final|
+
 ### 3.3. Resumo dos usuários
+Os **usuários** são apenas os técnicos de da Giga Candanga.
+
 ### 3.4. Ambiente de usuário
+<p style= "text-align: justify;"> O usuário deve ter um ambiente prático e ágil para criação, leitura, edição e exclusão de itens relacionados à manutenção da rede.</p>
+
 ### 3.5. Perfis das partes associadas
-### 3.6. Perfis dos usuários
-### 3.7. Necessidades principais das partes associadas ou dos usuários
-### 3.8. Alternativas e Competição
+#### 3.5.1 Equipe de Desenvolvimento
+|||
+|:-:|:-:|
+|**Representantes**| Andrew Lucas, Eduardo Lima Ribeiro, Felipe Toyoshima Silva, Gabriel Alves S. de Souza, João Pedro de Aquino Corrêa Martins e Lucas Vitor de Paula.|
+|**Descrição**| Desenvolvimento do Projeto.|
+|**Tipo**|Estudantes da matéria Métodos de Desenvolvimento de _Software_ na Faculdade do Gama da Universidade de Brasília.|
+|**Responsabilidades**|Confeccionar, testar e implementar o _software_.|
+|**Critérios de Sucesso**|Entregar o produto de _software_ de forma funcional dentro do prazo estipulado.|
+|**Envolvimento**|Alto.|
+|**Problemas/Comentários**|Desenvolver projeto dentro do tempo estipulado/Pouca experiência prévia em desenvolvimento de projetos.|
+|||
+
+#### 3.5.1 Equipe de Gestão de Projetos
+
+|||
+|:-:|:-:|
+|**Representantes**|Felipe Osório, Harrison Pedro, Gustavo Lopes, Guilherme Sant'Ana e Mateus Andrade.|
+|**Descrição**| Gestão do Projeto.|
+|**Tipo**|Estudantes da matéria Gestão de Projetos e Portfólios na Faculdade do Gama da Universidade de Brasília.|
+|**Responsabilidades**|Monitorar, orientar e treinar a equipe de Desenvolvimento de Software. Estipular prazos de entrega e metas para as atividades propostas.|
+|**Critérios de Sucesso**|Gerenciar de forma eficaz a fim de manter o projeto sem atrasos, monitorar a qualidade do _software_ e auxiliar no término do projeto.|
+|**Envolvimento**|Alto.|
+|**Problemas/Comentários**|Alocar tempo eficientemente para que não hajam atrasos.|
+|||
+
+#### 3.5.1 Orientadores
+|||
+|:-:|:-:|
+|**Representantes**|Professora Carla Silva Rocha Aguiar|
+|**Descrição**| Orientação e avaliação do projeto.|
+|**Tipo**|Atual professora da matéria Gestão de Projetos e Portfólios e Métodos de Desenvolvimento de _Software_ na Faculdade do Gama da Universidade de Brasília.|
+|**Responsabilidades**|Orientação e avaliação de ambas partes do grupo perante o projeto proposto.|
+|**Critérios de Sucesso**|Avaliação do projeto ao final do curso.|
+|**Envolvimento**|Médio.|
+|**Problemas/Comentários**|- -|
+|||
+
+### 3.6. Perfis dos usuário
+<p style="text-align: justify;">  São profissionais capacitados e capazes de entender o jargão da área de manutenção das redes.</p>
+
+### 3.7. Necessidades principais dos usuários
+<p style="text-align: justify;">Os técnicos da Giga Candanga precisam ter acesso às informações referentes à rede, bem como a possibilidade de atualizar essas informações.
+
+|Objeto| Ações manuais| Ações automatizadas|
+|:-:|:-:|:-:|
+|Intituições Participantes (IPas)|Criar, visualizar, editar e deletar|-|
+|Contato das Instituições|Criar, visualizar, editar e deletar|Checar correlação com as IPas|
+|Sites|Criar, visualizar, editar e deletar|Checar correlação com IPas|
+|Nobreaks|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
+|Geradores|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
+|Switches|Criar, visualizar, editar e deletar. A visualização deve dispor de portas conectas, fibras conectadas e destino|Checar se está relacionado com um Site válido|
+|Slots dos Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Switch válido|
+|Porta dos Slots Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Slot de Switch válido|
+|Conversores de Interface Gigabit|Criar, visualizar, editar e deletar|Checar se está relacionado com uma PortaSlot e com duas Portas DGOs.
+|Distribuidores Gerais Ópticos (DGO's)|Criar, visualizar, editar e deletar|-|
+|Portas dos DGOs|Criar, visualizar, editar e deletar|Verificar se está relacionado a um DGO válido|
+|Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
+|Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
+|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar queda de um concentrador|
+|Fibras de Uplink|Criar, visualizar, editar e deletar|-|
+|Reservas Técnicas|Criar, visualizar, editar e deletar|-|
+|Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
+|Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
+|Postes|Criar, visualizar, editar e deletar|Alertar rompimento de cabo|
+
+
+### 3.8. Alternativas e Concorrência
+#### 3.8.1 Planilhas
+<p style="text-align: justify;">Antes da execução deste projeto, a gerência era feita através do preenchimento de planilhas. Não se trata de um bom mecanismo de gerenciamento por não se tratar de Sistema Gerenciador de Banco de Dados (SGBD) adequado, o que pode gerar alguns problemas como redundância de dado e, por consequência, inconsistência entre duplicatas, além de não prover segurança no acesso e edição de dados para o usuário. Este sistema também dificulta uma série de atividades que poderiam ser automatizadas se numa aplicação desenvolvida para tal, como checar correlacionamento entre objetos.</p>
+
+### 3.8.2 HPE OneView
+<p style="text-align: justify;">O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
+</p>
+
+### 3.8.3 Google Cloud Platform
+<p style="text-align: justify;">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coka Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</p>
+
 ## 4. Visão geral do produto
 ### 4.1. Perspectiva do produto
+<p style="text-align: justify;"> A aplicação web proporcionará, de uma maneira organizada e inteligente, os dados relativos à infraestrutura de redes GigaCandanga. Os usuários poderão fazer a gestão dos dados de forma automatizada, tornando o processo mais rápido e efetivo. </p>
+
 ### 4.2. Resumo de recursos
+|Benefício para o cliente| Recursos de Suporte|
+|:-:|:-:|
+|Possuir um controle sobre as conexões entre as várias entidades físicas (componentes em campo) do sistema|As conexões serão apresentadas de forma gráfica para o usuário que tiver a permissão|
+|Permitir ao administrador/técnico do sistema sempre estar informado sobre o status das conexões entre todas as entidades|Envio de alertas quando houver queda de conexões entre 2 ou mais pontos da rede|
+|Análise sobre a disponibilidade de construção de novas conexões| Apresentação em mapa dinâmico da viabilidade de construção de uma conexão entre novas entidades|
 ### 4.3. Premissas e dependências
-### 4.4. Custo e Preço
-### 4.5. Licença e Instalação
 ## 5. Recursos do produto
 ## 6. Restrições
-## 7. Intervalos de qualidade
-## 8. Outros requisitos do produto
-### 8.1. Requisitos de usuabilidade
-### 8.2. Requisitos do sistema
-### 8.3. Requisitos de desempenho
-### 8.4. Requisitos de confiabilidade
+## 7. Outros requisitos do produto
+### 7.1. Requisitos de usuabilidade
+### 7.2. Requisitos do sistema
+### 7.3. Requisitos de desempenho
+### 7.4. Requisitos de confiabilidade
+## 8. Referências Bibliográficas
+
+- GigaCandanga. Disponível em:  <https://gigacandanga.net.br/> Acessado em: 22/08/2017.
