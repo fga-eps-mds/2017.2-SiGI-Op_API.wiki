@@ -42,7 +42,7 @@
 <p align = "justify"> O objetivo do projeto é criar uma aplicação web com intuito de ajudar no monitoramento e visualização da rede de fibras óticas GigaCandanga e informar de forma automatizada o que é afetado na rede, com entrega final até o dia 08/12/2017. Como critério o sistema deverá atender os requisitos levantados e o sistema estar 90% testado.
 
 # 5. Produto do Projeto
-<p align = "justify"> A aplicação Web a que irá ser construída tem como público alvo a própria equipe técnica da rede GigaCandanga, que irá gerir e monitorará a rede de fibras óticas através da aplicação. A seguir, os requisitos de alto nível até então coletados:
+<p align = "justify"> A aplicação Web que irá ser construída tem como público alvo a própria equipe técnica da rede GigaCandanga, que irá gerir e monitorará a rede de fibras óticas através da aplicação. A seguir, os requisitos de alto nível até então coletados:
 
 * CRUDs de diversas entidades do contexto da rede (IPAs, Sites, Switches, Fibras);
 * Identificação e visualização dos concentradores, segmentos, acessos e fibras.
