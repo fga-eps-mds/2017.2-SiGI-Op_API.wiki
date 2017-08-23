@@ -113,7 +113,7 @@ E.g:
 <p align="justify">
 * Ao final de uma iteração será criada uma tag a partir da branch master, referenciando uma versão ou uma subversão.
 
-* O nomeamento das tags será baseado no [http://semver.org/lang/pt-BR/](Versionamento Semântico 2.0.0), contendo o número da release, e o número da iteração da seguinte maneira: `v.x.x`
+* O nomeamento das tags será baseado no <a href="http://semver.org/lang/pt-BR/">Versionamento Semântico 2.0.0</a>, contendo o número da release, e o número da iteração da seguinte maneira: `v.x.x`
 
 * A tag criada relacionada a última versão servirá como referência de baseline para o estado estável do projeto invés da branch master.
 
@@ -125,7 +125,7 @@ E.g:
 # 5. Integração Contínua e Deploy Contínuo(CI/CD)
 
 <p align="justify">
-Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [Heroku](https://www.heroku.com/) .
+Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no <a href="https://www.heroku.com/"> Heroku </a> .
 </p>
 
 <p align="justify">
@@ -135,7 +135,7 @@ Os testes contidos no CI no repositório da API contará com os testes unitário
 # 6. Revisão de Código
 
 <p align=justify>
-Para as alterações serem mergidas, o último passo será a revisão de código por um integrante da equipe que não fez parte do desenvolvimento do que foi implementado, o GitHub será utilizado como ferramente de revisão de código o qual vai ocorrer a cada _pull_ _request_ criado por algum membro da equipe, este será reponsável por atribuir como revisor algum membro e o revisor se aprovar o que foi desenvolvido aprovará e somente depois da aprovação será habilitado a opção de mergir para a branch master, o que deverá ser feito pelo próprio revisor.
+Para as alterações serem mergidas, o último passo será a revisão de código por um integrante da equipe que não fez parte do desenvolvimento do que foi implementado, o GitHub será utilizado como ferramente de revisão de código o qual vai ocorrer a cada <i>pull request</i> criado por algum membro da equipe, este será reponsável por atribuir como revisor algum membro e o revisor se aprovar o que foi desenvolvido aprovará e somente depois da aprovação será habilitado a opção de mergir para a branch master, o que deverá ser feito pelo próprio revisor.
 </p>
 
 # 7. Referências
