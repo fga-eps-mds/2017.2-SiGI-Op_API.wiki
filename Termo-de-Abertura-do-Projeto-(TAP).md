@@ -9,6 +9,7 @@
 20/08/2017 | 0.5      | Resumo do cronograma e marcos | Mateus Andrade
 21/08/2017 | 0.6      | Tópico de definição dos Stakeholders| Gustavo Lopes e Guilherme Sant'Ana
 21/08/2017 | 0.7      | Tópico de orçamento | Gustavo Lopes e Guilherme Sant'Ana
+23/08/2017 | 0.8      | Produto do Projeto | Harrison Pedro
 
 ## Sumário
 
@@ -42,8 +43,9 @@
 
 # 5. Produto do Projeto
 <p align = "justify"> A aplicação Web a que irá ser construída tem como público alvo a própria equipe técnica da rede GigaCandanga, que irá gerir e monitorará a rede de fibras óticas através da aplicação. A seguir, os requisitos de alto nível até então coletados:
+
 * CRUDs de diversas entidades do contexto da rede (IPAs, Sites, Switches, Fibras);
-* Identificação e visualização dos concentradores, segmentos, acessos e fibras;
+* Identificação e visualização dos concentradores, segmentos, acessos e fibras.
 
 # 6. Restrições
 
