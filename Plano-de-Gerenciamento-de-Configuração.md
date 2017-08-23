@@ -2,24 +2,35 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-22/08/2017 | 0.1      | Início do documento e Introdução | Mateus Andrade
+22/08/2017 | 0.1      | Estrutura do documento e Introdução | Mateus Andrade
+22/08/2017 | 0.2      | Objetivo e Ferramentas | Mateus Andrade
 
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
-2. [Objetivo]
-3. [Ferramentas]
+2. [Objetivo](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#2-objetivo)
+3. [Ferramentas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-ferramentas)
+    3.1. [Git](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3.1-git)
+    3.2. [GitHub](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3.2-github)
+    3.3. [Travis CI](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3.3-travis-ci)
+    3.4. [Docker](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3.4-docker)
+    3.5. [Chef + Chake](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3.5-chef-+-chake)
+4. [Políticas de Versionamento]
+5. [Integração e Deploy contínuo (CI/CD)]
+6. [Revisão de Código]
+7. [Referências]
 
 
 # 1. Introdução
 
-<p>
+<p align="justify">
 Este documento contém a descrição detalhada da abordagem da Gerência de Configuração adotada no desenvolvimento do projeto, as ferramentas, políticas e métodos utilizados. As políticas serão descritas ao longo do documento assim como as ferramentas serão utilizadas, será descrita as fases envolvidas desde o desenvolvimento até a homologação da aplicação.
 </p>
 
 # 2. Objetivo
 
-<p>
+<p align="justify">
+A Gerência de Configuração é uma área cuja sua função é fornecer apoio ao desenvolvimento, através disso, com boas práticas, ferramentas úteis e políticas bem definidas o processo envolvido garante a qualidade do processo (qualidade interna), na qualidade externa consequentemente na qualidade em uso. Este documento foi elaborado no intuito de descrever uma abordagem detalhada o qual a equipe julgou necessária para assegurar um processo coeso de desenvolvimento.
 </p>
 
 # 3. Ferramentas
