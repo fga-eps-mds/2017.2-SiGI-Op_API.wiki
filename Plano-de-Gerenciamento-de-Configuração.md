@@ -125,7 +125,7 @@ E.g:
 # 5. Integração Contínua e Deploy Contínuo(CI/CD)
 
 <p align="justify">
-Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [Heroku](https://www.heroku.com/).
+Como descrito na seção de ferramentas, o Travis CI será utilizada como ferramenta de Integração Contínua e de Deploy Contínuo para ambiente de produção hospedado no [Heroku](https://www.heroku.com/) .
 </p>
 
 <p align="justify">
