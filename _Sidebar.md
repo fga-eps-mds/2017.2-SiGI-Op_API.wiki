@@ -28,7 +28,8 @@
 
    - [Estrutura Analítica de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/eap)
 
-* [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo)
+* [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo)  
+   - [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/cronograma)
 
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Riscos)
 
