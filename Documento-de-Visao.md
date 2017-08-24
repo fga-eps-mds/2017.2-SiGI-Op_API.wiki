@@ -1,11 +1,10 @@
-
 # Documento de Visão
 
 ### Histórico de Recisões
 | Data | Versão | Descrição | Autor |
 |  :-: |   :-:  |    :-:    |  :-:  |
 |21/08/2017| 0.1 | Criação do Documento| Andrew Lucas|
-|22/08/2017| 0.2 | Elaboração do Documento| Toda a equipe de MDS|
+|22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida|
 
 
 ## Sumário
@@ -95,7 +94,7 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 |Equipe de Gestão do Projeto|Estudantes da disciplina de Gestão de Projeto e Portifólio da Universidade de Brasília|Gerenciar o andamento do projeto, bem como garantir agilidade e qualidade do resultado final|
 |Avaliador|Professora Doutora Carla Rocha|Avaliar o processo de desenvolvimento e resultado final gerado pelo trabalho em conjunto pelas Equipes de Desenvolvimento e de Gestão|
 |Suporte|Coaches|Auxiliar em questões referentes às disciplinas das equipes de desenvolvimento e de gestão que dificultem o andamento do projeto|
-|Cliente|Giga Candanga / Professor Lazerte|Prover as informações necessárias sobre os requisitos de software para que o resultado final atenda suficientemente o usuário final|
+|Cliente|Giga Candanga / Professor Lazarte|Prover as informações necessárias sobre os requisitos de software para que o resultado final atenda suficientemente o usuário final|
 
 ### 3.3. Resumo dos usuários
 Os **usuários** são apenas os técnicos de da Giga Candanga.
@@ -116,7 +115,7 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 |**Problemas/Comentários**|Desenvolver projeto dentro do tempo estipulado/Pouca experiência prévia em desenvolvimento de projetos.|
 |||
 
-#### 3.5.1 Equipe de Gestão de Projetos
+#### 3.5.2 Equipe de Gestão de Projetos
 
 |||
 |:-:|:-:|
@@ -129,7 +128,7 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 |**Problemas/Comentários**|Alocar tempo eficientemente para que não hajam atrasos.|
 |||
 
-#### 3.5.1 Orientadores
+#### 3.5.3 Orientadores
 |||
 |:-:|:-:|
 |**Representantes**|Professora Carla Silva Rocha Aguiar|
