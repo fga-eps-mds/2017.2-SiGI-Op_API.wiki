@@ -92,21 +92,20 @@ Serão mantidos 2 repositórios na organização `fga-gpp-mds` relativos a REST 
 
 # 4.1 Política de Commits
 
-<p align="justify">
-* As mensagens do commit deverão ser em inglês iniciando com o verbo no infinitivo do que foi realizado
-* Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
-
+* <p align="justify">As mensagens do commit deverão ser em inglês iniciando com o verbo no infinitivo do que foi realizado
+</p>
+* <p align="justify">Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
+</p>
 ` $ GIT_COMMITTER_NAME='Jose Silva' GIT_COMMITTER_EMAIL='jose@dominio.com' git commit -m "..." `
 
-* Caso algum bug urgente seja necessário ser corrigido em alguma versão marcada por uma tag deverá ser realizado o `cherry-pick` do commit referenciando o hash do commit e depois disponibilizado diretamente na tag referente a última release.
+* <p align="justify">Caso algum bug urgente seja necessário ser corrigido em alguma versão marcada por uma tag deverá ser realizado o `cherry-pick` do commit referenciando o hash do commit e depois disponibilizado diretamente na tag referente a última release.
+</p>
 
 E.g:
 
 `$ git cherry-pick -x COMMITHASH`
 
 `$ git pull origin v.x.x.x`
-
-</p>
 
 # 4.2 Política de branches, tags e versões
 
