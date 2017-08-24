@@ -96,6 +96,7 @@ Serão mantidos 2 repositórios na organização `fga-gpp-mds` relativos a REST 
 </p>
 * <p align="justify">Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
 </p>
+
 ` $ GIT_COMMITTER_NAME='Jose Silva' GIT_COMMITTER_EMAIL='jose@dominio.com' git commit -m "..." `
 
 * <p align="justify">Caso algum bug urgente seja necessário ser corrigido em alguma versão marcada por uma tag deverá ser realizado o `cherry-pick` do commit referenciando o hash do commit e depois disponibilizado diretamente na tag referente a última release.
@@ -109,7 +110,6 @@ E.g:
 
 # 4.2 Política de branches, tags e versões
 
-<p align="justify">
 * Ao final de uma iteração será criada uma tag a partir da branch master, referenciando uma versão ou uma subversão.
 
 * O nomeamento das tags será baseado no <a href="http://semver.org/lang/pt-BR/">Versionamento Semântico 2.0.0</a>, contendo o número da release, e o número da iteração da seguinte maneira: `v.x.x`
@@ -119,7 +119,6 @@ E.g:
 * Novas features são desenvolvidas a partir da branch master e devem ser mergidas nesta.
 
 * As alterações referentes a bugs corrigidos devem ser mergidas na master, entrando em uma versão de produção somente ao final da iteração, quando uma tag nova será criada.
-</p>
 
 <p align = "center">
 <img src="branches_tags.png" alt="Baseline graph">
