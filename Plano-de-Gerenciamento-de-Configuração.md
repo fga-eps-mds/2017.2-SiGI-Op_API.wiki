@@ -122,6 +122,10 @@ E.g:
 * As alterações referentes a bugs corrigidos devem ser mergidas na master, entrando em uma versão de produção somente ao final da iteração, quando uma tag nova será criada.
 </p>
 
+<p align = "center">
+<img src="branches_tags.png" alt="Baseline graph">
+</p>
+
 # 5. Integração Contínua e Deploy Contínuo(CI/CD)
 
 <p align="justify">
