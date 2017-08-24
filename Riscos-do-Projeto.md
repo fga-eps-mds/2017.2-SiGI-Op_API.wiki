@@ -5,6 +5,7 @@
 | 23/08/2017 | 0.1| Elaboração Inicial | Guilherme Sant'Ana|
 
 # 1. Identificação dos Riscos  
+[comment]: <> (PQP, Isso está uma merda)
 
 | **ID** | **Risco** | **Ocasiona** | **Impacto** | **Nível** |
 | :---: | :---: | --- | :---: | :---:|
