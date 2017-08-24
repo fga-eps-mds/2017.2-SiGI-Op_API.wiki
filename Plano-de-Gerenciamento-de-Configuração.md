@@ -92,10 +92,9 @@ Serão mantidos 2 repositórios na organização `fga-gpp-mds` relativos a REST 
 
 # 4.1 Política de Commits
 
-* <p align="justify">As mensagens do commit deverão ser em inglês iniciando com o verbo no infinitivo do que foi realizado
-</p>
-* <p align="justify">Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
-</p>
+* As mensagens do commit deverão ser em inglês iniciando com o verbo no infinitivo do que foi realizado
+
+* Commits oriundos de trabalhos em pareamento deverá ser feito por uma das pessoas que participou do pareamento indicando a outra pessoal que também trabalhou, deverá ser feito com o seguinte comando:
 
 ` $ GIT_COMMITTER_NAME='Jose Silva' GIT_COMMITTER_EMAIL='jose@dominio.com' git commit -m "..." `
 
