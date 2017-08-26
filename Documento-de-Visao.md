@@ -5,6 +5,7 @@
 |  :-: |   :-:  |    :-:    |  :-:  |
 |21/08/2017| 0.1 | Criação do Documento| Andrew Lucas|
 |22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida|
+|26/08/2017| 0.2.1 | Correção de erros ortográficos | Filipe Toyoshima |
 
 
 ## Sumário
@@ -81,7 +82,7 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 | **o**|SiGI-Op é um sistema web|
 | **que** |gerencia os dados da estrutura da rede GigaCandanga|
 | **diferente**|do método já utilizado por eles|
-| **nosso produto** |permitirá uma melhor gerência dos dados da rede, e por consegquencia, uma melhor integração, entendimento e reuso dos dados|
+| **nosso produto** |permitirá uma melhor gerência dos dados da rede, e por consequência, uma melhor integração, entendimento e reuso dos dados|
 ## 3. Descrição das partes associadas e dos usuários
 
 ### 3.1. Demográficos de mercado
@@ -141,7 +142,7 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 |||
 
 ### 3.6. Perfis dos usuário
-<p style="text-align: justify;">  São profissionais capacitados e capazes de entender o jargão da área de manutenção das redes.</p>
+<p style="text-align: justify;">  São profissionais capacitados e capazes de entender os termos técnicos da área de manutenção das redes.</p>
 
 ### 3.7. Necessidades principais dos usuários
 <p style="text-align: justify;">Os técnicos da Giga Candanga precisam ter acesso às informações referentes à rede, bem como a possibilidade de atualizar essas informações.
@@ -171,14 +172,14 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 
 ### 3.8. Alternativas e Concorrência
 #### 3.8.1 Planilhas
-<p style="text-align: justify;">Antes da execução deste projeto, a gerência era feita através do preenchimento de planilhas. Não se trata de um bom mecanismo de gerenciamento por não se tratar de Sistema Gerenciador de Banco de Dados (SGBD) adequado, o que pode gerar alguns problemas como redundância de dado e, por consequência, inconsistência entre duplicatas, além de não prover segurança no acesso e edição de dados para o usuário. Este sistema também dificulta uma série de atividades que poderiam ser automatizadas se numa aplicação desenvolvida para tal, como checar correlacionamento entre objetos.</p>
+<p style="text-align: justify;">Antes da execução deste projeto, a gerência era feita através do preenchimento de planilhas. Não se trata de um bom mecanismo de gerenciamento por não se tratar de um Sistema Gerenciador de Banco de Dados (SGBD) adequado, o que pode gerar alguns problemas como redundância de dado e, por consequência, inconsistência entre duplicatas, além de não prover segurança no acesso e edição de dados para o usuário. Este sistema também dificulta uma série de atividades que poderiam ser automatizadas se numa aplicação desenvolvida para tal, como checar correlacionamento entre objetos.</p>
 
 ### 3.8.2 HPE OneView
 <p style="text-align: justify;">O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
 </p>
 
 ### 3.8.3 Google Cloud Platform
-<p style="text-align: justify;">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coka Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</p>
+<p style="text-align: justify;">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coca-Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</p>
 
 ## 4. Visão geral do produto
 ### 4.1. Perspectiva do produto
