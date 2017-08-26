@@ -3,6 +3,7 @@
 21/08/2017 | 0.1      | Quadro de Presença | Felipe Osório
 21/08/2017 | 0.2      | Cronograma | Felipe Osório
 22/08/2017 | 0.3      | Atualização do cronograma | Felipe Osório, Harrison Pedro
+26/08/2017 | 0.4      | Adição da introdução | Felipe Osório
 
 ## 1. Introdução
 
