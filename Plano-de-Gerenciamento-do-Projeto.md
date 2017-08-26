@@ -17,4 +17,5 @@
 # 2. Ciclo de Vida do Projeto
 
 <p align="justify"> Para um melhor controle gerencial, um gerente de projeto pode dividir o projeto em fases, onde essas fases são conhecidas como ciclo de vida do projeto. O ciclo de vida do projeto é composto por uma série de fases pela qual o projeto irá passar, desde o seu início, até o seu término.
-<p align="justify"> Um ciclo de vida define trabalho técnico a ser realizado em suas fases, quem está envolvido em cada fase, quando as entregas devem ser geradas e como devem ser revisadas, verificadas e validadas, e entre outros.
+<p align="justify"> Um ciclo de vida define trabalho técnico a ser realizado em suas fases, quem está envolvido em cada fase, quando as entregas devem ser geradas e como devem ser revisadas, verificadas e validadas, e entre outros. De acordo com o PMBOK, um ciclo de vida genérico possui quatro fases: 
+<img src="http://i.imgur.com/AooOODN.png">
