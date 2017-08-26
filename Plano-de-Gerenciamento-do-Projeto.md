@@ -15,3 +15,6 @@
 <p align="justify"> Esse documento tem como objetivo definir como o projeto será executado, controlado, monitorado e encerrado levando em consideração todas as áreas de conhecimento do projeto, e também o atual documento pode ser descrito como um processo de documentação das ações necessárias para definir, preparar, integrar e coordenar todos os planos auxiliares. </p>
 
 # 2. Ciclo de Vida do Projeto
+
+<p align="justify"> Para um melhor controle gerencial, um gerente de projeto pode dividir o projeto em fases, onde essas fases são conhecidas como ciclo de vida do projeto. O ciclo de vida do projeto é composto por uma série de fases pela qual o projeto irá passar, desde o seu início, até o seu término.
+<p align="justify"> Um ciclo de vida define trabalho técnico a ser realizado em suas fases, quem está envolvido em cada fase, quando as entregas devem ser geradas e como devem ser revisadas, verificadas e validadas, e entre outros.
