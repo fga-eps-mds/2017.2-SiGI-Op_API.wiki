@@ -20,4 +20,4 @@
 <p align="justify"> Um ciclo de vida define trabalho técnico a ser realizado em suas fases, quem está envolvido em cada fase, quando as entregas devem ser geradas e como devem ser revisadas, verificadas e validadas, e entre outros. De acordo com o PMBOK, um ciclo de vida genérico possui quatro fases: Início do projeto, organização e preparação, execução do trabalho e encerramento do projeto.
 
 <img src="http://i.imgur.com/AooOODN.png">
-Ciclo de Vida]
+Ciclo de Vida e suas fases
