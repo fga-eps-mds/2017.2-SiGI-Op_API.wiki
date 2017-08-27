@@ -5,6 +5,8 @@
 26/08/2017 | 0.1      | Início do documento | Harrison Pedro
 26/08/2017 | 0.2      | Ciclo de Vida do Projeto | Harrison Pedro
 27/08/2016 | 0.3      | Linhas de Base           | Harrison Pedro
+27/08/2016 | 0.4      | Manutenção das Linhas de Base           | Harrison Pedro
+27/08/2016 | 0.5      | Planos de Gerenciamento           | Harrison Pedro
 
 
 ## Sumário
@@ -12,6 +14,7 @@
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
 3. [Linhas de Base](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#3-linhas-de-base)
 4. [Manutenção da Integridade das Linhas de Base](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#4-manuten%C3%A7%C3%A3o-da-integridade-das-linhas-de-base)
+5. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
 
    
 # 1. Introdução
@@ -66,3 +69,36 @@ Linha de Base de Custo | Define a somatória de todo o custo necessário para a 
 
 
 # 4. Manutenção da Integridade das Linhas de Base
+
+<p align="justify"> A linha de base de Escopo será controlada a partir das versões dos documentos associados ao Escopo. Para garantir que todas as ações estipuladas estejam dentro do escopo, haverá reuniões com intuito de verificar e validar a implementação das mesmas, para que não ocorra fuga de escopo, de acordo com o cliente. Mas caso o próprio cliente desejar modificar um item no escopo do projeto, a equipe de Gestão irá verificar o impacto tanto nos riscos, quanto nos custos e tempo.
+<p align="justify"> A linha de base do Cronograma será controlada a partir do tempo estipulado paras as ações que estão sendo executadas.
+<p align="justify"> A linha de base de Custos será controlada a partir de registros dos custos de cada atividade, verificando seu valor agregado.
+
+# 5. Planos de Gerenciamento
+
+* [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Projeto)
+
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Escopo)
+
+   - [Estrutura Analítica de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/eap)
+
+* [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo)  
+   - [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/cronograma)
+
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Riscos)
+
+   - [Riscos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Riscos-do-Projeto)
+
+* [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Custos)
+
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Qualidade)
+
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+
+  - [Plano de treinamento](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Treinamento)
+
+* [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Configuração)
+
+* [Plano de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Integração)
+
+* [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
