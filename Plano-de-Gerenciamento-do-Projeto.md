@@ -28,3 +28,11 @@
 Na segunda fase, será utilizado o Scrum e Extreme Programming (XP). A grande diferença entre essas fases são:
 
 * Na segunda fase, será utilizado os princípios e práticas ágeis para o desenvolvimento do software, logo o monitoramento realizado será em grande parte focado na qualidade e produtividade da equipe.
+
+**Fase Ciclo de Vida** | **Metodologia** | **EAP** | **Entregas**
+---------|------------|---------------|---------------
+**Concepção do Projeto** | RUP (Iniciação)      | Documentação do Projeto | R1
+**Definição da Arquitetura** | RUP (Elaboração)     | Documentação do Projeto (Planejamento do Projeto) | R1
+**Início da Construção** | RUP (Construção)     | Construção do Software | R1
+**Desenvolvimento** | Scrum/XP  | Elaboração e Construção do Software | R2
+**Fechamento do Projeto** | Scrum/XP | Realização de testes automatizados | R2
