@@ -4,11 +4,13 @@
 ---------|------------|---------------|---------------
 26/08/2017 | 0.1      | Início do documento | Harrison Pedro
 26/08/2017 | 0.2      | Ciclo de Vida do Projeto | Harrison Pedro
+27/08/2016 | 0.3      | Linhas de Base           | Harrison Pedro
 
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
+3. [Linhas de Base](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#3-linhas-de-base)
 
    
 # 1. Introdução
@@ -36,3 +38,17 @@ Na segunda fase, será utilizado o Scrum e Extreme Programming (XP). A grande di
 **Início da Construção** | RUP (Construção)     | Construção do Software | R1
 **Desenvolvimento** | Scrum/XP  | Elaboração e Construção do Software | R2
 **Fechamento do Projeto** | Scrum/XP | Realização de testes automatizados | R2
+
+# 3. Linhas de Base
+
+<p align="justify"> Linha de base é um modelo que tem como objetivo servir de base para acompanhamento do projeto, ou seja, um caminho pelo qual o projeto deverá seguir.
+<p align="justify"> A linha de base permite a comparação entre o que foi "previsto" e o que foi "realizado" e prover elementos de avaliação tanto para o projeto em andamento quanto para projetos semelhantes.
+
+**Baseline** | **Descrição** 
+---------|------------|
+Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente (EAP).
+Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. 
+Baseline de Custo | Define a somatória de todo o custo necessário para a execução do projeto. 
+
+<p align="justify"> As baselines do projeto estão descritas nos seus respectivos Planos de Gerenciamento.</p>
+
