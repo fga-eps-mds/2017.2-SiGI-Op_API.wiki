@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 26/08/2017 | 0.1      | Início do documento | Harrison Pedro
+26/08/2017 | 0.2      | Ciclo de Vida do Projeto | Harrison Pedro
 
 
 ## Sumário
