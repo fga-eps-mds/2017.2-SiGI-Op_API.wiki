@@ -61,3 +61,5 @@ Linha de Base de Custo | Define a somatória de todo o custo necessário para a 
 ## 3.2. Linha de Base do Cronograma
 
 <p align="center"><img src="http://i.imgur.com/Pccn1f1.png" width=1400>
+
+## 3.3. Linha de Base do Custo
