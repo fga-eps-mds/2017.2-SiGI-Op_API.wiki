@@ -12,6 +12,7 @@
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
 3. [Linhas de Base](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto#3-linhas-de-base)
 
+
    
 # 1. Introdução
 
@@ -52,3 +53,9 @@ Baseline de Custo | Define a somatória de todo o custo necessário para a execu
 
 <p align="justify"> As baselines do projeto estão descritas nos seus respectivos Planos de Gerenciamento.</p>
 
+## 3.1. Linha de Base do Escopo
+
+<p align="center"> <img src="http://i.imgur.com/DZNfGTy.png" width=1400>
+<p align="center"> EAP - Versão 0.2
+
+## 3.2. Linha de Base do Cronograma
