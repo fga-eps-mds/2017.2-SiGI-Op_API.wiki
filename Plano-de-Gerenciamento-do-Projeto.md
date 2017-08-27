@@ -45,13 +45,13 @@ Na segunda fase, será utilizado o Scrum e Extreme Programming (XP). A grande di
 <p align="justify"> Linha de base é um modelo que tem como objetivo servir de base para acompanhamento do projeto, ou seja, um caminho pelo qual o projeto deverá seguir.
 <p align="justify"> A linha de base permite a comparação entre o que foi "previsto" e o que foi "realizado" e prover elementos de avaliação tanto para o projeto em andamento quanto para projetos semelhantes.
 
-**Baseline** | **Descrição** 
+**Linha de Base** | **Descrição** 
 ---------|------------|
-Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente (EAP).
-Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. 
-Baseline de Custo | Define a somatória de todo o custo necessário para a execução do projeto. 
+Linha de Base de Escopo| Compreende o escopo do projeto e do produto definido com o cliente (EAP).
+Linha de Base de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. 
+Linha de Base de Custo | Define a somatória de todo o custo necessário para a execução do projeto. 
 
-<p align="justify"> As baselines do projeto estão descritas nos seus respectivos Planos de Gerenciamento.</p>
+<p align="justify"> As Linhas de Base do projeto estão descritas nos seus respectivos Planos de Gerenciamento.</p>
 
 ## 3.1. Linha de Base do Escopo
 
@@ -59,3 +59,6 @@ Baseline de Custo | Define a somatória de todo o custo necessário para a execu
 <p align="center"> EAP - Versão 0.2
 
 ## 3.2. Linha de Base do Cronograma
+
+<p align="center"><img src="http://i.imgur.com/Pccn1f1.png" width=1400>
+<p align="center"> Cronograma
