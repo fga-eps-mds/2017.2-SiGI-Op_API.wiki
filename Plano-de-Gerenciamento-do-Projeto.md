@@ -24,5 +24,7 @@
 
 <p align="center"> Ciclo de Vida e suas fases
 
-<p align="justify"> Esse projeto faz parte da integração de duas disciplinas chamadas de Metodologia de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP), e ao decorrer do mesmo será utilizada duas metodologias distintas em tempos separados. Na primeira fase será utilizada o Processo Unificado com o framework Rational Unified Process (RUP), onde o mesmo está organizado em quatro fases: <b>Iniciação, <b>Elaboração, <b>Construção e <b>Transição. Na segunda fase, será utilizado o Scrum e Extreme Programming (XP). A grande diferença entre essas fases são:
+<p align="justify"> Esse projeto faz parte da integração de duas disciplinas chamadas de Metodologia de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP), e ao decorrer do mesmo será utilizada duas metodologias distintas em tempos separados. Na primeira fase será utilizada o Processo Unificado com o framework Rational Unified Process (RUP), onde o mesmo está organizado em quatro fases: <b>Iniciação, Elaboração, Construção e Transição</b>. 
+Na segunda fase, será utilizado o Scrum e Extreme Programming (XP). A grande diferença entre essas fases são:
+
 * Na segunda fase, será utilizado os princípios e práticas ágeis para o desenvolvimento do software, logo o monitoramento realizado será em grande parte focado na qualidade e produtividade da equipe.
