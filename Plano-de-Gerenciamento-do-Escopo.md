@@ -26,9 +26,16 @@
 
 # 1. Introdução
 
-# 2. Processo de Gerenciamneto do Escopo
+Esse documento tem o intuito de fornecer maiores detalhes sobre o escopo do projeto, ao indicar o que deve ou não ser feito no produto a ser construído. O objetivo geral desse plano, segundo o PMBOK, é relacionado a definição e controle do que deve ou não ser incluso no projeto.
+
+# 2. Processo de Gerenciamento do Escopo
+
+O PMBOK apresenta um processo com uma série de subprocessos para gerenciamento do escopo, elas estão representadas na figura abaixo e serão seguidas pela equipe.
+
+!(Processo)[]
 
 # 3. Planejamento do Gerenciamento do Escopo
+
 
 # 4. Definição do escopo
 
