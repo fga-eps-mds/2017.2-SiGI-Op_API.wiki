@@ -28,3 +28,9 @@
 <img src="http://i.imgur.com/EDiRozD.png" height="30">| _Google Hangouts_ | Principal meio de comunicação de reuniões não presenciais tanto entre as equipes quanto com o cliente             | 
 <img src="http://i.imgur.com/iKocaMG.png" height="30">| _Telegram_           | Meio de comunição textual secundário apenas entre as equipes            | 
 <img src="http://i.imgur.com/dXb2AIA.png" height="30">| _GitHub_          | Versionamento do código e apresentação da Wiki                        |  
+
+# 4. Estratégias de Comunicação
+
+## Comunicação Interna
+
+## Comunicação Externa
