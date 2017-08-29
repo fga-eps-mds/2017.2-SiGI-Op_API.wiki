@@ -51,10 +51,12 @@ Este artefato apresenta uma visão geral e detalhada da arquitetura do software 
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
-<p style="text-align: justify;">O sistema que irá ser desenvolvido tem como meta, ser soportado pelos navegadores web, como Google Chrome, Mozila Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualição de todo o sistema.</p>
+<p style="text-align: justify;">
+O sistema que irá ser desenvolvido tem como meta, ser soportado pelos navegadores web, como Google Chrome, Mozila Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualição de todo o sistema.
 
 ### 3.2 Restrições da Arquitetura
-<p style="text-align: justify;">A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
+<p style="text-align: justify;">
+A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
 
 Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </p>
 ## 4. Visão dos Casos de Uso
