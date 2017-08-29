@@ -24,7 +24,7 @@
 **Logo** |  **Ferramenta**  |                           **Objetivo**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:| 
 <img src="http://i.imgur.com/D6GrIoN.png" height="30"> |_Slack_        | Principal meio de comunicação textual entre as equipes e o cliente |
-X| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
+<img src="http://i.imgur.com/AcH5tvh.png" height="30"| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
 X| _Google Hangouts_ | Principal meio de comunicação de reuniões não presenciais tanto entre as equipes quanto com o cliente             | 
 X| _Telegram_           | Meio de comunição textual secundário apenas entre as equipes            | 
 X| _GitHub_          | Versionamento do código e apresentação da Wiki                        |  
