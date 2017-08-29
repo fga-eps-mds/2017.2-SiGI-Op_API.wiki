@@ -38,9 +38,9 @@
 ### 1.3. Definições, acrônimos e abreviações]
 <p style="text-align: justify;">
 
-**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.
-**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas. 
-**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.
+**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.  
+**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.  
+**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.  
 
 ### 1.4. Referências
 <p style="text-align: justify;">
