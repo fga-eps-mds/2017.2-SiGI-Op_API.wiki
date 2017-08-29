@@ -25,6 +25,6 @@
 :----:|:----------------:|:---------------------------------------------------------------------:| 
 <img src="http://i.imgur.com/D6GrIoN.png" height="30"> |_Slack_        | Principal meio de comunicação textual entre as equipes e o cliente |
 <img src="http://i.imgur.com/AcH5tvh.png" height="30">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
-X| _Google Hangouts_ | Principal meio de comunicação de reuniões não presenciais tanto entre as equipes quanto com o cliente             | 
-X| _Telegram_           | Meio de comunição textual secundário apenas entre as equipes            | 
-X| _GitHub_          | Versionamento do código e apresentação da Wiki                        |  
+<img src="http://i.imgur.com/EDiRozD.png" height="30">| _Google Hangouts_ | Principal meio de comunicação de reuniões não presenciais tanto entre as equipes quanto com o cliente             | 
+<img src="http://i.imgur.com/iKocaMG.png" height="30">| _Telegram_           | Meio de comunição textual secundário apenas entre as equipes            | 
+<img src="http://i.imgur.com/dXb2AIA.png" height="30">| _GitHub_          | Versionamento do código e apresentação da Wiki                        |  
