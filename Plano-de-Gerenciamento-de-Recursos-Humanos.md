@@ -34,8 +34,6 @@
 | Eduardo Lima  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Gabriel Alves | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 
-## 4.3 Matriz de Responsabilidade
-
 # 5. Treinamentos
 
 # 6. Reconhecimento e recompensas
