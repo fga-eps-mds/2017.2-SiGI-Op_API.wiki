@@ -47,6 +47,8 @@
 
 * [Plano de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Integração)
 
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Comunicação)
+
 * [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 ----
 
