@@ -1,7 +1,7 @@
 ### Histórico de Revisões
 | Data | Versão | Descrição | Autor |
 |  :-: |   :-:  |    :-:    |  :-:  |
-|21/08/2017| 0.1 | Primeira versão do cronograma | Felipe Osório|
+|29/08/2017| 0.1 | Primeira versão do cronograma | Felipe Osório|
 
 ## Cronograma versão 1
 
