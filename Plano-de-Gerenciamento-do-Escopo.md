@@ -45,6 +45,10 @@ Possui como artefatos de entrada os [Planos de Gerenciamento de Projeto](https:/
 
 # 2.2. Coletar os Requisitos
 
+Essa atividade consiste na coleta de requisitos do sistema a ser desenvolvido, utilizando de diferentes técnicas para que a coleta seja efetiva. A reunião com cliente e revisão de documentos fornecidos pelo mesmo é essencial nessa etapa, já que ele quem descreverá o que deve ser construído pela equipe.
+
+O cliente já possui alguns requisitos levantados e detalhados em documentos próprios, eles estão transcritos no [Documento]().
+
 # 2.3. Definição do escopo
 
 # 2.4. Criação da EAP
