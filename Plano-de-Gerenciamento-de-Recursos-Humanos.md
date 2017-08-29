@@ -3,10 +3,16 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 26/08/2017 | 0.1 | Estrutura do documento | Felipe Osório |
+| 29/08/2017 | 0.2 | Introdução, origem dos recursos e treinamento | Felipe Osório |
 
 # 1. Introdução
 
+O propósito do plano de gerenciamento de recursos humanos é definir e expor os papéis e responsabilidades das pessoas envolvidas ao longo do projeto, assim como estes recursos serão alocados, gerenciados e monitorados
+
 # 2. Origem dos recursos
+
+Para o desenvolvimento desse projeto será utilizado ao todo 12 pessoas, onde 5 serão alunos de Gerenciamento de Portfólio e Projeto de Software (GPP) e as outras 7 serão alunos de Métodos de Desenvolvimento de Software(MDS).
+Cada uma dessas duas equipes possuem tarefas diferentes a se desempenhar, como também conhecimentos técnicos diferentes, conhecimentos esses que irão se complementar ao longo do projeto.
 
 # 3. Ciclo de vida 
 
@@ -36,6 +42,7 @@
 
 # 5. Treinamentos
 
-# 6. Reconhecimento e recompensas
+Os treinamentos serão ministrados pela equipe de GPP, com a finalidade de nivelar o conhecimento técnico da equipe de MDS. Mais detalhes sobre os treinamentos está disponível no [Plano de treinamento](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Treinamento)
 
-# 7. Referência Bibliográfica
+
+# 6. Referência Bibliográfica
