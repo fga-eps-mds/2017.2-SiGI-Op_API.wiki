@@ -34,9 +34,9 @@
 4.3. [Premissas e dependências](#43-premissas-e-depend%C3%AAncias)  
 5. [Recursos do produto](#5-recursos-do-produto)  
 6. [Restrições](#6-restri%C3%A7%C3%B5es)  
-6.1 [Restrições de Implementação](#61-restri%C3%A7%C3%B5es-de-implementa%C3%A7%C3%A3o)
-6.2 [Restrições de Tempo](#62-restri%C3%A7%C3%B5es-de-tempo)
-6.3 [Restrições de Escopo](#63-restri%C3%A7%C3%A3o-do-escopo)
+6.1. [Restrições de Implementação](#61-restri%C3%A7%C3%B5es-de-implementa%C3%A7%C3%A3o)<br>
+6.2. [Restrições de Tempo](#62-restri%C3%A7%C3%B5es-de-tempo)<br>
+6.3. [Restrições de Escopo](#63-restri%C3%A7%C3%A3o-do-escopo)
 7. [Outros requisitos do produto](#7-outros-requisitos-do-produto) 
 (Não fazer agora)  
 7.1. [Requisitos de usuabilidade](#71-requisitos-de-usuabilidade)  
