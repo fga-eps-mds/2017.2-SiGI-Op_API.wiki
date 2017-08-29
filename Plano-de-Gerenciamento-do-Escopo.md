@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 27/08/2017 | 0.1      | Início do documento | Gustavo Lopes
+29/08/2017 | 0.1      | Adição do processo e descrição de etapas | Gustavo Lopes
 
 
 ## Sumário
@@ -13,13 +14,15 @@
 
   2.1. [Planejamento do Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#21-planejamento-do-gerenciamento-do-escopo)
   
-  2.2. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#22-processo-de-gerenciamento-do-escopo)
+  2.2. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#22-coletar-os-requisitos)
+
+  2.3. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#23-definição-do-escopo)
   
-  2.3. [Criação da EAP](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#23-criação-da-eap)
+  2.4. [Criação da EAP](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#24-criação-da-eap)
   
-  2.4. [Validação do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#24-valadação-do-escopo)
+  2.5. [Validação do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#25-validação-do-escopo)
   
-  2.5. [Controle do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#25-controle-do-escopo)
+  2.6. [Controle do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#26-controle-do-escopo)
 
 3. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#3-referências-bibliográficas)
 
@@ -32,17 +35,22 @@ Esse documento tem o intuito de fornecer maiores detalhes sobre o escopo do proj
 
 O PMBOK apresenta um processo com uma série de subprocessos para gerenciamento do escopo, elas estão representadas na figura abaixo e serão seguidas pela equipe.
 
-![Processo]()
+![Processo de gerenciamento de escopo](http://i.imgur.com/f1H6DFm.png)
 
 # 2.1. Planejamento do Gerenciamento do Escopo
 
+Essa etapa tem como função criar um plano de gerenciamento que documenta como o escopo será definido, validado e controlado, onde tal plano é construído pela equipe de gerência ao registrar o interesse dos stakeholders do projeto. 
 
-# 2.2. Definição do escopo
+Possui como artefatos de entrada os [Planos de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto) e [Termo de Abertura de Projeto](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Termo-de-Abertura-do-Projeto-(TAP)), e produz como saída a [_EAP_](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/eap).
 
-# 2.3. Criação da EAP
+# 2.2. Coletar os Requisitos
 
-# 2.4. Validação do escopo
+# 2.3. Definição do escopo
 
-# 2.5. Controle do escopo
+# 2.4. Criação da EAP
+
+# 2.5. Validação do escopo
+
+# 2.6. Controle do escopo
 
 # 3. Referências Bibliográficas
