@@ -6,6 +6,7 @@
 |21/08/2017| 0.1 | Criação do Documento| Andrew Lucas|
 |22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida|
 |26/08/2017| 0.2.1 | Correção de erros ortográficos | Filipe Toyoshima |
+|29/08/2017|0.3|Adição do tópico 5 e correção do 3.7| Filipe Toyoshima |
 
 
 ## Sumário
@@ -146,29 +147,29 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 
 ### 3.7. Necessidades principais dos usuários
 <p style="text-align: justify;">Os técnicos da Giga Candanga precisam ter acesso às informações referentes à rede, bem como a possibilidade de atualizar essas informações.
+É necessário um mecanismo de criação, revisão e atualização dos seguintes objetos:
 
-|Objeto| Ações manuais| Ações automatizadas|
-|:-:|:-:|:-:|
-|Intituições Participantes (IPas)|Criar, visualizar, editar e deletar|-|
-|Contato das Instituições|Criar, visualizar, editar e deletar|Checar correlação com as IPas|
-|Sites|Criar, visualizar, editar e deletar|Checar correlação com IPas|
-|Nobreaks|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
-|Geradores|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
-|Switches|Criar, visualizar, editar e deletar. A visualização deve dispor de portas conectas, fibras conectadas e destino|Checar se está relacionado com um Site válido|
-|Slots dos Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Switch válido|
-|Porta dos Slots Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Slot de Switch válido|
-|Conversores de Interface Gigabit|Criar, visualizar, editar e deletar|Checar se está relacionado com uma PortaSlot e com duas Portas DGOs.
-|Distribuidores Gerais Ópticos (DGO's)|Criar, visualizar, editar e deletar|-|
-|Portas dos DGOs|Criar, visualizar, editar e deletar|Verificar se está relacionado a um DGO válido|
-|Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
-|Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
-|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar queda de um concentrador|
-|Fibras de Uplink|Criar, visualizar, editar e deletar|-|
-|Reservas Técnicas|Criar, visualizar, editar e deletar|-|
-|Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
-|Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
-|Postes|Criar, visualizar, editar e deletar|Alertar rompimento de cabo|
+* Instituições Participantes
+* Contatos das Instituições
+* Sites
+* Nobreaks
+* Geradores
+* Switches
+* Slots dos switches
+* Portas dos slots
+* Conversores de Interface Gigabit
+* Distribuidores Gerais Ópticos
+* Portas dos DGOs
+* Fibras Ópticas
+* Cabos de Fibras Ópticas
+* Segmentos
+* Fibras de Uplink
+* Reservas Técnicas
+* Caixas de Emenda
+* Caixas Subterrâneas
+* Postes
 
+Além disso, é necessário que a aplicação mantenha a integridade com a realidade entre os objetos relacionados, não permitindo a criação de um objeto dependente de outro.
 
 ### 3.8. Alternativas e Concorrência
 #### 3.8.1 Planilhas
@@ -193,7 +194,34 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 |Análise sobre a disponibilidade de construção de novas conexões| Apresentação em mapa dinâmico da viabilidade de construção de uma conexão entre novas entidades|
 ### 4.3. Premissas e dependências
 ## 5. Recursos do produto
+Para atender a demanda do usuário final, o produto deverá dispor dos seguintes recursos sobre os objetos descritos:
+
+|Objeto| Ações manuais| Ações automatizadas|
+|:-:|:-:|:-:|
+|Intituições Participantes (IPas)|Criar, visualizar, editar e deletar|-|
+|Contato das Instituições|Criar, visualizar, editar e deletar|Checar correlação com as IPas|
+|Sites|Criar, visualizar, editar e deletar|Checar correlação com IPas|
+|Nobreaks|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
+|Geradores|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
+|Switches|Criar, visualizar, editar e deletar. A visualização deve dispor de portas conectas, fibras conectadas e destino|Checar se está relacionado com um Site válido|
+|Slots dos Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Switch válido|
+|Porta dos Slots Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Slot de Switch válido|
+|Conversores de Interface Gigabit|Criar, visualizar, editar e deletar|Checar se está relacionado com uma PortaSlot e com duas Portas DGOs.
+|Distribuidores Gerais Ópticos (DGO's)|Criar, visualizar, editar e deletar|-|
+|Portas dos DGOs|Criar, visualizar, editar e deletar|Verificar se está relacionado a um DGO válido|
+|Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
+|Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
+|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar queda de um concentrador|
+|Fibras de Uplink|Criar, visualizar, editar e deletar|-|
+|Reservas Técnicas|Criar, visualizar, editar e deletar|-|
+|Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
+|Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
+|Postes|Criar, visualizar, editar e deletar|Alertar rompimento de cabo|
+
 ## 6. Restrições
+### 6.1 Restrições de Implementação
+### 6.2 Restrições de Tempo
+### 6.3 Restrição do Escopo
 ## 7. Outros requisitos do produto
 ### 7.1. Requisitos de usuabilidade
 ### 7.2. Requisitos do sistema
