@@ -7,10 +7,11 @@
 |22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida|
 |26/08/2017| 0.2.1 | Correção de erros ortográficos | Filipe Toyoshima |
 |29/08/2017|0.3|Adição do tópico 5 e correção do 3.7| Filipe Toyoshima |
+|29/08/2017|0.4|Adição do tópico 6|Filipe Toyoshima|
 
 
 ## Sumário
-1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
+1. [Introdução](#1-introdu%C3%A7%C3%A3o)
 1.1. [Objetivo](#11-objetivo)  
 1.2. [Escopo](#12-escopo)  
 1.3. [Visão Geral](#13-vis%C3%A3o-geral)
@@ -32,9 +33,10 @@
 4.2. [Resumo de recursos](#42-resumo-de-recursos)  
 4.3. [Premissas e dependências](#43-premissas-e-depend%C3%AAncias)  
 5. [Recursos do produto](#5-recursos-do-produto)  
-(Não fazer agora)  
 6. [Restrições](#6-restri%C3%A7%C3%B5es)  
-(Não fazer agora)
+6.1 [Restrições de Implementação](#61-restri%C3%A7%C3%B5es-de-implementa%C3%A7%C3%A3o)
+6.2 [Restrições de Tempo](#62-restri%C3%A7%C3%B5es-de-tempo)
+6.3 [Restrições de Escopo](#63-restri%C3%A7%C3%A3o-do-escopo)
 7. [Outros requisitos do produto](#7-outros-requisitos-do-produto) 
 (Não fazer agora)  
 7.1. [Requisitos de usuabilidade](#71-requisitos-de-usuabilidade)  
@@ -195,7 +197,6 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 ### 4.3. Premissas e dependências
 ## 5. Recursos do produto
 Para atender a demanda do usuário final, o produto deverá dispor dos seguintes recursos sobre os objetos descritos:
-
 |Objeto| Ações manuais| Ações automatizadas|
 |:-:|:-:|:-:|
 |Intituições Participantes (IPas)|Criar, visualizar, editar e deletar|-|
@@ -211,17 +212,21 @@ Para atender a demanda do usuário final, o produto deverá dispor dos seguintes
 |Portas dos DGOs|Criar, visualizar, editar e deletar|Verificar se está relacionado a um DGO válido|
 |Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
 |Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
-|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar queda de um concentrador|
+|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar possibilidade de falha com base em Machine Learning|
 |Fibras de Uplink|Criar, visualizar, editar e deletar|-|
 |Reservas Técnicas|Criar, visualizar, editar e deletar|-|
 |Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
 |Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
-|Postes|Criar, visualizar, editar e deletar|Alertar rompimento de cabo|
+|Postes|Criar, visualizar, editar e deletar|-|
 
 ## 6. Restrições
 ### 6.1 Restrições de Implementação
+A implementação ocorrerá em aplicação web, utilizando apenas ferramentas de acesso gratuíto para o desenvolvimento da aplicação.
 ### 6.2 Restrições de Tempo
+O projeto se encontra no tempo hábil de aproximadamente 3 meses de desenvolvimento, tendo entrega marcada para o dia 14 de Dezembro de 2017.
 ### 6.3 Restrição do Escopo
+O escopo da equipe de desenvolvimento se retringe apenas ao que ocorre dentro da aplicação, não sendo responsável pela atualização dos dados da rede ou a qualquer atividade que se refira a algo fora do funcionamento pré-determinado da aplicação.
+
 ## 7. Outros requisitos do produto
 ### 7.1. Requisitos de usuabilidade
 ### 7.2. Requisitos do sistema
