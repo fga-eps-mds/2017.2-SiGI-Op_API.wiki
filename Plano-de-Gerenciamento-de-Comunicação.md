@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 29/08/2017 | 0.1      | Início do documento | Harrison Pedro
+29/08/2017 | 0.2     | Introdução, Objetivo e Ferramenta | Harrison Pedro
 
 ## Sumário
 
