@@ -4,12 +4,15 @@
 ---------|------------|---------------|---------------
 29/08/2017 | 0.1      | Início do documento | Harrison Pedro
 29/08/2017 | 0.2     | Introdução, Objetivo e Ferramenta | Harrison Pedro
+29/08/2017 | 0.3     | Estratégias de Comunicação | Harrison Pedro
+
 
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o/#1-introdu%C3%A7%C3%A3o)<br>
 2. [Objetivo](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o/#2-objetivo)<br>
 3. [Ferramentas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o/#3-ferramentas)
+4. [Estratégias de Comunicação](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o/#4-estrategias-de-comunica%C3%A7%C3%A3o)
 
 # 1. Introdução
 
@@ -33,4 +36,7 @@
 
 ## Comunicação Interna
 
+<p align = "justify">A comunicação interna é fortemente baseada nas ferramentas Slack e Telegram. Também a comunicação ocorre nas reuniões que são feitas durante a semana com intuito de resolução de dúvidas ou apenas para nivelamento do conhecimento do projeto entre as equipes.
 ## Comunicação Externa
+
+<p align = "justify">A comunicação externa, mais explicitamente com o cliente GigaCandaga, acontece através de reuniões previamente marcadas através de emails e ou da utilização da ferramenta do Slack para dúvidas mais pontuais. O cliente responsável a resolver pendências e tirar dúvidas com a equipe se chama Pedro Sozin.
