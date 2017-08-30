@@ -63,7 +63,7 @@ A Estrutura Analítica do Projeto([EAP](https://github.com/fga-gpp-mds/2017.2-Si
 
 # 2.5. Validação do escopo
 
-Essa etapa consiste no processo de formalização da aceitação do escopo do projeto, ela gera objetividade no procesos e auxilia na aceitação do escopo definido nas etapas anteriores, esse escopo é validado em uma reunião entre a equipe de gerência e o cliente, que pode aprovar ou não o que foi proposto.
+Essa etapa consiste no processo de formalização da aceitação do escopo do projeto, ela gera objetividade no processos e auxilia na aceitação do escopo definido nas etapas anteriores, esse escopo é validado em uma reunião entre a equipe de gerência e o cliente, que pode aprovar ou não o que foi proposto.
 
 O escopo está definido nos [Documentos de Visão](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Visao), [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Arquitetura), e [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso).
 
