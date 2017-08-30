@@ -11,19 +11,13 @@
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#1-introdu%C3%A7%C3%A3o)
 
-2. [Processo de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#2-processo-de-gerenciamento-do-escopo)
-
-  2.1. [Planejamento do Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#21-planejamento-do-gerenciamento-do-escopo)
-  
-  2.2. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#22-coletar-os-requisitos)
-
-  2.3. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#23-definição-do-escopo)
-  
-  2.4. [Criação da EAP](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#24-criação-da-eap)
-  
-  2.5. [Validação do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#25-validação-do-escopo)
-  
-  2.6. [Controle do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#26-controle-do-escopo)
+2. [Processo de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#2-processo-de-gerenciamento-do-escopo)  
+2.1. [Planejamento do Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#21-planejamento-do-gerenciamento-do-escopo)  
+2.2. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#22-coletar-os-requisitos)  
+2.3. [Definição do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#23-definição-do-escopo)  
+2.4. [Criação da EAP](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#24-criação-da-eap)  
+2.5. [Validação do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#25-validação-do-escopo)  
+2.6. [Controle do Escopo](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#26-controle-do-escopo)
 
 3. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Plano-de-Gerenciamento-do-Escopo#3-referências-bibliográficas)
 
