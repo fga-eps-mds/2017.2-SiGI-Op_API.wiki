@@ -36,7 +36,7 @@ Esse documento tem o intuito de fornecer maiores detalhes sobre o escopo do proj
 
 O PMBOK apresenta um processo com uma série de subprocessos para gerenciamento do escopo, elas estão representadas na figura abaixo e serão seguidas pela equipe.
 
-![Processo de gerenciamento de escopo](http://i.imgur.com/f1H6DFm.png)
+![Processo de gerenciamento de escopo](http://i.imgur.com/nFPfca2.png)
 
 # 2.1. Planejamento do Gerenciamento do Escopo
 
