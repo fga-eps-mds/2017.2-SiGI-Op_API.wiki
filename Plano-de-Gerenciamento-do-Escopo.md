@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 27/08/2017 | 0.1      | Início do documento | Gustavo Lopes
 29/08/2017 | 0.2      | Adição do processo e descrição de etapas | Gustavo Lopes
+30/08/2017 | 0.3      | Adição da descrição das atividades restantes do processo | Gustavo Lopes
 
 
 ## Sumário
@@ -47,7 +48,7 @@ Possui como artefatos de entrada os [Planos de Gerenciamento de Projeto](https:/
 
 Essa atividade consiste na coleta de requisitos do sistema a ser desenvolvido, utilizando de diferentes técnicas para que a coleta seja efetiva. A reunião com cliente e revisão de documentos fornecidos pelo mesmo é essencial nessa etapa, já que ele quem descreverá o que deve ser construído pela equipe. O uso de técnicas de elicitação de requisitos pode ajudar nesta fase.
 
-No caso, o cliente já possuia alguns requisitos levantados e detalhados em documentos próprios, eles estão transcritos no [Documento]().
+No caso, o cliente já possuia alguns requisitos levantados e detalhados em documentos próprios, eles estão transcritos na [Matriz de Rastreabilidade de Requisitos]().
 
 
 # 2.3. Definição do escopo
@@ -62,7 +63,13 @@ A Estrutura Analítica do Projeto([EAP](https://github.com/fga-gpp-mds/2017.2-Si
 
 # 2.5. Validação do escopo
 
+Essa etapa consiste no processo de formalização da aceitação do escopo do projeto, ela gera objetividade no procesos e auxilia na aceitação do escopo definido nas etapas anteriores, esse escopo é validado em uma reunião entre a equipe de gerência e o cliente, que pode aprovar ou não o que foi proposto.
+
+O escopo está definido nos [Documentos de Visão](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Visao), [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Arquitetura), e [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso).
+
 # 2.6. Controle do escopo
+
+Essa atividade é o processo de monitoramento do progresso de construção do produto a partir do que foi definido nas etapas anteriores, tem como objetivo manter o desenvolvimento na linha planejada sem produzir excessos ou pular etapas. Além disso ela auxilia nas mudanças feitas na base do escopo definido.
 
 # 3. Referências Bibliográficas
 
