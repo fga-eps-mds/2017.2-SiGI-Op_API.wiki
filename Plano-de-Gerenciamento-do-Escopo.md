@@ -3,7 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 27/08/2017 | 0.1      | Início do documento | Gustavo Lopes
-29/08/2017 | 0.1      | Adição do processo e descrição de etapas | Gustavo Lopes
+29/08/2017 | 0.2      | Adição do processo e descrição de etapas | Gustavo Lopes
 
 
 ## Sumário
@@ -45,16 +45,25 @@ Possui como artefatos de entrada os [Planos de Gerenciamento de Projeto](https:/
 
 # 2.2. Coletar os Requisitos
 
-Essa atividade consiste na coleta de requisitos do sistema a ser desenvolvido, utilizando de diferentes técnicas para que a coleta seja efetiva. A reunião com cliente e revisão de documentos fornecidos pelo mesmo é essencial nessa etapa, já que ele quem descreverá o que deve ser construído pela equipe.
+Essa atividade consiste na coleta de requisitos do sistema a ser desenvolvido, utilizando de diferentes técnicas para que a coleta seja efetiva. A reunião com cliente e revisão de documentos fornecidos pelo mesmo é essencial nessa etapa, já que ele quem descreverá o que deve ser construído pela equipe. O uso de técnicas de elicitação de requisitos pode ajudar nesta fase.
 
-O cliente já possui alguns requisitos levantados e detalhados em documentos próprios, eles estão transcritos no [Documento]().
+No caso, o cliente já possuia alguns requisitos levantados e detalhados em documentos próprios, eles estão transcritos no [Documento]().
+
 
 # 2.3. Definição do escopo
 
+Essa etapa consiste na limitação do que será produzido ou não a partir dos requisitos coletados anteriormente, selecionando quais funcionalidades serão construídas para agregar o valor ao produto no tempo estimado de produção.
+
+Os requisitos incluídos no escopo estão detalhados no [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Arquitetura), produzido pela equipe de desenvolvimento. 
+
 # 2.4. Criação da EAP
+
+A Estrutura Analítica do Projeto([EAP](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/eap)) é uma das saídas do processo a ser executado. É o processo de subdivisão das entregas e do trabalho do projeto em componentes menores, ela auxilia com uma visão estruturada do que deve ser entregue.
 
 # 2.5. Validação do escopo
 
 # 2.6. Controle do escopo
 
 # 3. Referências Bibliográficas
+
+* PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
