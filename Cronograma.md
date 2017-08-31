@@ -8,7 +8,10 @@
 ### Documentação do projeto
 <p align="center"> <img src="http://i.imgur.com/GIEWS2G.png">
 
+[Clique aqui para ampliar a imagem](http://i.imgur.com/GIEWS2G.png)
+
 ### Construção do software
 <p align="center"> <img src="http://i.imgur.com/DNWCgMF.png">
 
+[Clique aqui para ampliar a imagem](http://i.imgur.com/DNWCgMF.png)
 
