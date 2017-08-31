@@ -35,8 +35,4 @@
 | R01 | Ambiente de desenvolvimento não é o mesmo para os integrantes do time | Alto | Utilização do Docker para configuração de ambiente|
 | R02 | Equipe possui membros em excesso | Alto | Aumentar a comunicação entre os membros da equipe, incentivar que todos os membros se ajudem |
 | R03 | Equipe não possui conhecimentos necessários para execução do projeto  | Alto | Realizar diversos dojos para garantir que os integrantes possuam um conhecimento aceitavel sobre a tecnologia|
-| R04 | Falha na execução de tarefas | Sistema não opera de acordo com as especificações do cliente | Cliente insatisfeito com o trabalho entregue | Alto |    
-| R05 | Falha na aplicação dos testes | Dificuldade de aplicar testes no front-end do projeto | Não possuir 90% de cobertura de código ao final da disciplina | Alto |    
-| R06 | Equipamentos | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Indisponibilidade do membro trabalhar e estudar assuntos relacionados ao projeto | Alto |    
-| R07 | Desistência | Um membro da equipe trancar a matéria | Os outros membros podem se sentir desanimados | Alto |    
-| R08 | Elicitar erroneamente os requisitos | Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento | Produção de um projeto que não atende as necessidades dos clientes | Alto |    
+| R04 | Sistema não opera de acordo com as especificações do cliente | Alto | Validar constantemente com o cliente as funcionalidades já implementadas|    
