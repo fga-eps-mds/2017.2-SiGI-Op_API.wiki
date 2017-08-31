@@ -8,10 +8,11 @@
 |26/08/2017| 0.2.1 | Correção de erros ortográficos | Filipe Toyoshima |
 |29/08/2017|0.3|Adição do tópico 5 e correção do 3.7| Filipe Toyoshima |
 |29/08/2017|0.4|Adição do tópico 6|Filipe Toyoshima|
+|29/08/2017|0.4.1|Correção de formatação|Filipe Toyoshima|
 
 
 ## Sumário
-1. [Introdução](#1-introdu%C3%A7%C3%A3o)
+1. [Introdução](#1-introdu%C3%A7%C3%A3o) <br>
 1.1. [Objetivo](#11-objetivo)  
 1.2. [Escopo](#12-escopo)  
 1.3. [Visão Geral](#13-vis%C3%A3o-geral)
@@ -47,28 +48,24 @@
 
 ## 1. Introdução
 ### 1.1. Objetivo
-<p style="text-align: justify;"> O objetivo deste documento é coletar, analisar e definir necessidades e recursos de alto-nível acerca do projeto do Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP). 
+<div align="justify"> O objetivo deste documento é coletar, analisar e definir necessidades e recursos de alto-nível acerca do projeto do Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP).</div> 
 
 ### 1.2. Escopo
-<p style="text-align: justify;">
+<div align="justify">
 A GigaCandanga oferece uma infraestrutura avançada de conexão de dados ao longo de todo o Distrito Federal, dando suporte a instituições ligadas ao ensino superior e pesquisa, além de parcerias com as redes do Governo do Distrito Federal e do Ministério do Planejamento. A rede possibilita a transferência de dados entre as instituições participantes. A capacidade de transferência atual de dados varia entre 1Gbps e 40Gbps, podendo ser expandida de acordo com o local e os equipamentos da instituição.<br>
-
-
-<p style="text-align: justify;">A equipe técnica da GigaCandanga faz uso de várias planilhas e sistemas de informação baseados em banco de dados para realizar o gerenciamento dos dados relacionados à rede GigaCandanga. Estes dados estão organizados de maneira a subsidiar a operação da rede, mas, de modo geral, seu estado original dificulta sua utilização como recurso estratégico, em decorrência da falta de integração entre as diversas fontes de dados da GigaCandanga.<br>
-
-<p style="text-align: justify;">Assim o Projeto SiGI-Op visa o desenvolvimento de um sistema de informação computadorizado a ser implantado em ambiente Web composto por uma base de dados relacional, para manipular e armazenar os dados relativos à estrutura da rede GigaCandanga. Assim como, para dar suporte aos seus decisores estratégicos, proporcionando a melhoria, de forma contínua, para a gestão da infraestrutura da rede GigaCandanga.
+A equipe técnica da GigaCandanga faz uso de várias planilhas e sistemas de informação baseados em banco de dados para realizar o gerenciamento dos dados relacionados à rede GigaCandanga. Estes dados estão organizados de maneira a subsidiar a operação da rede, mas, de modo geral, seu estado original dificulta sua utilização como recurso estratégico, em decorrência da falta de integração entre as diversas fontes de dados da GigaCandanga.<br>
+Assim o Projeto SiGI-Op visa o desenvolvimento de um sistema de informação computadorizado a ser implantado em ambiente Web composto por uma base de dados relacional, para manipular e armazenar os dados relativos à estrutura da rede GigaCandanga. Assim como, para dar suporte aos seus decisores estratégicos, proporcionando a melhoria, de forma contínua, para a gestão da infraestrutura da rede GigaCandanga.</div>
 
 ### 1.3. Visão Geral
-<p style="text-align: justify;">
+<div align="justify">
 Este documento contém as características e objetivos do software a ser construído, resgistrando as informações e resultados esperados acerca do produto final.<br>
-
-<p style="text-align: justify;">Assim este documento introduz qual é a posição da solução frente ao problema, ao mercado e ao cliente, descreve de forma detalhada como ocorre a participação dos envolvidos no projeto e, por fim, fornece uma visão geral do produto, descrevendo os requisitos, as restrições e os recursos do produto.</p>
+Assim este documento introduz qual é a posição da solução frente ao problema, ao mercado e ao cliente, descreve de forma detalhada como ocorre a participação dos envolvidos no projeto e, por fim, fornece uma visão geral do produto, descrevendo os requisitos, as restrições e os recursos do produto.</div>
 
 ## 2. Posicionamento
 
 ### 2.1. Oportunidade de Negócio
-<p style="text-align: justify;">
-A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga não é a mais adequada à quantidade de dados com o qual devem lidar. Isso se deve ao fato de ser feita através de planilhas eletrônicas. Dessa forma, o sistema SiGI-Op visa auxiliar os administradores da rede no controle dos dados relativos à sua estrutura de sua rede através da informatização.</p>
+<div align="justify">
+A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga não é a mais adequada à quantidade de dados com o qual devem lidar. Isso se deve ao fato de ser feita através de planilhas eletrônicas. Dessa forma, o sistema SiGI-Op visa auxiliar os administradores da rede no controle dos dados relativos à sua estrutura de sua rede através da informatização.</div>
 
 ### 2.2. Declaração do problema
 |||
@@ -89,7 +86,7 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 ## 3. Descrição das partes associadas e dos usuários
 
 ### 3.1. Demográficos de mercado
-<p style="text-align: justify;">Manter uma extensa rede de qualquer tipo pode trazer um alto custo, principalmente no que diz respeito a saber em tempo real o que está acontecendo em cada ponto dessa rede, pois a falha em um ponto dela pode causar prejuízos de magnitude potencialmente alta. Para auxiliar nesta manutenção, cria-se o SiGI-OP, disponibilizando ao técnico o acesso e controle a um Sistema Gerenciador de Banco de Dados para manter as informações organizadas e seguras, e um sistema de monitoramento para agilizar consertos quando necessários.
+<div align="justify">Manter uma extensa rede de qualquer tipo pode trazer um alto custo, principalmente no que diz respeito a saber em tempo real o que está acontecendo em cada ponto dessa rede, pois a falha em um ponto dela pode causar prejuízos de magnitude potencialmente alta. Para auxiliar nesta manutenção, cria-se o SiGI-OP, disponibilizando ao técnico o acesso e controle a um Sistema Gerenciador de Banco de Dados para manter as informações organizadas e seguras, e um sistema de monitoramento para agilizar consertos quando necessários.</div>
 
 ### 3.2. Resumo das partes associadas
 | Parte | Quem são | Responsabilidade |
@@ -104,7 +101,7 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 Os **usuários** são apenas os técnicos de da Giga Candanga.
 
 ### 3.4. Ambiente de usuário
-<p style= "text-align: justify;"> O usuário deve ter um ambiente prático e ágil para criação, leitura, edição e exclusão de itens relacionados à manutenção da rede.</p>
+<div align="justify"> O usuário deve ter um ambiente prático e ágil para criação, leitura, edição e exclusão de itens relacionados à manutenção da rede.</div>
 
 ### 3.5. Perfis das partes associadas
 #### 3.5.1 Equipe de Desenvolvimento
@@ -145,11 +142,11 @@ Os **usuários** são apenas os técnicos de da Giga Candanga.
 |||
 
 ### 3.6. Perfis dos usuário
-<p style="text-align: justify;">  São profissionais capacitados e capazes de entender os termos técnicos da área de manutenção das redes.</p>
+<div align="justify">  São profissionais capacitados e capazes de entender os termos técnicos da área de manutenção das redes.</div>
 
 ### 3.7. Necessidades principais dos usuários
-<p style="text-align: justify;">Os técnicos da Giga Candanga precisam ter acesso às informações referentes à rede, bem como a possibilidade de atualizar essas informações.
-É necessário um mecanismo de criação, revisão e atualização dos seguintes objetos:
+<div align="justify">Os técnicos da Giga Candanga precisam ter acesso às informações referentes à rede, bem como a possibilidade de atualizar essas informações.
+    É necessário um mecanismo de criação, revisão e atualização dos seguintes objetos:</div>
 
 * Instituições Participantes
 * Contatos das Instituições
@@ -175,18 +172,19 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 
 ### 3.8. Alternativas e Concorrência
 #### 3.8.1 Planilhas
-<p style="text-align: justify;">Antes da execução deste projeto, a gerência era feita através do preenchimento de planilhas. Não se trata de um bom mecanismo de gerenciamento por não se tratar de um Sistema Gerenciador de Banco de Dados (SGBD) adequado, o que pode gerar alguns problemas como redundância de dado e, por consequência, inconsistência entre duplicatas, além de não prover segurança no acesso e edição de dados para o usuário. Este sistema também dificulta uma série de atividades que poderiam ser automatizadas se numa aplicação desenvolvida para tal, como checar correlacionamento entre objetos.</p>
+<div align="justify">Antes da execução deste projeto, a gerência era feita através do preenchimento de planilhas. Não se trata de um bom mecanismo de gerenciamento por não se tratar de um Sistema Gerenciador de Banco de Dados (SGBD) adequado, o que pode gerar alguns problemas como redundância de dado e, por consequência, inconsistência entre duplicatas, além de não prover segurança no acesso e edição de dados para o usuário. Este sistema também dificulta uma série de atividades que poderiam ser automatizadas se numa aplicação desenvolvida para tal, como checar correlacionamento entre objetos.
+</div>
 
 ### 3.8.2 HPE OneView
-<p style="text-align: justify;">O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
-</p>
+<div align="justify"> O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
+</div>
 
 ### 3.8.3 Google Cloud Platform
-<p style="text-align: justify;">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coca-Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</p>
+<div align="justify">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coca-Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</div>
 
 ## 4. Visão geral do produto
 ### 4.1. Perspectiva do produto
-<p style="text-align: justify;"> A aplicação web proporcionará, de uma maneira organizada e inteligente, os dados relativos à infraestrutura de redes GigaCandanga. Os usuários poderão fazer a gestão dos dados de forma automatizada, tornando o processo mais rápido e efetivo. </p>
+<div align="justify"> A aplicação web proporcionará, de uma maneira organizada e inteligente, os dados relativos à infraestrutura de redes GigaCandanga. Os usuários poderão fazer a gestão dos dados de forma automatizada, tornando o processo mais rápido e efetivo. </div>
 
 ### 4.2. Resumo de recursos
 |Benefício para o cliente| Recursos de Suporte|
@@ -197,6 +195,7 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 ### 4.3. Premissas e dependências
 ## 5. Recursos do produto
 Para atender a demanda do usuário final, o produto deverá dispor dos seguintes recursos sobre os objetos descritos:
+
 |Objeto| Ações manuais| Ações automatizadas|
 |:-:|:-:|:-:|
 |Intituições Participantes (IPas)|Criar, visualizar, editar e deletar|-|
@@ -220,12 +219,15 @@ Para atender a demanda do usuário final, o produto deverá dispor dos seguintes
 |Postes|Criar, visualizar, editar e deletar|-|
 
 ## 6. Restrições
+
 ### 6.1 Restrições de Implementação
-A implementação ocorrerá em aplicação web, utilizando apenas ferramentas de acesso gratuíto para o desenvolvimento da aplicação.
+<div align="justify">A implementação ocorrerá em aplicação web, utilizando apenas ferramentas de acesso gratuito para o desenvolvimento da aplicação.</div>
+
 ### 6.2 Restrições de Tempo
-O projeto se encontra no tempo hábil de aproximadamente 3 meses de desenvolvimento, tendo entrega marcada para o dia 14 de Dezembro de 2017.
+<div align="justify">O projeto se encontra no tempo hábil de aproximadamente 3 meses de desenvolvimento, tendo entrega marcada para o dia 14 de Dezembro de 2017.</div>
+
 ### 6.3 Restrição do Escopo
-O escopo da equipe de desenvolvimento se retringe apenas ao que ocorre dentro da aplicação, não sendo responsável pela atualização dos dados da rede ou a qualquer atividade que se refira a algo fora do funcionamento pré-determinado da aplicação.
+<div align="justify">O escopo da equipe de desenvolvimento se restringe apenas ao que ocorre dentro da aplicação, não sendo responsável pela atualização dos dados da rede ou a qualquer atividade que se refira a algo fora do funcionamento pré-determinado da aplicação.</div>
 
 ## 7. Outros requisitos do produto
 ### 7.1. Requisitos de usuabilidade
