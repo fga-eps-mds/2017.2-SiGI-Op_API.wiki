@@ -47,8 +47,11 @@
 | R03 | Nova tecnologia | Equipe não possui conhecimentos necessários para execução do projeto  | Atrasos na entrega, não desenvolvimento de algumas funcionalidades | Alto|
 | R04 | Falha na execução de tarefas | Sistema não opera de acordo com as especificações do cliente | Aumento das horas de trabalho | Alto |    
 | R05 | Falha na aplicação dos testes | Dificuldade de aplicar testes no front-end do projeto | Não possuir 90% de cobertura de código ao final da disciplina | Alto |    
-| R06 | Falha na execução de tarefas | Sistema não opera de acordo com as especificações do cliente | Aumento das horas de trabalho | Alto |    
+| R06 | Equipamentos | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilisado de alguma forma | Aumento das horas de trabalho | Alto |    
 
 
 ## 3.2 Riscos Positivos  
+| **ID** | **Risco** | **Descrição** | **Impacto** | **Nível** |
+| :---: | :---: | --- | :---: | :---:|
+| R01 | Contratação | Possivel contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | -- | Baixo |
 # 4. Respostas aos riscos  
