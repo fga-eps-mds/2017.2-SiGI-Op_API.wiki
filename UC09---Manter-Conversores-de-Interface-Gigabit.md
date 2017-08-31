@@ -88,5 +88,7 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Número de Série|Numérico|Sim|
 |Tipo|SX, LX, EX, ZX ou EZX| Sim|
 |Número de Patrimônio|Float|Sim|
-|Porta Slot| Selecionar entre as Portas Slots cadastradas no sistema|Sim|
-|Porta DGO| Selecionar entre as Portas DGO cadastradas no sistema|Sim|
+|Porta Slot| Chave estrangeira de porta de Slot|Sim|
+|Porta DGO| Chave estrangeira de porta de DGO|Sim|
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    

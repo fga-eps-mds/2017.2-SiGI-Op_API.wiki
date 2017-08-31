@@ -40,7 +40,7 @@ necessários para executar as atividades do projeto. O processo de estimativa de
 </p>
 
 <p align="center">
-![Diagrama do processo de estimar custos](./pcm.png)
+<img src="pcm.png" alt="GigaCandanga logo">
 </p>
 
 A estimativa de custos será elaborada com base na EAP, no cronograma e no Plano de Recursos Humanos, utilizando algumas das entradas abordadas pelo PMBOK. Como ferramentas e técnicas serão utilizados a estimativa *bottom up* para embasar em pacotes de trabalhos ou atividades, as estimativas de três ponto pois consideram as variabilidades e riscos com estimativas mais prováveis, pessimistas e otimistas e softwares para estimativas em gerenciamento de projetos, uma vez que serão utilizadas templates de planilhas de projetos anteriores no contexto da disciplina.

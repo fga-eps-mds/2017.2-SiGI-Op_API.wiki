@@ -89,3 +89,6 @@ No passo 3 do fluxo básico ou no 5 do [FA01], caso o técnico preencha algum da
 |Longitude        |Decimal de até 6 digitos decimais|Sim            |                    |
 |Largura de banda |Decimal                          |Sim            |                    |
 |Tipo             |Texto de até 50 caracteres       |Sim            |Acesso, Concentrador|
+|IPa              |Chave Estrangeira de IPa         |Sim            |                    |
+  
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
