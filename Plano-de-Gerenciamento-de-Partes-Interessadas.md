@@ -36,6 +36,7 @@
 
 **Parte Interessada** | **Nível de Engajamento Atual e Desejado** | **Estratégias para reduzir resistências** | **Avaliação do Impacto**
 ---------|------------|---------------|---------------
-**Equipe de Desenvolvimento (MDS)** | A => A      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
-**Equipe de Gerência (GPP)** | A => L      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
-**Cliente GigaCandanga** | A => L      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
+**Equipe de Desenvolvimento (MDS)** | A => A      | Realizar reuniões semanais e manter uma frequência constante de comunicação | Possui impacto nas decisões do projeto
+**Equipe de Gerência (GPP)** | A => L      | Realizar reuniões semanais e manter uma frequência constante de comunicação | Possui impacto nas decisões do projeto
+**Cliente GigaCandanga** | A => A      | Realizar reuniões a cada iteração para verificação e validação dos artefatos | Possui impacto nas decisões do projeto
+**Cliente GigaCandanga** | A => A      | Realizar reuniões a cada iteração para verificação e validação dos artefatos | Possui impacto nas decisões do projeto
