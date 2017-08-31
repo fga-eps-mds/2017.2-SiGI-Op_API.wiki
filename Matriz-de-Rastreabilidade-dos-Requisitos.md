@@ -27,9 +27,21 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 
 # 4. Definição das necessidades
 
+|ID| Necessidade | Solução Atual| Solução Proposta |
+|--|-------------|--------------|------------------|
+|NE01| ...| ...|
+
 # 5. Definição dos requisitos funcionais
 
+|ID| Descrição do requisito | 
+|--|-------------|
+|RF01| ... |
+
 # 6. Definição dos casos de uso
+
+|ID| Casos de Uso | 
+|--|-------------|
+|UC01| ... |
 
 # 7. Visão da matriz Necessidade x Requisitos
 
