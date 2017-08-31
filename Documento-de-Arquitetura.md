@@ -3,8 +3,8 @@
 ## Histórico de Recisões
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
-|28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves|
-|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima|
+|28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves, William Almeida, João Pedro Martins|
+|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins|
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
