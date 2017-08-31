@@ -28,6 +28,8 @@
 
    - [Estrutura Analítica de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/eap)
 
+   - [Matriz de Rastreabilidade dos Requisitos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/matriz-de-rastreabilidade-dos-requisitos)
+
 * [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-do-Tempo)  
    - [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Cronograma)
 
