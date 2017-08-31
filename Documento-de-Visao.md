@@ -176,10 +176,15 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 
 ### 3.8.2 HPE OneView
 <div align="justify"> O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
+
+<b>[Link para referência](https://www.hpe.com/br/pt/integrated-systems/software.html)</b>
 </div>
 
 ### 3.8.3 Google Cloud Platform
-<div align="justify">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coca-Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.</div>
+<div align="justify">O Google Cloud Platform é um banco de dados em nuvem de grande capacidade que atende grandes clientes como, Coca-Cola, Spotify entre outros. Sua vantagem está ligada ao preço, já que o preço depende do uso do cliente, além de desconto por tempo de permanência.
+
+<b>[Link para referência](https://cloud.google.com/customers/?hl=pt-br)</b>
+</div>
 
 ## 4. Visão geral do produto
 ### 4.1. Perspectiva do produto
