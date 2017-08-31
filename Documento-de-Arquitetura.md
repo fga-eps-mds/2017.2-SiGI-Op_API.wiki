@@ -4,7 +4,7 @@
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
 |28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves, William Almeida, João Pedro Martins|
-|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins|
+|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
@@ -14,7 +14,7 @@
   1.5. [Visão geral](#15-vis%C3%A3o-geral)      
 2. [Representação da Arquitetura]()   
 3. [Metas e Restrições da Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)   
-    3.1 [Metas](#31-metas)
+    3.1 [Metas](#31-metas)  
     3.2 [Restrições da Arquitetura](#32-restri%C3%A7%C3%B5es-da-arquitetura)
 4. [Visão dos Casos de Uso](#4-vis%C3%A3o-dos-casos-de-uso)     
   4.1. [Atores de Caso de Uso](#41-atores-de-caso-de-uso)   
@@ -39,9 +39,9 @@
 ### 1.3. Definições, acrônimos e abreviações
 <div align="justify">
 
-**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.
-**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.
-**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.</div>
+**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.  
+**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.  
+**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.  </div>
 
 ### 1.4. Referências
 Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
