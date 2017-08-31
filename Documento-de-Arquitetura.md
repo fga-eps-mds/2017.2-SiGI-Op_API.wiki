@@ -4,6 +4,7 @@
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
 |28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves|
+|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima|
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
@@ -30,39 +31,41 @@
 ***
 ## 1. Introdução
 ### 1.1. Propósito 
-<p style="text-align: justify;">Este documento fornece uma visão arquitetural abrangente do projeto SiGI-Op, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.
+<div align="justify">Este documento fornece uma visão arquitetural abrangente do projeto SiGI-Op, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.</div>
 
 ### 1.2. Escopo
-<p style="text-align: justify;">Este documento abrange assuntos relacionados as metas e restrições da aquitetura, fornece uma visão dos casos de uso, uma visão lógica, descreve a estrutura geral do modelo de implementação, fornece uma perspectiva de armazenamento de dados persistentes do sistema, e por fim  descreve características de dimensionamento do software que têm um impacto na arquitetura.
+<div align="justify">Este documento abrange assuntos relacionados as metas e restrições da aquitetura, fornece uma visão dos casos de uso, uma visão lógica, descreve a estrutura geral do modelo de implementação, fornece uma perspectiva de armazenamento de dados persistentes do sistema, e por fim  descreve características de dimensionamento do software que têm um impacto na arquitetura.</div>
 
-### 1.3. Definições, acrônimos e abreviações]
-<p style="text-align: justify;">
+### 1.3. Definições, acrônimos e abreviações
+<div align="justify">
 
-**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.  
-**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.  
-**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.  
+**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.
+**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.
+**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.</div>
 
 ### 1.4. Referências
-<p style="text-align: justify;">
+Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
 
 ### 1.5. Visão geral
-<p style="text-align: justify;">
-Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;
+<div align="justify">
+    Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
-<p style="text-align: justify;">
-O sistema que irá ser desenvolvido tem como meta, ser soportado pelos navegadores web, como Google Chrome, Mozila Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualição de todo o sistema.
+<div align="justify">
+    O sistema que irá ser desenvolvido tem como meta, ser suportado pelos navegadores web, como Google Chrome, Mozila Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualização de todo o sistema.</div>
 
 ### 3.2 Restrições da Arquitetura
-<p style="text-align: justify;">
+<div align="justify">
 A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
+    Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </div>
 
-Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </p>
 ## 4. Visão dos Casos de Uso
-![](https://i.imgur.com/PWRDXEI.png)
+![](https://image.ibb.co/jn0tu5/casodeuso.png)
+[Clique aqui para ver a imagem maior](https://image.ibb.co/jn0tu5/casodeuso.png)
 
 ### 4.1. Atores de Caso de Uso
+    
 |  **Ator**  | **Descrição** |
 |-:|:-|
 | Técnico | Profissional responsável por administrar os dados |
@@ -89,6 +92,19 @@ Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </p
 | UC017: Manter Postes |Cria, edita e exclui Postes|
 | UC018: Manter Slots Switches |Cria, edita e exclui Slots Switches|
 
+
 ## 5. Visão Lógica
 
 ![](https://image.ibb.co/dyy7HQ/classes.png)
+[Clique aqui para ver a imagem maior](https://image.ibb.co/dyy7HQ/classes.png)
+
+## 6. Visão de Implementação
+
+<div align="justify">
+    O sistema adotado será o MTV (Model, Template, View), característico do framework da linguagem Django, sendo semelhante ao MVC, mais comum em outros frameworks. Na parte "Model", serão feitas as alterações relacionadas as informações, à "data" do sistema, incluindo validações, comportamentos e relacionamentos com outras informações. A parte "Template" é responsável pela forma da apresentação na página Web, fazendo o papel que a "View" faria em outros frameworks. Enquanto isso, a "View" da MTV fica responsável pela "ponte" entre a "Model" e a "Template", é uma função de retorno para uma URL específica, por que esta função de retorno descreve qual informação é apresentada.</div>
+
+
+## 8. Tamanho e Desempenho
+<div align="justify">
+A rede GigaCandanga possui uma grande complexidadade, com bastantes subdivisões nos seus segmentos e certas especialidades. A quantidade de dados para ser armazenada é extensa por conta dessa complexidade. O desempenho da aplicação web dependerá principalmente da máquina do usuário, pois a programação irá seguir boas práticas para a boa experiência do técnico que usará a aplicação.
+</div>
