@@ -8,3 +8,34 @@
 ## Sumário
 
 1.[Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#1-introducao)
+2.[Identificar as partes interessadas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#2-identificar-as-partes-interessadas)
+
+# 1. Introdução
+
+<p align = "justify">Esse documento visa identificar as partes interessadas e desenvolver estratégias para quebrar resistências e aumentar o engajamento dos mesmos, e executar e monitorar essas estratégias adotadas com intuito de garantir o engajamento de todos no projeto.
+
+# 2. Identificar as partes interessadas
+
+**Parte Interessada** | **Descrição** | **Nível de Poder** | **Nível de Interesse**
+---------|------------|---------------|---------------
+**Equipe de Desenvolvimento (MDS)** | Responsável pelo desenvolvimento do software      | Alto | Alto
+**Equipe de Gerência (GPP)** | Responsável pelo gerenciamento do projeto     | Alto | Alto
+**Cliente GigaCandanga** | Stakeholder responsável pela verificação e validação dos artefatos     | Alto | Alto
+**Professora** | Responsável pelo contínuo suporte e avaliação do projeto  | Alto | Médio
+**Coach** | Ajuda na avalização do projeto e contribui com resolução de duvidas | Baixo | Alto
+
+# 3. Gerenciamento das partes interessadas
+
+**Acrônimo** | **Engajamento** 
+---------|------------
+**A** | Apoiador
+**N** | Neutro
+**R** | Resistente
+**D** | Desinformado
+**L** | Lidera
+
+**Parte Interessada** | **Nível de Engajamento Atual e Desejado** | **Estratégias para reduzir resistências** | **Avaliação do Impacto**
+---------|------------|---------------|---------------
+**Equipe de Desenvolvimento (MDS)** | A => A      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
+**Equipe de Gerência (GPP)** | A => L      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
+**Cliente GigaCandanga** | A => L      | Realizar reuniões semanais | Possui impacto nas decisões do projeto
