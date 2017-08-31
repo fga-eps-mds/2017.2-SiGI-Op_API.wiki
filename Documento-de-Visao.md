@@ -4,11 +4,11 @@
 | Data | Versão | Descrição | Autor |
 |  :-: |   :-:  |    :-:    |  :-:  |
 |21/08/2017| 0.1 | Criação do Documento| Andrew Lucas|
-|22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida|
+|22/08/2017| 0.2 | Elaboração do Documento| Andrew Lucas, Filipe Toyoshima, João Pedro, Lucas Vitor, Eduardo Lima, William Almeida, Gabriel Alves|
 |26/08/2017| 0.2.1 | Correção de erros ortográficos | Filipe Toyoshima |
 |29/08/2017|0.3|Adição do tópico 5 e correção do 3.7| Filipe Toyoshima |
 |29/08/2017|0.4|Adição do tópico 6|Filipe Toyoshima|
-|29/08/2017|0.4.1|Correção de formatação|Filipe Toyoshima|
+|31/08/2017|0.4.1|Correção de formatação|Filipe Toyoshima|
 
 
 ## Sumário
@@ -32,7 +32,6 @@
 4. [Visão geral do produto](#4-vis%C3%A3o-geral-do-produto)  
 4.1. [Perspectiva do produto](#41-perspectiva-do-produto)  
 4.2. [Resumo de recursos](#42-resumo-de-recursos)  
-4.3. [Premissas e dependências](#43-premissas-e-depend%C3%AAncias)  
 5. [Recursos do produto](#5-recursos-do-produto)  
 6. [Restrições](#6-restri%C3%A7%C3%B5es)  
 6.1. [Restrições de Implementação](#61-restri%C3%A7%C3%B5es-de-implementa%C3%A7%C3%A3o)<br>
@@ -58,7 +57,7 @@ Assim o Projeto SiGI-Op visa o desenvolvimento de um sistema de informação com
 
 ### 1.3. Visão Geral
 <div align="justify">
-Este documento contém as características e objetivos do software a ser construído, resgistrando as informações e resultados esperados acerca do produto final.<br>
+Este documento contém as características e objetivos do software a ser construído, registrando as informações e resultados esperados acerca do produto final.<br>
 Assim este documento introduz qual é a posição da solução frente ao problema, ao mercado e ao cliente, descreve de forma detalhada como ocorre a participação dos envolvidos no projeto e, por fim, fornece uma visão geral do produto, descrevendo os requisitos, as restrições e os recursos do produto.</div>
 
 ## 2. Posicionamento
@@ -92,16 +91,16 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 | Parte | Quem são | Responsabilidade |
 |  :-: |   :-:  |    :-:    |
 |Equipe de Desenvolvimento | Estudantes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília |Desenvolver, testar e implementar as soluções para o cliente|
-|Equipe de Gestão do Projeto|Estudantes da disciplina de Gestão de Projeto e Portifólio da Universidade de Brasília|Gerenciar o andamento do projeto, bem como garantir agilidade e qualidade do resultado final|
+|Equipe de Gestão do Projeto|Estudantes da disciplina de Gestão de Projeto e Portifólio da Universidade de Brasília|Além das tarefas da equipe de desenvolvimento, gerenciar o andamento do projeto, bem como garantir agilidade e qualidade do resultado final|
 |Avaliador|Professora Doutora Carla Rocha|Avaliar o processo de desenvolvimento e resultado final gerado pelo trabalho em conjunto pelas Equipes de Desenvolvimento e de Gestão|
 |Suporte|Coaches|Auxiliar em questões referentes às disciplinas das equipes de desenvolvimento e de gestão que dificultem o andamento do projeto|
 |Cliente|Giga Candanga / Professor Lazarte|Prover as informações necessárias sobre os requisitos de software para que o resultado final atenda suficientemente o usuário final|
 
 ### 3.3. Resumo dos usuários
-Os **usuários** são apenas os técnicos de da Giga Candanga.
+<div align="justify"> Os <b>usuários</b> são apenas os técnicos de da Giga Candanga.</div>
 
 ### 3.4. Ambiente de usuário
-<div align="justify"> O usuário deve ter um ambiente prático e ágil para criação, leitura, edição e exclusão de itens relacionados à manutenção da rede.</div>
+<div align="justify"> O usuário terá acesso à aplicação através de um navegador web. Isso possibilita o acesso da maioria dos computadores, evitando a necessidade da instalação de recursos muito específicos.</div>
 
 ### 3.5. Perfis das partes associadas
 #### 3.5.1 Equipe de Desenvolvimento
@@ -192,7 +191,6 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 |Possuir um controle sobre as conexões entre as várias entidades físicas (componentes em campo) do sistema|As conexões serão apresentadas de forma gráfica para o usuário que tiver a permissão|
 |Permitir ao administrador/técnico do sistema sempre estar informado sobre o status das conexões entre todas as entidades|Envio de alertas quando houver queda de conexões entre 2 ou mais pontos da rede|
 |Análise sobre a disponibilidade de construção de novas conexões| Apresentação em mapa dinâmico da viabilidade de construção de uma conexão entre novas entidades|
-### 4.3. Premissas e dependências
 ## 5. Recursos do produto
 Para atender a demanda do usuário final, o produto deverá dispor dos seguintes recursos sobre os objetos descritos:
 
