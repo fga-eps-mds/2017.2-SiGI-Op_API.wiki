@@ -45,9 +45,10 @@
 | R01 | Configuração de ambiente | Ambiente de desenvolvimento não é o mesmo para os integrantes do time | Atraso para o desenvolvimento de funcionalidades | Alto|
 | R02 | Equipe Grande | Equipe possui membros em excesso | Atrapalha o planejamento ocasionando atrasos no projeto | Alto|
 | R03 | Nova tecnologia | Equipe não possui conhecimentos necessários para execução do projeto  | Atrasos na entrega, não desenvolvimento de algumas funcionalidades | Alto|
-| R04 | Falha na execução de tarefas | Sistema não opera de acordo com as especificações do cliente | Aumento das horas de trabalho | Alto |    
+| R04 | Falha na execução de tarefas | Sistema não opera de acordo com as especificações do cliente | Cliente insatisfeito com o trabalho entregue | Alto |    
 | R05 | Falha na aplicação dos testes | Dificuldade de aplicar testes no front-end do projeto | Não possuir 90% de cobertura de código ao final da disciplina | Alto |    
-| R06 | Equipamentos | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilisado de alguma forma | Aumento das horas de trabalho | Alto |    
+| R06 | Equipamentos | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Indisponibilidade do membro trabalhar e estudar assuntos relacionados ao projeto | Alto |    
+| R07 | Desistência | Um membro da equipe trancar a materia | Os outros membros podem se sentir desanimados | Alto |    
 
 
 ## 3.2 Riscos Positivos  
