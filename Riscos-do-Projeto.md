@@ -3,11 +3,11 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 23/08/2017 | 0.1| Elaboração Inicial | Guilherme Sant'Ana|
-
+| 31/08/2017 | 0.2| Análise SWOT e Registro de Riscos  | Guilherme Sant'Ana|
 # 1. Identificação dos Riscos  
-
+## 1.2 Análise SWOT
 [comment]: # (PQP, Isso está uma merda)
-![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/SWOT.png)
+![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/swot.png)
 # 2. Estrutura Analítica dos Riscos  
 ![EARV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)
 
