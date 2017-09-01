@@ -8,8 +8,9 @@
 
 ## Sumário
 
-1.[Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#1-introducao)
-2.[Identificar as partes interessadas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#2-identificar-as-partes-interessadas)
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#1-introducao)<br>
+2. [Identificar as partes interessadas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#2-identificar-as-partes-interessadas)<br>
+3. [Gerenciamento das partes interessadas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas/#3-gerenciamento-das-partes-interessadas)
 
 # 1. Introdução
 
