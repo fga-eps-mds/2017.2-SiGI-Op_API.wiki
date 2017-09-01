@@ -23,6 +23,9 @@
 | R06 | Equipamentos | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Indisponibilidade do membro trabalhar e estudar assuntos relacionados ao projeto | Alto |    
 | R07 | Desistência | Um membro da equipe trancar a matéria | Os outros membros podem se sentir desanimados | Alto |    
 | R08 | Elicitar erroneamente os requisitos | Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento | Produção de um projeto que não atende as necessidades dos clientes | Alto |    
+| R09 | Tamanho do escopo | O escopo do projeto é extenso | Não desenvolvimento de todas as funcionalidades do sistema | Médio |    
+| R10 | Recuso da tecnologia | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Cliente insatisfeito com a equipe de desenvolvimento | Alto |    
+| R11 | Complexidade dos dados | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Não desenvolvimento da estrutura de dados do sistema | Baixo |    
 
 ## 3.2 Riscos Positivos  
 | **ID** | **Risco** | **Descrição** | **Impacto** | **Nível** |
@@ -36,3 +39,10 @@
 | R02 | Equipe possui membros em excesso | Alto | Aumentar a comunicação entre os membros da equipe, incentivar que todos os membros se ajudem |
 | R03 | Equipe não possui conhecimentos necessários para execução do projeto  | Alto | Realizar diversos dojos para garantir que os integrantes possuam um conhecimento aceitavel sobre a tecnologia|
 | R04 | Sistema não opera de acordo com as especificações do cliente | Alto | Validar constantemente com o cliente as funcionalidades já implementadas|    
+| R05 | Dificuldade de aplicar testes no front-end do projeto | Alto | Realizar dojos de testes da tecnologia |    
+| R06 | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Alto | Realização intensiva de pareamento até o integrante recurperar o equipemento |    
+| R07 | Um membro da equipe trancar a matéria | Alto | Mostrar aos integrates da equipe a importância do projeto para seus currículos |    
+| R08 | Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento | Alto | Validar constantemente os requisitos elicitados com o cliente |    
+| R09 | O escopo do projeto é extenso | Médio | Seguir o cronograma planejado |    
+| R10 | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Alto | Apresentar para o cliente os motivos pelo qual a tecnologia foi escolhida |    
+| R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Baixo | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |    
