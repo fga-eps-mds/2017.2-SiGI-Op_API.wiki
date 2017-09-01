@@ -9,6 +9,7 @@
 |29/08/2017|0.3|Adição do tópico 5 e correção do 3.7| Filipe Toyoshima |
 |29/08/2017|0.4|Adição do tópico 6|Filipe Toyoshima|
 |31/08/2017|0.4.1|Correção de formatação|Filipe Toyoshima|
+|31/08/2017|0.5|Adição dos requisitos|Filipe Toyoshima|
 
 
 ## Sumário
@@ -234,9 +235,25 @@ Para atender a demanda do usuário final, o produto deverá dispor dos seguintes
 
 ## 7. Outros requisitos do produto
 ### 7.1. Requisitos de usuabilidade
+<div align="justify"> Deve  ser  disponibilizado  um  manual  do  sistema  com  as  informações  necessárias para  configuração  dos  servidores,  instalação  e  operação  do  sistema.  Deverão  constar também deste manual um plano de contingência e um plano de backup. O objetivo dessa iniciativa  é  proporcionar  o  uso  do  sistema  por  outras  redes  da  RNP  (Rede  Nacional  de Ensino e Pesquisa).<br>
+    As  interfaces  gráficas  do  sistema  devem  possuir  o  logo  da  GigaCandanga  para realçar o nome da rede.<br></div>
+
+
 ### 7.2. Requisitos do sistema
+<div align="justify">O ambiente de desenvolvimento da aplicação deve ser composto por softwares livres. <br>
+O  sistema  deverá  apresentar  o  desenho  das  caixas  de  emendas. Para  facilitar  o  uso  desse recurso pelo usuário, pretende-se que esse desenho possa ser gerado automaticamente na interface do usuário, quando esse acessar os dados de uma caixa de emenda.<br>
+O  sistema  deverá  apresentar  o  desenho  das  caixas  subterrâneas.  Para facilitar o uso   desse   recurso   pelo   usuário,   pretende-se   que   esse   desenho   possa   ser   gerado automaticamente  na  interface  do  usuário,  quando  esse  acessar  os  dados  de  uma  caixa subterrânea.
+</div>
+
 ### 7.3. Requisitos de desempenho
+<div align="justify">A aplicação deve poder ser executada em um navegador de internet livre, como o Firefox.<br>
+Para fins de praticidade de trabalho, as telas não devem demorar mais que alguns segundos para serem carregadas.</div>
+
 ### 7.4. Requisitos de confiabilidade
+<div align="justify">O banco de dados deve ser consistente para manter a integridade das informações nele inseridas.</div>
+
 ## 8. Referências Bibliográficas
 
 - GigaCandanga. Disponível em:  <https://gigacandanga.net.br/> Acessado em: 22/08/2017.
+- Estória do Usuário
+- Plano Operativo 1.3
