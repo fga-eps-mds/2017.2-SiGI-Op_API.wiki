@@ -3,7 +3,8 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-30/08/2017 | 1.0      | Início do documento | Harrison Pedro |
+30/08/2017 | 0.1      | Início do documento | Harrison Pedro |
+31/08/2017 | 0.2     | Identificar as partes interessadas e gerenciamento das partes interessadas | Harrison Pedro |
 
 ## Sumário
 
@@ -39,4 +40,5 @@
 **Equipe de Desenvolvimento (MDS)** | A => A      | Realizar reuniões semanais e manter uma frequência constante de comunicação | Possui impacto nas decisões do projeto
 **Equipe de Gerência (GPP)** | A => L      | Realizar reuniões semanais e manter uma frequência constante de comunicação | Possui impacto nas decisões do projeto
 **Cliente GigaCandanga** | A => A      | Realizar reuniões a cada iteração para verificação e validação dos artefatos | Possui impacto nas decisões do projeto
-**Cliente GigaCandanga** | A => A      | Realizar reuniões a cada iteração para verificação e validação dos artefatos | Possui impacto nas decisões do projeto
+**Professora** | A => A      | Manter a Wiki do projeto atualizada | Possui impacto nas decisões do projeto
+**Coach** | N => A      | Manter a Wiki do projeto atualizada | Possui impacto nas decisões do projeto
