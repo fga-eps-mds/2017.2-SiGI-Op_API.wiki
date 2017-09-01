@@ -5,6 +5,7 @@
 |:-:|:-:|:-:|:-:|
 |28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves, William Almeida, João Pedro Martins|
 |31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
+|31/08/2017|0.2|Alteração do tópico 5|Filipe Toyoshima|
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
@@ -95,8 +96,8 @@ A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreS
 
 ## 5. Visão Lógica
 
-![](https://image.ibb.co/dyy7HQ/classes.png)
-[Clique aqui para ver a imagem maior](https://image.ibb.co/dyy7HQ/classes.png)
+<a href="https://preview.ibb.co/bZ55rk/classes.png"><img src="https://preview.ibb.co/bZ55rk/classes.png" alt="classes" border="0"></a><br>
+Clique na imagem para visualizar
 
 ## 6. Visão de Implementação
 
