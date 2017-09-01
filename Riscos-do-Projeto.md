@@ -4,6 +4,14 @@
 | :---: | :---: | --- | :---: |
 | 23/08/2017 | 0.1| Elaboração Inicial | Guilherme Sant'Ana|
 | 31/08/2017 | 0.2| Análise SWOT e Registro de Riscos  | Guilherme Sant'Ana|
+| 01/09/2017 | 0.3| Registro de Riscos e Resposta aos Riscos | Guilherme Sant'Ana|  
+
+# Sumário
+1. [Identificação dos Riscos](#1-identificação-dos-riscos)  
+2. [Estrutura Analítica dos Riscos](#2-estrutura-analítica-dos-riscos)  
+3. [Registro dos Riscos](#3-registro-dos-riscos)  
+4. [Respostas aos Riscos](#4-respostas-aos-riscos)  
+
 # 1. Identificação dos Riscos  
 ## 1.2 Análise SWOT
 [comment]: # (PQP, Isso está uma merda)
