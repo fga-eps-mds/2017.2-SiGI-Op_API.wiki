@@ -18,6 +18,8 @@
 
 # 2. Identificar as partes interessadas
 
+<p align = "justify">A tabela abaixo explicita todas as partes interessadas que foram identificadas no atual projeto. Cada parte interessada foi classificada em relação ao seu nível de poder e de interesse sobre o projeto.
+
 **Parte Interessada** | **Descrição** | **Nível de Poder** | **Nível de Interesse**
 ---------|------------|---------------|---------------
 **Equipe de Desenvolvimento (MDS)** | Responsável pelo desenvolvimento do software      | Alto | Alto
@@ -42,4 +44,4 @@
 **Equipe de Gerência (GPP)** | A => L      | Realizar reuniões semanais e manter uma frequência constante de comunicação | Possui impacto nas decisões do projeto
 **Cliente GigaCandanga** | A => A      | Realizar reuniões a cada iteração para verificação e validação dos artefatos | Possui impacto nas decisões do projeto
 **Professora** | A => A      | Manter a Wiki do projeto atualizada | Possui impacto nas decisões do projeto
-**Coach** | N => A      | Manter a Wiki do projeto atualizada | Possui impacto nas decisões do projeto
+**Coach** | N => A      | Manter a Wiki do projeto atualizada | Não possui impacto nas decisões do projeto
