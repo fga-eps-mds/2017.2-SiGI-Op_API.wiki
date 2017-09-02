@@ -17,7 +17,22 @@
 [comment]: # (PQP, Isso está uma merda)
 ![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/swot.png)
 # 2. Estrutura Analítica dos Riscos  
-![EARV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)
+![EARV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)  
+## 2.1 Decrição da EAR   
+### 2.1.1 Técnico
+| **Atividade** | **Descrição** |
+| :---: | :---: |
+| Tecnologia | Relacionado aos riscos impostos pela escolha da tecnologia para desenvolvimento do projeto |
+| Requisitos | Riscos relacionados ao entendimento do problema exposto pelo cliente |
+| Complexidade | Referente a complexidade do escopo do projeto |
+| Qualidade | Refere-se ao nível de dificuldade para utilização das funcionalidades do produto |  
+### 2.1.2 Externo
+| **Atividade** | **Descrição** |
+| :---: | :---: |
+| Funcionários Terceirizados | Funcionários responsáveis por realizar a manutenção na rede |  
+| Condições externas | Relacionado a todos os tipos de agentes externos que possam vir a degradar a estrutura física da rede como funcionários, mundanças climáticas etc. |
+### 2.1.3 Organizacional
+
 
 # 3. Registro dos Riscos  
 ## 3.1 Riscos Negativos  
