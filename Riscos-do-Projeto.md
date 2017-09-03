@@ -82,3 +82,13 @@
 | R09 | O escopo do projeto é extenso | Médio | Seguir o cronograma planejado |    
 | R10 | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Alto | Apresentar para o cliente os motivos pelo qual a tecnologia foi escolhida |    
 | R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Baixo | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |    
+# 5. Análise quantitativa
+## 5.1 Matriz de Probabilidade   
+## 5.2 Matriz de Impacto  
+| **Impacto** | **Descrição** |
+| :---: | :---: |
+| Muito Baixo | Não afeta significativamente o projeto |
+| Baixo | Afeta o projeto mas é facilmente contornado |
+| Médio | Pode causar atrasos ao projeto mas não são tão signifivativos |
+| Alto | Pode causar significativos atrasos no projeto |
+| Muito Alto | Pode impedir o projeto de ser concluído |
