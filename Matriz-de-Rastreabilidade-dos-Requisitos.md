@@ -66,6 +66,7 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |RF26| O sistema permitirá visualizar as numerações das fibras que se fundem e não possuem o mesmo número.  |
 |RF27| O sistema permitirá visualizar informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento. |
 |RF28|  O sistema permitirá visualizar informações sobre as fibras conectadas às portas dos switches e o destino final da conexão. |
+|RF29| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Segmentos. |
 
 # 6. Definição dos casos de uso
 
@@ -104,11 +105,11 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 # 7. Visão da matriz Necessidade x Requisitos
 
 
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|RF29|
 |--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|
-|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  | X  | X  | X  | X  |   |   |   |   |   |
-|**NE02**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**NE03**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   | X  | X  | X  | X  |  X |
+|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  | X  | X  | X  | X  |   |   |   |   |   | X|
+|**NE02**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**NE03**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   | X  | X  | X  | X  |  X | |
 
 # 8. Visão da matriz Requisitos x Casos de Uso
 
@@ -142,3 +143,4 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |**RE26**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   | X  |   |   | |
 |**RE27**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |  X |   | |
 |**RE28**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |  X | |
+|**RE29**|    |    |    |    |    |    |    |    |    |    |    |   |  X  |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | |
