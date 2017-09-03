@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 31/08/2017 | 0.1      | Início do documento | Gustavo Lopes
 03/09/2017 | 0.2     | Adição dos requisitos funcionais | Gustavo Lopes
+03/09/2017 | 0.3     | Finalização da matriz | Gustavo Lopes
 
 # 1. Introdução
 
