@@ -105,7 +105,7 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 
 |        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|
 |--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|
-|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  |   | X  |   | X  | X  |   |   |   |   |
+|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  | X  | X  | X  | X  | X  |   |   |   |   |
 |**NE02**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X   |   |   |   |   |   |   |   |   |   |   |   |   |
 |**NE03*|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   | X  | X  | X  | X  |  X |
 
