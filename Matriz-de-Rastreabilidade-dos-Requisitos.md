@@ -8,7 +8,7 @@
 
 # 1. Introdução
 
-Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisitos, a fim de identificar as origens e dependências dos mesmos, desde a origem do problema até a geração dos casos de uso.
+Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisitos, a fim de identificar as origens e dependências dos mesmos, desde a origem do problema até a geração dos casos de uso. Vários termos técnicos da área do cliente são citados nesse documento, para eventuais dúvidas consultar o [Glossário](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Gloss%C3%A1rio).
 
 # 2. Siglas e definições
 
