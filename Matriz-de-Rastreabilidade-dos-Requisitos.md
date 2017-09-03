@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 31/08/2017 | 0.1      | Início do documento | Gustavo Lopes
+03/09/2017 | 0.2     | Adição dos requisitos funcionais | Gustavo Lopes
 
 # 1. Introdução
 
@@ -29,13 +30,41 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 
 |ID| Necessidade | Solução Atual| Solução Proposta |
 |--|-------------|--------------|------------------|
-|NE01| ...| ...|
+|NE01| Controle da infraestrutura de rede| Tudo está registrado em planilhas Excel | Criação de uma aplicação web para facilitar a visualização desses dados, além de facilitar o registro dos mesmos|
+|NE02| Controle sobre manutenções na rede| Tudo está registrado em planilhas Excel | A aplicação web permitiria que essas manutenções ficassem registradas no sistema de forma que a equipe técnica note a existência de requisições de manutenção de forma mais prática |
 
 # 5. Definição dos requisitos funcionais
 
 |ID| Descrição do requisito | 
 |--|-------------|
-|RF01| ... |
+|RF01| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre cada Instituição  Participante (IPa). |
+|RF02| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre os Contatos das Instituições Participantes.|
+|RF03| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre os Sites.  |
+|RF04| O sistema permitirá ao usuário Cadastrar, selecionar, atualizar e excluir dados sobre os Nobreaks|
+|RF05| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Geradores |
+|RF06| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Switchs. |
+|RF07| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Slots dos switches. |
+|RF08| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Portas dos Slots. |
+|RF09| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Conversores de Interface Gigabit. |
+|RF10| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Distribuidores Gerais Ópticos(DGO's). |
+|RF11| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Portas dos DGO's. |
+|RF12| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre as Fibras Ópticas. |
+|RF13| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Trechos de Cabo. |
+|RF14| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Cabos de Segmentos. |
+|RF15| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre as Fibras de Uplink. |
+|RF16| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Reservas Técnicas. |
+|RF17| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Caixas de Emendas. |
+|RF18| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Caixas Subterrâneas. |
+|RF19| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Postes. |
+|RF20| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Cabos de Acesso. |
+|RF21| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Incidentes. |
+|RF22| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Jumpers. |
+|RF23| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Tubelooses. |
+|RF24| O sistema permitirá identificar quais segmentos, acessos e concentradores são afetados quando um concentrador determinado cai. |
+|RF25| O sistema permitirá identificar quais segmentos, acessos e concentradores são afetados a partir do rompimento de um trecho de cabo dado as coordenadas  geográficas do mesmo|
+|RF26| O sistema permitirá visualizar as numerações das fibras que se fundem e não possuem o mesmo número.  |
+|RF27| O sistema permitirá visualizar informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento. |
+|RF28|  O sistema permitirá visualizar informações sobre as fibras conectadas às portas dos switches e o destino final da conexão. |
 
 # 6. Definição dos casos de uso
 
