@@ -3,9 +3,10 @@
 ## Histórico de Recisões
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
-|28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves, William Almeida, João Pedro Martins|
-|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
-|31/08/2017|0.2|Alteração do tópico 5|Filipe Toyoshima|
+|28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves|
+|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima|
+|31/08/2017|0.2|Representação da Arquitetura| Eduardo Lima|
+
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
@@ -15,7 +16,7 @@
   1.5. [Visão geral](#15-vis%C3%A3o-geral)      
 2. [Representação da Arquitetura]()   
 3. [Metas e Restrições da Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)   
-    3.1 [Metas](#31-metas)  
+    3.1 [Metas](#31-metas)
     3.2 [Restrições da Arquitetura](#32-restri%C3%A7%C3%B5es-da-arquitetura)
 4. [Visão dos Casos de Uso](#4-vis%C3%A3o-dos-casos-de-uso)     
   4.1. [Atores de Caso de Uso](#41-atores-de-caso-de-uso)   
@@ -40,9 +41,9 @@
 ### 1.3. Definições, acrônimos e abreviações
 <div align="justify">
 
-**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.  
-**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.  
-**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.  </div>
+**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.
+**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.
+**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.</div>
 
 ### 1.4. Referências
 Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
@@ -50,6 +51,20 @@ Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
 ### 1.5. Visão geral
 <div align="justify">
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
+    
+## 2. Representação da Arquitetura
+O projeto irá utilizar a arquitetura MTV(Model-View-Template) inerente ao Django em conjunto com a bilioteca Vue.js para as funcionalidades da interface.
+
+![](https://i.imgur.com/kyDoddZ.png)
+**Imagem 1-** Mapa de Funcionamento da Arquitetura MTV, em que o desenvolvedor fornece o Modelo, a View e o Template ao Django que os dispõe em uma URL para o usuário.
+
+**Fonte**: <https://www.tutorialspoint.com/django/django_overview.htm>
+Acesso em: 30/08/2017.
+
+* O **modelo** (M) é a camada de acesso de dados, ou seja, tudo em relação a como acessá-la, qual sua relação com o projeto e como validá-la.
+* O **template** (T) é a camada de apresentação. Ele é responsável por como algo deve ser mostrado em uma página.
+* O **view** (V) é a camada de lógica do sistema, responsável pela relação entre o modelo e o template, atuado como uma ponte entre os dois.
+
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
@@ -96,8 +111,8 @@ A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreS
 
 ## 5. Visão Lógica
 
-<a href="https://preview.ibb.co/bZ55rk/classes.png"><img src="https://preview.ibb.co/bZ55rk/classes.png" alt="classes" border="0"></a><br>
-Clique na imagem para visualizar
+![](https://image.ibb.co/dyy7HQ/classes.png)
+[Clique aqui para ver a imagem maior](https://image.ibb.co/dyy7HQ/classes.png)
 
 ## 6. Visão de Implementação
 
