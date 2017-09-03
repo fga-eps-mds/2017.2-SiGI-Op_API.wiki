@@ -6,7 +6,7 @@
 
 **MDS**
 
-* [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Documento-de-Visao)
+* [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Documento-de-Vis%C3%A3o)
 
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Documento-de-Arquitetura)
 
