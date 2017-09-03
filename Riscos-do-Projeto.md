@@ -6,7 +6,7 @@
 | 31/08/2017 | 0.2| Análise SWOT e Registro de Riscos  | Guilherme Sant'Ana|
 | 01/09/2017 | 0.3| Registro de Riscos e Resposta aos Riscos | Guilherme Sant'Ana|  
 | 02/09/2017 | 0.4| Estrutura Analítica dos Riscos  | Guilherme Sant'Ana|  
-| 02/09/2017 | 0.4| Estrutura Analítica dos Riscos e Análise quantitativa | Guilherme Sant'Ana|  
+| 03/09/2017 | 0.4| EAR e Análise quantitativa | Guilherme Sant'Ana|  
 
 # Sumário
 1. [Identificação dos Riscos](#1-identificação-dos-riscos)  
