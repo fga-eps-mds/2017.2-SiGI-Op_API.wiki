@@ -108,8 +108,8 @@ A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreS
 
 ## 5. Visão Lógica
 
-![](https://image.ibb.co/dyy7HQ/classes.png)
-[Clique aqui para ver a imagem maior](https://image.ibb.co/dyy7HQ/classes.png)
+<a href="https://preview.ibb.co/bZ55rk/classes.png"><img src="https://preview.ibb.co/bZ55rk/classes.png" alt="classes" border="0"></a><br>
+Clique na imagem para visualizar
 
 ## 6. Visão de Implementação
 
