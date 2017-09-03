@@ -45,7 +45,7 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |RF06| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Switchs. |
 |RF07| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Slots dos switches. |
 |RF08| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Portas dos Slots. |
-|RF09| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Conversores de Interface Gigabit. |
+|RF09| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Conversores de Interface Gigabit(GBIC). |
 |RF10| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Distribuidores Gerais Ópticos(DGO's). |
 |RF11| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Portas dos DGO's. |
 |RF12| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre as Fibras Ópticas. |
@@ -70,8 +70,42 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 
 |ID| Casos de Uso | 
 |--|-------------|
-|UC01| ... |
+|UC01| Manter IPA's|
+|UC02| Manter Contatoss|
+|UC03| Manter Sites|
+|UC04| Manter Nobreaks|
+|UC05| Manter Geradores|
+|UC06| Manter Switches|
+|UC07| Manter Slots dos Switches|
+|UC08| Manter Portas dos slots|
+|UC09| Manter GBIC's|
+|UC10| Manter DGO|
+|UC11| Manter Portas dos DGO's|
+|UC12| Manter Fibras Ópticas|
+|UC13| Manter Segmentos|
+|UC14| Manter Fibras de Uplink|
+|UC15| Manter Reservas Técnicas|
+|UC16| Manter Caixa Subterrânea|
+|UC17| Manter Caixa de Emenda|
+|UC18| Manter Postes|
+|UC19| Manter Trechos de Cabo|
+|UC20| Manter Cabos de Acesso|
+|UC21| Manter Cabos de Segmento|
+|UC22| Manter Incidentes|
+|UC23| Manter Tubelooses|
+|UC24| Manter Jumpers|
+|UC25| Manter Trechos de Cabo|
+|UC26| Identificar anomalias na rede|
+|UC27| Identificar fibras fundidas|
+|UC28| Detalhar cabos de segmentos|
+|UC29| Apontar destinos de conexões entre fibras|
 
 # 7. Visão da matriz Necessidade x Requisitos
+
+
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|
+|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |
+|**NE02**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |
 
 # 8. Visão da matriz Requisitos x Casos de Uso
