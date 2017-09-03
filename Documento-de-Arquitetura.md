@@ -4,7 +4,7 @@
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
 |28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves|
-|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima|
+|31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
 |31/08/2017|0.2|Representação da Arquitetura| Eduardo Lima|
 
 ## Sumário
