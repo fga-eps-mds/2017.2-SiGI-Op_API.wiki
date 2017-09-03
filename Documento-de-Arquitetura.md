@@ -1,11 +1,12 @@
 # Documento de Arquitetura
 
-## Histórico de Recisões
+## Histórico de Revisões
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
 |28/08/2017|0.1|Iniciação do documento|Andrew Lucas, Lucas Vitor, Filipe Toyoshima, Gabriel Alves, William Almeida, João Pedro Martins|
 |31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
 |31/08/2017|0.2|Representação da Arquitetura| Eduardo Lima|
+|03/09/2017|0.2.1|Correção de erros ortográficos e de formatação|Lucas Vitor|
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
@@ -33,13 +34,13 @@
 <div align="justify">Este documento fornece uma visão arquitetural abrangente do projeto SiGI-Op, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.</div>
 
 ### 1.2. Escopo
-<div align="justify">Este documento abrange assuntos relacionados as metas e restrições da aquitetura, fornece uma visão dos casos de uso, uma visão lógica, descreve a estrutura geral do modelo de implementação, fornece uma perspectiva de armazenamento de dados persistentes do sistema, e por fim  descreve características de dimensionamento do software que têm um impacto na arquitetura.</div>
+<div align="justify">Este documento abrange assuntos relacionados as metas e restrições da arquitetura, fornece uma visão dos casos de uso, uma visão lógica, descreve a estrutura geral do modelo de implementação, fornece uma perspectiva de armazenamento de dados persistentes do sistema, e por fim  descreve características de dimensionamento do software que têm um impacto na arquitetura.</div>
 
 ### 1.3. Definições, acrônimos e abreviações
 <div align="justify">
 
-**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.
-**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.
+**IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.<br>
+**DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.<br>
 **Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.</div>
 
 ### 1.4. Referências
@@ -50,7 +51,7 @@ Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
     
 ## 2. Representação da Arquitetura
-O projeto irá utilizar a arquitetura MTV(Model-View-Template) inerente ao Django em conjunto com a bilioteca Vue.js para as funcionalidades da interface.
+O projeto irá utilizar a arquitetura MTV(Model-View-Template) inerente ao Django em conjunto com a biblioteca Vue.js para as funcionalidades da interface.
 
 ![](https://i.imgur.com/kyDoddZ.png)
 **Imagem 1-** Mapa de Funcionamento da Arquitetura MTV, em que o desenvolvedor fornece o Modelo, a View e o Template ao Django que os dispõe em uma URL para o usuário.
@@ -60,17 +61,17 @@ Acesso em: 30/08/2017.
 
 * O **modelo** (M) é a camada de acesso de dados, ou seja, tudo em relação a como acessá-la, qual sua relação com o projeto e como validá-la.
 * O **template** (T) é a camada de apresentação. Ele é responsável por como algo deve ser mostrado em uma página.
-* O **view** (V) é a camada de lógica do sistema, responsável pela relação entre o modelo e o template, atuado como uma ponte entre os dois.
+* O **view** (V) é a camada de lógica do sistema, responsável pela relação entre o modelo e o template, atuando como uma ponte entre os dois.
 
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
 <div align="justify">
-    O sistema que irá ser desenvolvido tem como meta, ser suportado pelos navegadores web, como Google Chrome, Mozila Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualização de todo o sistema.</div>
+    O sistema que irá ser desenvolvido tem como meta, ser suportado pelos navegadores web, como Google Chrome, Mozilla Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualização de todo o sistema.</div>
 
 ### 3.2 Restrições da Arquitetura
 <div align="justify">
-A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
+    A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
     Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </div>
 
 ## 4. Visão dos Casos de Uso
