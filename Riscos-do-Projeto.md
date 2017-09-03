@@ -5,7 +5,8 @@
 | 23/08/2017 | 0.1| Elaboração Inicial | Guilherme Sant'Ana|
 | 31/08/2017 | 0.2| Análise SWOT e Registro de Riscos  | Guilherme Sant'Ana|
 | 01/09/2017 | 0.3| Registro de Riscos e Resposta aos Riscos | Guilherme Sant'Ana|  
-
+| 02/09/2017 | 0.4| Estrutura Analítica dos Riscos  | Guilherme Sant'Ana|  
+| 03/09/2017 | 0.5| Estrutura Analítica dos Riscos  | Guilherme Sant'Ana|  
 # Sumário
 1. [Identificação dos Riscos](#1-identificação-dos-riscos)  
 2. [Estrutura Analítica dos Riscos](#2-estrutura-analítica-dos-riscos)  
@@ -17,7 +18,8 @@
 [comment]: # (PQP, Isso está uma merda)
 ![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/swot.png)
 # 2. Estrutura Analítica dos Riscos  
-![EARV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)  
+![EARV0.2](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/EAR.png)  
+[EARV0.1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)  
 ## 2.1 Decrição da EAR   
 ### 2.1.1 Técnico
 | **Atividade** | **Descrição** |
@@ -25,6 +27,7 @@
 | Tecnologia | Relacionado aos riscos impostos pela escolha da tecnologia para desenvolvimento do projeto |
 | Requisitos | Riscos relacionados ao entendimento do problema exposto pelo cliente |
 | Complexidade | Referente a complexidade do escopo do projeto |
+| Complexidade da interface | Referente a complexidade de disposição das informações da rede para o cliente de forma simples e intuitiva|
 | Qualidade | Refere-se ao nível de dificuldade para utilização das funcionalidades do produto |  
 ### 2.1.2 Externo
 | **Atividade** | **Descrição** |
@@ -32,7 +35,17 @@
 | Funcionários Terceirizados | Funcionários responsáveis por realizar a manutenção na rede |  
 | Condições externas | Relacionado a todos os tipos de agentes externos que possam vir a degradar a estrutura física da rede como funcionários, mundanças climáticas etc. |
 ### 2.1.3 Organizacional
-
+| **Atividade** | **Descrição** |
+| :---: | :---: |
+| Dependências do Projeto | Refere-se a ordem que cada atividade de ser executada e aos funcíonario técnicos responsáveis por manter os dados da rede atualizados |  
+| Recursos | Relacionado ao tempo e aos integrantes do grupo disponíveis para executar cada atividade do projeto |  
+### 2.1.4 Gerenciamento de Projetos
+| **Atividade** | **Descrição** |
+| :---: | :---: |
+| Estimativas | Previsões de custo e tempo necessários para o desenvolvimento do projeto |  
+| Planejamento | Criação do cronograma contendo as atividades necessárias para conclusão do projeto, bem como os recursos de cada atividade e as datas que devem ser executadas |  
+| Comunicação | Estabelecer meios de comunicações entre a equipe de desenvolvimento e o cliente por meio de um plano de comunicações |  
+| Dedicação | Tempo dedicado de cada integrante ao projeto |  
 
 # 3. Registro dos Riscos  
 ## 3.1 Riscos Negativos  
