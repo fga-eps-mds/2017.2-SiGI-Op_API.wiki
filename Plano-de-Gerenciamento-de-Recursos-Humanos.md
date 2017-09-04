@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 26/08/2017 | 0.1 | Estrutura do documento | Felipe Osório |
 | 29/08/2017 | 0.2 | Introdução, origem dos recursos e treinamento | Felipe Osório |
+| 04/09/2017 | 0.3 | Ciclo de vida e referência bilbiográfica | Felipe Osório
 
 # 1. Introdução
 
@@ -15,6 +16,8 @@ Para o desenvolvimento desse projeto será utilizado ao todo 12 pessoas, onde 5 
 Cada uma dessas duas equipes possuem tarefas diferentes a se desempenhar, como também conhecimentos técnicos diferentes, conhecimentos esses que irão se complementar ao longo do projeto.
 
 # 3. Ciclo de vida 
+
+O projeto irá ser dividido em duas partes. Durante a primeira metade da disciplina, irá ser utilizado uma metodologia tradicional para a condução do projeto, enquanto na segunda parte irá ser utilizada uma abordagem ágil.
 
 # 4. Equipe e Responsabilidades
 
@@ -46,3 +49,5 @@ Os treinamentos serão ministrados pela equipe de GPP, com a finalidade de nivel
 
 
 # 6. Referência Bibliográfica
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
