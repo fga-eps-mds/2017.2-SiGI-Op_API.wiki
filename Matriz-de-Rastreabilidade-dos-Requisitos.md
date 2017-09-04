@@ -6,6 +6,27 @@
 03/09/2017 | 0.2     | Adição dos requisitos funcionais | Gustavo Lopes
 03/09/2017 | 0.3     | Finalização da matriz | Gustavo Lopes
 
+## Sumário
+
+
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#1-introdução)
+
+2. [Siglas e definições](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#2-siglas-e-definições)
+
+3. [Definição do problema](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#3-definição-do-problema)
+
+4. [Definição das necessidades](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#4-definição-das-necessidades)
+
+5. [Definição dos requisitos funcionais](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#5-definição-dos-requisitos-funcionais)
+
+6. [Definição dos casos de uso](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#6-definição-dos-casos-de-uso)
+
+7. [Visão da matriz Necessidade x Requisitos](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#7-visão-da-matriz-necessidade-x-requisitos)
+
+8. [Visão da matriz Requisitos x Casos de Uso](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#8-visão-da-matriz-requisitos-x-casos-de-uso)
+
+9. [Representação visual da matriz](https://github.com/fga-gpp-mds/2017.2-SiGi-Op_API/wiki/Matriz-de-Rastreabilidade-dos-Requisitos#9-representação-visual-da-matriz)
+
 # 1. Introdução
 
 Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisitos, a fim de identificar as origens e dependências dos mesmos, desde a origem do problema até a geração dos casos de uso. Vários termos técnicos da área do cliente são citados nesse documento, para eventuais dúvidas consultar o [Glossário](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Gloss%C3%A1rio).
@@ -146,6 +167,6 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |**RF28**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |  X | |
 |**RF29**|    |    |    |    |    |    |    |    |    |    |    |   |  X  |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | |
 
-## 9. Representação visual da matriz
+# 9. Representação visual da matriz
 
 ![Representação visual da matriz](http://i.imgur.com/tJAG8Tw.png)
