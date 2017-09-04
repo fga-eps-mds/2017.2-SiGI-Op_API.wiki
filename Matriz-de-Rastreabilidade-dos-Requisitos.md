@@ -146,6 +146,6 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |**RF28**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |  X | |
 |**RF29**|    |    |    |    |    |    |    |    |    |    |    |   |  X  |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | |
 
-## Representação visual da matriz
+## 9. Representação visual da matriz
 
 ![Representação visual da matriz](http://i.imgur.com/tJAG8Tw.png)
