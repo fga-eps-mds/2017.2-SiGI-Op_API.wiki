@@ -41,7 +41,7 @@
 | :---: | :---: |
 | Dependências do Projeto | Refere-se a ordem que cada atividade de ser executada e aos funcíonario técnicos responsáveis por manter os dados da rede atualizados |  
 | Recursos | Relacionado ao tempo e aos integrantes do grupo disponíveis para executar cada atividade do projeto |  
-| Cliente | Aceitação do cliente sobre as atividades da equipe |  
+| Cliente | Aceitação do cliente sobre as atividades e decisões da equipe |  
 ### 2.1.4 Gerenciamento de Projetos
 | **Atividade** | **Descrição** |
 | :---: | :---: |
