@@ -7,6 +7,8 @@
 |31/08/2017|0.1.1|Correção de erros ortográficos e de formatação| Lucas Vitor, Filipe Toyoshima, William Almeida, João Pedro Martins, Andrew Lucas|
 |31/08/2017|0.2|Representação da Arquitetura| Eduardo Lima|
 |03/09/2017|0.2.1|Correção de erros ortográficos e de formatação|Lucas Vitor|
+|04/09/2017|0.3|Atualização da descrição dos casos de uso|Andrew Lucas|
+
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
@@ -87,24 +89,35 @@ Acesso em: 30/08/2017.
 
 |  **Caso de Uso**  |  **Descrição**  |
 |-:|:-|
-| UC01: Manter IPas |Cria, edita e exclui IPas|
-| UC02: Manter Contatos |Cria, edita e exclui Contatos|
-| UC03: Manter Sites |Cria, edita e exclui Sites|
-| UC04: Manter Nobreaks |Cria, edita e exclui Nobreaks|
-| UC05: Manter Geradores |Cria, edita e exclui Geradores|
-| UC06: Manter Switches |Cria, edita e exclui Switches|
-| UC07: Manter portaSlot |Cria, edita e exclui PortaSlot|
-| UC.08: Manter Gbic |Cria, edita e exclui Gbic|
-| UC09: Manter DGO |Cria, edita e exclui DGO|
-| UC010: Manter Porta DGO |Cria, edita e exclui Porta DGO|
-| UC011: Manter Fibras Óticas |Cria, edita e exclui Fibras Óticas|
-| UC012: Manter Segmentos |Cria, edita e exclui Segmentos|
-| UC013: Manter Fibras Uplink |Cria, edita e exclui Fibras Uplink|
-| UC014: Manter Reserva Técnica |Cria, edita e exclui Reserva Técnica|
-| UC015: Manter Caixa Subterrânea |Cria, edita e exclui Caixa Subterrânea|
-| UC016: Manter Caixa de Emenda |Cria, edita e exclui Caixa de Emenda|
-| UC017: Manter Postes |Cria, edita e exclui Postes|
-| UC018: Manter Slots Switches |Cria, edita e exclui Slots Switches|
+|UC01: Manter IPA's| Cria, edita e exclui dados sobre IPA's|  
+|UC02: Manter Contatoss|Cria, edita e exclui dados sobre Contatos|  
+|UC03: Manter Sites|Cria, edita e exclui dados sobre Sites|  
+|UC04: Manter Nobreaks| Cria, edita e exclui dados sobre Nobreaks|
+|UC05: Manter Geradores|Cria, edita e exclui dados sobre Geradores|  
+|UC06: Manter Switches| Cria, edita e exclui dados sobre Switches|
+|UC07: Manter Slots dos Switches| Cria, edita e exclui dados sobre Slots dos Switches|
+|UC08: Manter Portas dos slots|Cria, edita e exclui dados sobre Portas dos Slots|  
+|UC09: Manter GBIC's|  Cria, edita e exclui dados sobre GBIC's|
+|UC10: Manter DGO| Cria, edita e exclui dados sobre DGO|
+|UC11: Manter Portas dos DGO's| Cria, edita e exclui dados sobre Portas dos DGO's|
+|UC12: Manter Fibras Ópticas|  Cria, edita e exclui dados sobre Fibras Ópticas|
+|UC13: Manter Segmentos|  Cria, edita e exclui dados sobre Segmentos|
+|UC14: Manter Fibras de Uplink| Cria, edita e exclui dados sobre Fibras de Uplink|
+|UC15: Manter Reservas Técnicas|Cria, edita e exclui dados sobre Reservas Técnicas|
+|UC16: Manter Caixa Subterrânea| Cria, edita e exclui dados sobre Caixa Subterrânea|
+|UC17: Manter Caixa de Emenda|Cria, edita e exclui dados sobre Caixa de Emenda|
+|UC18: Manter Postes|Cria, edita e exclui dados sobre Postes|
+|UC19: Manter Trechos de Cabo|Cria, edita e exclui dados sobre Trechos de Cabo|
+|UC20: Manter Cabos de Acesso|Cria, edita e exclui dados sobre Cabos de Acesso|
+|UC21: Manter Cabos de Segmento|Cria, edita e exclui dados sobre Cabos de Segmentos|
+|UC22: Manter Incidentes|Cria, edita e exclui dados sobre Incidentes|
+|UC23: Manter Tubelooses|Cria, edita e exclui dados sobre Tubelooses|
+|UC24: Manter Jumpers|Cria, edita e exclui dados sobre Jumpers|
+|UC25: Identificar defeitos por queda de concentrador|Identifica defeitos causados pela queda de um concentrador|
+|UC26: Identificar fibras fundidas|Mostra a numeração das fibras fundidas|
+|UC27: Detalhar cabos de segmentos|Exibe informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento.|
+|UC28: Apontar destinos de conexões entre fibras|Exibe informações sobre as fibras conectadas às portas dos switches e o destino final da conexão.|
+|UC29: Identificar defeitos por rompimento de trecho de cabo|Identifica rompimentos nos trechos de cabos que estam causando defeito na rede|
 
 
 ## 5. Visão Lógica
