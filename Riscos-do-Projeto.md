@@ -68,8 +68,43 @@
 | **ID** | **Risco** | **Descrição** | **Descrição do Impacto** | **Impacto** |**Probabilidade**|
 | :---: | :---: | --- | :---: | :---:| :---: |
 | R01 | Contratação | Possível contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | Aumento da motivação dos integrantes | Baixo | Muito Baixa |
-# 4. Respostas aos riscos  
-## 4.1 Riscos Negativos  
+
+# 4. Análise quantitativa
+## 4.1 Matriz de Probabilidade   
+| **Probabilidade** | **Intervalo** |
+| :---: | :---: |
+| Muito Baixa | Menor que 20% |
+| Baixa | 21% a 40% |
+| Média | 41% a 60% |
+| Alta | 61% a 80% |
+| Muito Alta | Acima de 80% |
+## 4.2 Matriz de Impacto  
+| **Impacto** | **Descrição** |
+| :---: | :---: |
+| Muito Baixo | Não afeta significativamente o projeto |
+| Baixo | Afeta o projeto mas é facilmente contornado |
+| Médio | Pode causar atrasos ao projeto mas não são tão signifivativos |
+| Alto | Pode causar significativos atrasos no projeto |
+| Muito Alto | Pode impedir o projeto de ser concluído |  
+
+## 4.3 Matriz de Prioridade  
+| **Impacto/Probabilidade** | **Muito Baixa** | **Baixa** | **Média** | **Alta** | **Muito Alta** |
+| :---: | :---: | :---: | :---: | :---: | :---: |  
+|**Muito Baixo**|1|2|3|4|5|
+|**Baixo**|      2|4|6|8|10|
+|**Médio**|      3|6|9|12|15|
+|**Alto**|       4|8|12|16|20|
+|**Muito Alto**| 5|10|15|20|25|
+
+## 4.4 Escala de Prioridade
+| **Escala** | **Intervalo** |
+| :---: | :---: |
+| Baixa | 1 a 5 |
+| Média | 6 a 14 |
+| Alta  | 15 a 25 |
+
+# 5. Respostas aos riscos  
+## 5.1 Riscos Negativos  
 | **ID** | **Descrição** | **Ação** |**Prioridade**|
 | :---: | :---: | :---: | :---: |
 | R01 | Ambiente de desenvolvimento não é o mesmo para os integrantes do time | Utilização do Docker para configuração de ambiente|Média(8)|
@@ -85,36 +120,3 @@
 | R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |Alta(25) |
 | R12 | Cliente acha a solução de software difícil de usar e não intuitiva | Criação de protótipos e validações constantes com o cliente | Alta(16) |
 
-# 5. Análise quantitativa
-## 5.1 Matriz de Probabilidade   
-| **Probabilidade** | **Intervalo** |
-| :---: | :---: |
-| Muito Baixa | Menor que 20% |
-| Baixa | 21% a 40% |
-| Média | 41% a 60% |
-| Alta | 61% a 80% |
-| Muito Alta | Acima de 80% |
-## 5.2 Matriz de Impacto  
-| **Impacto** | **Descrição** |
-| :---: | :---: |
-| Muito Baixo | Não afeta significativamente o projeto |
-| Baixo | Afeta o projeto mas é facilmente contornado |
-| Médio | Pode causar atrasos ao projeto mas não são tão signifivativos |
-| Alto | Pode causar significativos atrasos no projeto |
-| Muito Alto | Pode impedir o projeto de ser concluído |  
-
-## 5.3 Matriz de Prioridade  
-| **Impacto/Probabilidade** | **Muito Baixa** | **Baixa** | **Média** | **Alta** | **Muito Alta** |
-| :---: | :---: | :---: | :---: | :---: | :---: |  
-|**Muito Baixo**|1|2|3|4|5|
-|**Baixo**|      2|4|6|8|10|
-|**Médio**|      3|6|9|12|15|
-|**Alto**|       4|8|12|16|20|
-|**Muito Alto**| 5|10|15|20|25|
-
-## 5.4 Escala de Prioridade
-| **Escala** | **Intervalo** |
-| :---: | :---: |
-| Baixa | 1 a 5 |
-| Média | 6 a 14 |
-| Alta  | 15 a 25 |
