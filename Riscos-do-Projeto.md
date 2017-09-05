@@ -67,7 +67,7 @@
 ## 3.2 Riscos Positivos  
 | **ID** | **Risco** | **Descrição** | **Descrição do Impacto** | **Impacto** |**Probabilidade**|
 | :---: | :---: | --- | :---: | :---:| :---: |
-| R01 | Contratação | Possível contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | Aumento da motivação dos integrantes | Baixo | Muito Baixa |
+| R01 | Contratação | Possível contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | Aumento da motivação dos integrantes | Alto | Baixa |
 
 # 4. Análise quantitativa
 ## 4.1 Matriz de Probabilidade   
@@ -119,4 +119,7 @@
 | R10 | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Apresentar para o cliente os motivos pelo qual a tecnologia foi escolhida | Média(8) |
 | R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |Alta(25) |
 | R12 | Cliente acha a solução de software difícil de usar e não intuitiva | Criação de protótipos e validações constantes com o cliente | Alta(16) |
-
+## 5.2 Riscos Negativos
+| **ID** | **Descrição** | **Ação** |**Prioridade**|
+| :---: | :---: | :---: | :---: |
+| R01 |Possível contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | -- | Média (8)|
