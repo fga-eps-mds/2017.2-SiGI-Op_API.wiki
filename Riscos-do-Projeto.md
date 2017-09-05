@@ -17,7 +17,7 @@
 5. [Análise quantitativa](#5-análise-quantitativa)
 
 # 1. Identificação dos Riscos  
-## 1.2 Análise SWOT
+## 1.2 Análise SWOT  
 [comment]: # (PQP, Isso está uma merda)
 ![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/swot.png)
 # 2. Estrutura Analítica dos Riscos  
@@ -70,20 +70,20 @@
 | R01 | Contratação | Possível contratação de alguns membros da equipe para prosseguir com o desenvolvimento do projeto | Aumento da motivação dos integrantes | Baixo | Muito Baixa |
 # 4. Respostas aos riscos  
 ## 4.1 Riscos Negativos  
-| **ID** | **Descrição** | **Impacto** | **Ação** |
-| :---: | :---: | --- | :---: |
-| R01 | Ambiente de desenvolvimento não é o mesmo para os integrantes do time | Alto | Utilização do Docker para configuração de ambiente|
-| R02 | Equipe possui membros em excesso | Alto | Aumentar a comunicação entre os membros da equipe, incentivar que todos os membros se ajudem |
-| R03 | Equipe não possui conhecimentos necessários para execução do projeto  | Alto | Realizar diversos dojos para garantir que os integrantes possuam um conhecimento aceitavel sobre a tecnologia|
-| R04 | Sistema não opera de acordo com as especificações do cliente | Alto | Validar constantemente com o cliente as funcionalidades já implementadas|    
-| R05 | Dificuldade de aplicar testes no back-end e front-end do projeto | Alto | Realizar dojos de testes da tecnologia |    
-| R06 | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Alto | Realização intensiva de pareamento até o integrante recurperar o equipemento |    
-| R07 | Um membro da equipe trancar a matéria | Alto | Mostrar aos integrates da equipe a importância do projeto para seus currículos |    
-| R08 | Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento | Alto | Validar constantemente os requisitos elicitados com o cliente |    
-| R09 | O escopo do projeto é extenso | Médio | Seguir o cronograma planejado |    
-| R10 | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Alto | Apresentar para o cliente os motivos pelo qual a tecnologia foi escolhida |    
-| R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Muito Alto | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |    
-| R12 | Cliente acha a solução de software difícil de usar e não intuitiva | Alto | Criação de protótipos e validações constantes com o cliente |    
+| **ID** | **Descrição** | **Ação** |**Prioridade**|
+| :---: | :---: | :---: | :---: |
+| R01 | Ambiente de desenvolvimento não é o mesmo para os integrantes do time | Utilização do Docker para configuração de ambiente|Média(8)|
+| R02 | Equipe possui membros em excesso | Aumentar a comunicação entre os membros da equipe, incentivar que todos os membros se ajudem |Alta(16)|
+| R03 | Equipe não possui conhecimentos necessários para execução do projeto  | Realizar diversos dojos para garantir que os integrantes possuam um conhecimento aceitavel sobre a tecnologia|Alta(20)|
+| R04 | Sistema não opera de acordo com as especificações do cliente | Validar constantemente com o cliente as funcionalidades já implementadas|Média(8)|
+| R05 | Dificuldade de aplicar testes no back-end e front-end do projeto | Realizar dojos de testes da tecnologia |Média(12)|
+| R06 | Um membro da equipe perder ou possuir o equipamento utilizado na disciplina furtado ou inviabilizado de alguma forma | Realização intensiva de pareamento até o integrante recurperar o equipemento |Média(8)|
+| R07 | Um membro da equipe trancar a matéria | Mostrar aos integrates da equipe a importância do projeto para seus currículos |Média(12)|    
+| R08 | Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento | Validar constantemente os requisitos elicitados com o cliente |Média(8)|    
+| R09 | O escopo do projeto é extenso | Seguir o cronograma planejado |  Média(9) | 
+| R10 | Cliente pode não gostar da tecnologia utilizada para construção do projeto | Apresentar para o cliente os motivos pelo qual a tecnologia foi escolhida | Média(8) |
+| R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |Alta(25) |
+| R12 | Cliente acha a solução de software difícil de usar e não intuitiva | Criação de protótipos e validações constantes com o cliente | Alta(16) |
 
 # 5. Análise quantitativa
 ## 5.1 Matriz de Probabilidade   
@@ -101,7 +101,8 @@
 | Baixo | Afeta o projeto mas é facilmente contornado |
 | Médio | Pode causar atrasos ao projeto mas não são tão signifivativos |
 | Alto | Pode causar significativos atrasos no projeto |
-| Muito Alto | Pode impedir o projeto de ser concluído |
+| Muito Alto | Pode impedir o projeto de ser concluído |  
+
 ## 5.3 Matriz de Prioridade  
 | **Impacto/Probabilidade** | **Muito Baixa** | **Baixa** | **Média** | **Alta** | **Muito Alta** |
 | :---: | :---: | :---: | :---: | :---: | :---: |  
@@ -110,3 +111,10 @@
 |**Médio**|      3|6|9|12|15|
 |**Alto**|       4|8|12|16|20|
 |**Muito Alto**| 5|10|15|20|25|
+
+## 5.4 Escala de Prioridade
+| **Escala** | **Intervalo** |
+| :---: | :---: |
+| Baixa | 1 a 5 |
+| Média | 6 a 14 |
+| Alta  | 15 a 25 |
