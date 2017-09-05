@@ -12,5 +12,5 @@
 
 ***
 [UC01 - Manter IPas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC01---Manter-IPas)  
-[UC02 - Manter Contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC02---Manter-Contatos)  
-[UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03---Manter-Sites)  
+[UC02 - Manter Contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC02-Manter-Contatos)  
+[UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03-Manter-Sites)  
