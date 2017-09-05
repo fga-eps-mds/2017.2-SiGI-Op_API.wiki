@@ -13,8 +13,9 @@
 1. [Identificação dos Riscos](#1-identificação-dos-riscos)  
 2. [Estrutura Analítica dos Riscos](#2-estrutura-analítica-dos-riscos)  
 3. [Registro dos Riscos](#3-registro-dos-riscos)  
-4. [Respostas aos Riscos](#4-respostas-aos-riscos)  
-5. [Análise quantitativa](#5-análise-quantitativa)
+4. [Análise quantitativa](#4-análise-quantitativa)
+5. [Respostas aos Riscos](#5-respostas-aos-riscos)  
+ 
 
 # 1. Identificação dos Riscos  
 ## 1.2 Análise SWOT  
