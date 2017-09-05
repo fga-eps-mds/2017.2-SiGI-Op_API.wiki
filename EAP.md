@@ -2,7 +2,9 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-19/08/2017 | 0.3      | EAP - Versão 0.3 | Harrison Pedro
+21/08/2017 | 0.1      | EAP - Versão 0.1 | Harrison Pedro
+22/08/2017 | 0.2      | EAP - Versão 0.2 | Harrison Pedro
+05/09/2017 | 0.3      | EAP - Versão 0.3 | Harrison Pedro
 
 # Estrutura Analítica de Projeto (EAP)
 
