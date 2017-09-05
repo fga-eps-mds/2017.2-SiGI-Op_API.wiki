@@ -41,6 +41,7 @@
 | :---: | :---: |
 | Dependências do Projeto | Refere-se a ordem que cada atividade de ser executada e aos funcíonario técnicos responsáveis por manter os dados da rede atualizados |  
 | Recursos | Relacionado ao tempo e aos integrantes do grupo disponíveis para executar cada atividade do projeto |  
+| Cliente | Aceitação do cliente sobre as atividades da equipe |  
 ### 2.1.4 Gerenciamento de Projetos
 | **Atividade** | **Descrição** |
 | :---: | :---: |
@@ -86,6 +87,13 @@
 | R11 | Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si | Baixo | Todos os integrantes devem possuir o conhecimento total das estruturas armazenadas e participar dos dojos da tecnologia |    
 # 5. Análise quantitativa
 ## 5.1 Matriz de Probabilidade   
+| **Impacto** | **probabilidade** |
+| :---: | :---: |
+| Muito Baixo | Menor que 20% |
+| Baixo | 21% a 40% |
+| Médio | 41% a 60% |
+| Alto | 61% a 80% |
+| Muito Alto | Acima de 80% |
 ## 5.2 Matriz de Impacto  
 | **Impacto** | **Descrição** |
 | :---: | :---: |
