@@ -4,11 +4,13 @@
 |Data|Versão|Descrição|Autor|
 |:-:|:-:|:-:|:-:|
 |03/09/2017|0.1|Iniciação do documento|Lucas Vitor|
+|04/09/2017|0.2|UC02 e UC03|Andrew Lucas|
+
 
 ## Introdução
 <div align="justify">Este documento tem como finalidade demonstrar as ações e especificações referentes a implementação dos casos de uso do projeto SiGI-Op, mostrando seu fluxo principal, alternativo e de exceção. O sistema aqui descrito foi desenvolvido nas matérias de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos, e que possui a GigaCandanga como cliente. </div>
 
 ***
-[UC01 - Manter IPas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC01---Manter-IPas)
-[UC02 - Manter Contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC02---Manter-Contatos)
-[UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03---Manter-Sites)
+[UC01 - Manter IPas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC01---Manter-IPas)  
+[UC02 - Manter Contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC02---Manter-Contatos)  
+[UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03---Manter-Sites)  
