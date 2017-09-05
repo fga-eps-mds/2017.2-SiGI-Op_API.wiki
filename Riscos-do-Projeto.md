@@ -6,7 +6,8 @@
 | 31/08/2017 | 0.2| Análise SWOT e Registro de Riscos  | Guilherme Sant'Ana|
 | 01/09/2017 | 0.3| Registro de Riscos e Resposta aos Riscos | Guilherme Sant'Ana|  
 | 02/09/2017 | 0.4| Estrutura Analítica dos Riscos  | Guilherme Sant'Ana|  
-| 03/09/2017 | 0.4| EAR e Análise quantitativa | Guilherme Sant'Ana|  
+| 03/09/2017 | 0.5| EAR e Análise quantitativa | Guilherme Sant'Ana|  
+| 05/09/2017 | 0.6| EAR e Análise quantitativa | Guilherme Sant'Ana|  
 
 # Sumário
 1. [Identificação dos Riscos](#1-identificação-dos-riscos)  
@@ -20,7 +21,8 @@
 [comment]: # (PQP, Isso está uma merda)
 ![SWOTV1.0](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/swot.png)
 # 2. Estrutura Analítica dos Riscos  
-![EARV0.2](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/EAR2.png)  
+![EARV0.3](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/EAR3_1.png)  
+[EARV0.2](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/EAR2.png)  
 [EARV0.1](https://github.com/GPP-MDS-2016/ImagensDaWiki/blob/master/ear.png)  
 ## 2.1 Decrição da EAR   
 ### 2.1.1 Técnico
@@ -33,12 +35,10 @@
 ### 2.1.2 Externo
 | **Atividade** | **Descrição** |
 | :---: | :---: |
-| Funcionários Terceirizados | Funcionários responsáveis por realizar a manutenção na rede |  
 | Condições externas | Relacionado a greves da Universidade, perda de equipamentos e eventuais obstáculos que possam ocorrer durante o projeto que não são frutos de eventos internos da equipe. |
 ### 2.1.3 Organizacional
 | **Atividade** | **Descrição** |
 | :---: | :---: |
-| Dependências do Projeto | Refere-se a ordem que cada atividade de ser executada e aos funcíonario técnicos responsáveis por manter os dados da rede atualizados |  
 | Recursos | Relacionado as recursos humanos e físicos disponíveis para realização do projeto |  
 | Cliente | Aceitação do cliente sobre as atividades e decisões da equipe |  
 ### 2.1.4 Gerenciamento de Projetos
@@ -47,7 +47,6 @@
 | Estimativas | Previsões de custo e tempo necessários para o desenvolvimento do projeto |  
 | Planejamento | Criação do cronograma contendo as atividades necessárias para conclusão do projeto, bem como os recursos de cada atividade e as datas que devem ser executadas |  
 | Comunicação | Estabelecer meios de comunicações entre a equipe de desenvolvimento e o cliente por meio de um plano de comunicações |  
-| Dedicação | Tempo dedicado de cada integrante ao projeto |  
 
 # 3. Registro dos Riscos  
 ## 3.1 Riscos Negativos  
