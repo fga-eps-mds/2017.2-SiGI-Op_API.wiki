@@ -54,9 +54,9 @@
 1 - O técnico escolhe um Nobreak. <br>
 2 - O técnico seleciona a opção "Excluir". <br>
 3 - O sistema alerta sobre a perda dos dados e pede confirmação da ação. <br>
-4 - O técnico pode confirmar a exclusão, clicando no botão 'Sim' ou cancelar a exclusão clicando em 'Não'. [FA02]
-5 - Caso o técnico confirme a exclusão, o cadastro da é excluído com sucesso.
-5 - O caso de uso é encerrado.
+4 - O técnico pode confirmar a exclusão, clicando no botão 'Sim' ou cancelar a exclusão clicando em 'Não'. [FA02] <br>
+5 - Caso o técnico confirme a exclusão, o cadastro da é excluído com sucesso. <br>
+6 - O caso de uso é encerrado.
 </div>
 
 #### 3.3. Fluxo de Exceção
