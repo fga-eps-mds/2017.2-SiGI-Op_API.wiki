@@ -14,17 +14,17 @@
   1. [Dados dos Geradores](#1-rn01-criar-ipa)     
 ***
 ## UC05 - manter Geradores
-### 1. Descrição 
+### 1. Descrição
 <div align="justify">Esta funcionalidade possibilita ao usuário realizar as quatro operações básicas de manipulação de dados de um sistema, ou seja, cadastrar, atualizar e excluir informações sobre geradores.</div>
 
-### 2. Atores 
+### 2. Atores
 <div align="justify">Técnico.</div>
 
 ### 3. Fluxo de Eventos
 
 #### 3.1. Fluxo Básico
 <div align="justify">
-    
+
 **Início do fluxo**: técnico pretende atualizar ou consultar os dados a respeito de um gerador, então seleciona a opção "Geradores".
 
 1 - O técnico escolhe a opção "Cadastrar Gerador" [FA01, FA02]. <br>
@@ -54,9 +54,9 @@
 1 - O técnico escolhe um gerador. <br>
 2 - O técnico seleciona a opção "Excluir". <br>
 3 - O sistema alerta sobre a perda dos dados e pede confirmação da ação. <br>
-4 - O técnico pode confirmar a exclusão, clicando no botão 'Sim' ou cancelar a exclusão clicando em 'Não'. [FA02]
-5 - Caso o técnico confirme a exclusão, o cadastro da é excluído com sucesso.
-5 - O caso de uso é encerrado.
+4 - O técnico pode confirmar a exclusão, clicando no botão 'Sim' ou cancelar a exclusão clicando em 'Não'. [FA02] <br>
+5 - Caso o técnico confirme a exclusão, o cadastro da é excluído com sucesso. <br>
+6 - O caso de uso é encerrado.
 </div>
 
 #### 3.3. Fluxo de Exceção
@@ -64,7 +64,7 @@
 
 **[FE01] - Campo em branco**
 Caso o técnico deixe em branco um dos campos durante preenchimento de cadastro ou atualização, o sistema exibe uma mensagem de erro e retorna ao passo de prenchimento de dados.
-    
+
 **[FE02] - Dado inválido**
 Caso o técnico preencha algum dado inválido em um dos campos de preenchimento, o sistema exibe uma mensagem de erro e retorna ao passo de prenchimento de dados.
 </div>
