@@ -19,5 +19,10 @@
 * <b>Garantia da Qualidade</b>: Avaliar periodicamente o desempenho geral do projeto buscando assegurar a satisfação dos padrões relevantes de qualidade.
 * <b>Controle da Qualidade</b>: Monitorar e registrar os resultados das coletas para avaliar a performance e recomendar mudanças necessárias.
 
+# 3. Planejamento
+<p align = "justify"> O processo de medição e análise adotado será o <i>Pratical Software and Systems Measurement</i> (PSM), na qual se dará as identificações e definições das métricas.
+
+### 3.1 PSM
+
 
 
