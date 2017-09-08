@@ -5,7 +5,7 @@
 |:-:|:-:|:-:|:-:|
 |03/09/2017|0.1|Iniciação do documento|Lucas Vitor|
 |04/09/2017|0.2|UC02 e UC03|Andrew Lucas|
-|08/09/2017|0.3|UC05|Filipe Toyoshima|
+|08/09/2017|0.3|UC04 e UC05|Filipe Toyoshima|
 
 
 ## Introdução
@@ -15,4 +15,5 @@
 [UC01 - Manter IPas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC01---Manter-IPas)  
 [UC02 - Manter Contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC02-Manter-Contatos)  
 [UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03-Manter-Sites)  
-[UC05 - Mater Geradores](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC05---Manter-Geradores)
+[UC04 - Manter Nobreaks](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC04---Manter-Nobreaks)   
+[UC05 - Manter Geradores](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC05---Manter-Geradores)
