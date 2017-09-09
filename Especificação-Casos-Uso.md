@@ -6,6 +6,7 @@
 |03/09/2017|0.1|Iniciação do documento|Lucas Vitor|
 |04/09/2017|0.2|UC02 e UC03|Andrew Lucas|
 |08/09/2017|0.3|UC04, UC05, UC06, UC07, UC08, UC09, UC10 e UC11|Filipe Toyoshima|
+|09/09/2017|0.4|UC12|William Almeida|
 
 
 ## Introdução
