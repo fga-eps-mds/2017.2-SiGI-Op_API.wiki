@@ -87,7 +87,6 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |:-:|:-:|:-:|
 |Código do Nobreak|Numérico|Sim|
 |Site|Escolher um site já cadastrado no sistema| Sim|
-|Fabricante|Texto com no máximo 100 caracteres|Sim|
-|Modelo|Texto com no máximo 100 caracteres|Sim|
-|kVA|Float|Sim|
-|Data da Compra|Data|Sim|
+|Potência|Numerico (em kVA)|Sim|
+|Proprietário|Texto com no máximo 100 caracteres|Sim|
+|Número de Patrimônio|Float|Sim|
