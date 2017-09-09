@@ -22,7 +22,20 @@
 
 ## 1. Introdução
 
+Esse documento visa introduzir o plano de gerenciamento de riscos, que busca identificar, analisar, planejar situações de contorno e controlar os riscos. O documento de detalhamento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto) explica melhor essas situações já que é o artefato de saída deste plano.
+
 ## 2. Processo de gerenciamento dos riscos
+
+Segundo o PMBOK esse processo tem como objetivo definir como serão conduzidas as atividades de gerenciamento de riscos, fornecendo o benefício de garantir que o grau, tipo e a visibilidade de gerenciamento de riscos sejam proporcionais aos riscos e a importância do projeto para a organização. Nessa etapa são definidas responsabilidades, a categoria dos riscos e há a criação da Estrutura Analítica de riscos(EAR) que tem como objetivo dar uma visão macro dos riscos do projeto. 
+Os responsáveis pelo monitoramento e controle dos riscos é a equipe de gerência do projeto. A categorização de riscos está descrita abaixo:
+
+* __Risco Técnico__: aborda tecnologia, complexidade, desempenho, interfaces, confiabilidade e qualidade.
+
+* __Risco Externo__: envolve fornecedores, mercado, cliente e condições climáticas.
+
+* __Risco Organizacional__: envolve as dependências do projeto.
+
+* __Risco de Gerenciamento de Projetos__: abordam estimativa, controle, e comunicação no projeto.
 
 ## 3. Identificar Riscos
 
