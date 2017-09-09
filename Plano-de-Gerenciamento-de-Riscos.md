@@ -65,6 +65,14 @@ A análise quantitativa dos riscos se dá pela avaliação numérica desses risc
 
 # 7. Planejamento de Respostas aos Riscos
 
+
 # 8. Controle de riscos
+
+O controle dos riscos é a concretização das respostas levantados para os riscos. Como cada risco deve receber uma abordagem diferente para ser contornado, a equipe decidiu por utilizar das __reuniões__ a fim de gerenciar os riscos do projeto. Nessa fase também são identificados novos riscos e há avaliação da eficácia do processo de riscos durante todo projeto.
+
+## 8.1. Reuniões
+
+Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto.
+O tempo necessário varia dependendo dos riscos identificados, da sua prioridade e dificuldade de resposta 
 
 # 9. Referência Bibliográfica
