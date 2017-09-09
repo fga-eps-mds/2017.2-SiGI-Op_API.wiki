@@ -10,15 +10,17 @@
 
 3. [Identificar Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#3-identificar-riscos)
 
-4. [Análise Qualitativa dos riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-qualitativa)
+4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#4-resgitro-dos-riscos)
 
-5. [Análise Quantitativa dos riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#5-an%C3%A1lise-quantitativa)
+5. [Análise Qualitativa dos riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#5-an%C3%A1lise-qualitativa)
 
-6. [Planejamento de Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#6-planejar-respostas-aos-riscos)
+6. [Análise Quantitativa dos riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#6-an%C3%A1lise-quantitativa)
 
-7. [Controle de riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#7-controlar-os-riscos)
+7. [Planejamento de Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#7-planejar-respostas-aos-riscos)
 
-8. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica)
+8. [Controle de riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#8-controlar-os-riscos)
+
+9. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#9-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 ## 1. Introdução
 
@@ -44,12 +46,21 @@ Essa etapa é o processo de determinação dos riscos que podem prejudicar o and
 
 Será adotado a metodologia __SWOT__ que está melhor detalhada no documento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto).
 
-## 4. Análise Qualitativa dos riscos
+# 4. Registro dos riscos
+
+Os riscos serão identificados como __positivos__ ou __negativos__ e possuirão uma organização que segue a tabela abaixo.
+
+**ID** | **EAR** | **Risco** | **Descrição**|**Descrição do Impacto**|**Impacto**|**Probabilidade**|
+---------|------------|---------------|---------------|---------------|---------------|---------------|
+ |   |  |  | | | |
+
+
+## 5. Análise Qualitativa dos riscos
   
-## 5. Análise Quantitativa dos riscos
+## 6. Análise Quantitativa dos riscos
 
-## 6. Planejamento de Respostas aos Riscos
+## 7. Planejamento de Respostas aos Riscos
 
-## 7. Controle de riscos
+## 8. Controle de riscos
 
-## 8. Referência Bibliográfica
+## 9. Referência Bibliográfica
