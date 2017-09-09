@@ -85,8 +85,8 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 
 |Nome do Campo|Formato|Obrigatoriedade|
 |:-:|:-:|:-:|
-|Código do Switch|Numérico|Sim|
+|Número de Série|Numérico|Sim|
 |Site|Escolher um site já cadastrado no sistema| Sim|
 |Fabricante|Texto com no máximo 100 caracteres|Sim|
-|Modelo|Texto com no máximo 100 caracteres|Sim|
-|Data da Compra|Data|Sim|
+|Quantidade de Slots|Inteiro|Sim|
+|Número de Patrimônio|Numérico|Sim|
