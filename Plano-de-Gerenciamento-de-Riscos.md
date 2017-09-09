@@ -65,6 +65,13 @@ A análise quantitativa dos riscos se dá pela avaliação numérica desses risc
 
 # 7. Planejamento de Respostas aos Riscos
 
+A resposta aos riscos é a atividade de reduzir as ameaças que podem interferir no andamento do projeto. Os riscos, como foi dito, estão divididos em riscos positivos e negativos, e existem abordagens diferentes para cada um.
+
+## 7.1. Abordagem para riscos negativos
+
+## 7.2. Abordagem para riscos positivos
+
+A resposta aos riscos consiste na atividade de aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto, assim permitindo a abordade dos riscos por prioridades.
 
 # 8. Controle de riscos
 
@@ -76,3 +83,5 @@ Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um
 O tempo necessário varia dependendo dos riscos identificados, da sua prioridade e dificuldade de resposta 
 
 # 9. Referência Bibliográfica
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
