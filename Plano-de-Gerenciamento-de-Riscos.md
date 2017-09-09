@@ -61,13 +61,7 @@ A análise qualitativa dos riscos se dá na priorização dos riscos a fim de qu
   
 # 6. Análise Quantitativa dos riscos
 
-A análise quantitativa dos riscos se dá pela avaliação numérica desses riscos em relação a __impacto__, __probabilidade__ e __prioridade__.
-
-## 6.1. Quantificação do Impacto
-
-## 6.2. Quantificação da Probabilidade
-
-## 6.3. Quantificação da Prioridade
+A análise quantitativa dos riscos se dá pela avaliação numérica desses riscos em relação a __impacto__, __probabilidade__ e __prioridade__. Os detalhes sobre essa classificação estão no tópico 4 do [documento de Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto).
 
 # 7. Planejamento de Respostas aos Riscos
 
