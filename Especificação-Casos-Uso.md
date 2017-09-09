@@ -19,4 +19,5 @@
 [UC05 - Manter Geradores](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC05---Manter-Geradores)  
 [UC06 - Manter Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC06---Manter-Switches)   
 [UC07 - Manter Slots dos Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC07-Manter-Slots-dos-Switches)  
-[UC08 - Manter Portas dos Slots](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC08-Manter-Portas-dos-Slots)
+[UC08 - Manter Portas dos Slots](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC08-Manter-Portas-dos-Slots)   
+[UC09 - Manter Conversores de Interface Gigabit](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC09---Manter-Conversores-de-Interface-Gigabit)
