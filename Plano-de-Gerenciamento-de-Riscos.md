@@ -89,13 +89,21 @@ Essa estragégia envolve a aceitação da equipe quanto ao risco, de forma que a
 
 ## 7.2. Abordagem para riscos positivos
 
-### 7.2.1. Prevenir
+### 7.2.1. Explorar
 
-### 7.2.2. Transferir
+Essa estratégia pode ser explorada quando a equipe deseja garantir que a oportunidade seja concretizada, visa eliminar incertezas e garantir que esse risco aconteça.
 
-### 7.2.3. Mitigar
+### 7.2.2. Melhorar
+
+Essa estratégia é usada para aumentar a probabilidade ou impacto de um risco positivo.Identificar e maximizar os principais fatores desse risco podem levar a um aumento da probabilidade de ocorrência.
+
+### 7.2.3. Compartilhar
+
+O compartilhamento de um risco consiste em alocar integral ou parcialmente a responsabilidade a um terceiro que tenha mais capacidade de explorar o mesmo, ou seja, ambas partes podem aproveitar das ações desse risco.
 
 ### 7.2.4. Aceitar
+
+Essa estratégia envolve a aceitação da oportunidade de forma passiva, ou seja, caso aconteça será algo bom, mas a equipe não precisa necessariamente almejar tal risco.
 
 # 8. Controle de riscos
 
