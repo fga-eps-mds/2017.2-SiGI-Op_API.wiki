@@ -22,7 +22,7 @@
 
 9. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Riscos#9-refer%C3%AAncia-bibliogr%C3%A1fica)
 
-## 1. Introdução
+# 1. Introdução
 
 Esse documento visa introduzir o plano de gerenciamento de riscos, que busca identificar, analisar, planejar situações de contorno e controlar os riscos. O documento de detalhamento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto) explica melhor essas situações já que é o artefato de saída deste plano.
 
@@ -55,11 +55,11 @@ Os riscos serão identificados como __positivos__ ou __negativos__ e possuirão 
  |   |  |  | | | |
 
 
-## 5. Análise Qualitativa dos riscos
+# 5. Análise Qualitativa dos riscos
 
 A análise qualitativa dos riscos se dá na priorização dos riscos a fim de que seja possível observar a relação entre sua probabilidade de ocorrência e impacto. Isso torna fácil para os gerentes focar nos riscos de alta prioridade.
   
-## 6. Análise Quantitativa dos riscos
+# 6. Análise Quantitativa dos riscos
 
 A análise quantitativa dos riscos se dá pela avaliação numérica desses riscos em relação a __impacto__, __probabilidade__ e __prioridade__.
 
@@ -67,10 +67,10 @@ A análise quantitativa dos riscos se dá pela avaliação numérica desses risc
 
 ## 6.2. Quantificação da Probabilidade
 
-## 6.3. Quantificação da Priorirade
+## 6.3. Quantificação da Prioridade
 
-## 7. Planejamento de Respostas aos Riscos
+# 7. Planejamento de Respostas aos Riscos
 
-## 8. Controle de riscos
+# 8. Controle de riscos
 
-## 9. Referência Bibliográfica
+# 9. Referência Bibliográfica
