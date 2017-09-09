@@ -98,18 +98,3 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Tubeloose|Selecionar entre um dos Tubelooses cadastrados no sistema| Sim|
 |Fibras de Uplink|Selecionar entre uma das Fibras de Uplink cadastradas no sistema| Sim|
 |Fibras Óptica|Selecionar entre uma das Fibras Ópticas cadastradas no sistema| Sim|
-
-
-|Nome do Campo    |Formato                          |Obrigatoriedade||:-:              |:-:                              |:-:            |:-:                 |
-|Código(id)            |Texto de até 100 caracteres      |Sim            |                    |
-|Código do trecho de cabo         |Decimal de até 6 digitos decimais|Sim            |                    |
-|Código (id) do tubeloose        |Decimal de até 6 digitos decimais|Sim            |                    |
-|Proprietário |Decimal                          |Sim            |                    |
-|Situação:            |Texto de até 50 caracteres       |Sim|
-|Informação:            |Texto de até 50 caracteres       ||
-|Informação:            |Texto de até 50 caracteres       ||
-|Informação:            |Texto de até 50 caracteres       |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim|
