@@ -42,7 +42,7 @@ Os responsáveis pelo monitoramento e controle dos riscos é a equipe de gerênc
 
 Essa etapa é o processo de determinação dos riscos que podem prejudicar o andamento do projeto. Tem como principal benefício a documentação dos riscos conhecidos pela equipe de forma que possa ser possível planos prévios de contorno ao risco.
 
-Será adotado a metodologia SWOT que está melhor detalhada no documento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto).
+Será adotado a metodologia __SWOT__ que está melhor detalhada no documento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto).
 
 ## 4. Análise Qualitativa dos riscos
   
