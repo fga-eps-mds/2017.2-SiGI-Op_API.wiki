@@ -84,17 +84,16 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 
 ### 1. [RN01] Criar Site
 
-|Nome do Campo    |Formato                          |Obrigatoriedade|Valores             |
-|:-:              |:-:                              |:-:            |:-:                 |
+|Nome do Campo    |Formato                          |Obrigatoriedade||:-:              |:-:                              |:-:            |:-:                 |
 |Código(id)            |Texto de até 100 caracteres      |Sim            |                    |
 |Código do trecho de cabo         |Decimal de até 6 digitos decimais|Sim            |                    |
 |Código (id) do tubeloose        |Decimal de até 6 digitos decimais|Sim            |                    |
 |Proprietário |Decimal                          |Sim            |                    |
-|Situação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
-|Informação:            |Texto de até 50 caracteres       |Sim            |Sim|
+|Situação:            |Texto de até 50 caracteres       |Sim|
+|Informação:            |Texto de até 50 caracteres       ||
+|Informação:            |Texto de até 50 caracteres       ||
+|Informação:            |Texto de até 50 caracteres       |Sim|
+|Informação:            |Texto de até 50 caracteres       |Sim|
+|Informação:            |Texto de até 50 caracteres       |Sim|
+|Informação:            |Texto de até 50 caracteres       |Sim|
+|Informação:            |Texto de até 50 caracteres       |Sim|
