@@ -26,7 +26,7 @@ Esse documento visa introduzir o plano de gerenciamento de riscos, que busca ide
 
 ## 2. Processo de gerenciamento dos riscos
 
-Segundo o PMBOK esse processo tem como objetivo definir como serão conduzidas as atividades de gerenciamento de riscos, fornecendo o benefício de garantir que o grau, tipo e a visibilidade de gerenciamento de riscos sejam proporcionais aos riscos e a importância do projeto para a organização. Nessa etapa são definidas responsabilidades, a categoria dos riscos e há a criação da Estrutura Analítica de riscos(EAR) que tem como objetivo dar uma visão macro dos riscos do projeto. 
+Segundo o PMBOK esse processo tem como objetivo definir como serão conduzidas as atividades de gerenciamento de riscos, fornecendo o benefício de garantir que o grau, tipo e a visibilidade de gerenciamento de riscos sejam proporcionais aos riscos e a importância do projeto para a organização. Nessa etapa são definidas responsabilidades, a categoria dos riscos, matriz de probabilidade de impacto e há a criação da Estrutura Analítica de riscos(EAR) que tem como objetivo dar uma visão macro dos riscos do projeto. 
 Os responsáveis pelo monitoramento e controle dos riscos é a equipe de gerência do projeto. A categorização de riscos está descrita abaixo:
 
 * __Risco Técnico__: aborda tecnologia, complexidade, desempenho, interfaces, confiabilidade e qualidade.
@@ -37,7 +37,12 @@ Os responsáveis pelo monitoramento e controle dos riscos é a equipe de gerênc
 
 * __Risco de Gerenciamento de Projetos__: abordam estimativa, controle, e comunicação no projeto.
 
+
 ## 3. Identificar Riscos
+
+Essa etapa é o processo de determinação dos riscos que podem prejudicar o andamento do projeto. Tem como principal benefício a documentação dos riscos conhecidos pela equipe de forma que possa ser possível planos prévios de contorno ao risco.
+
+Será adotado a metodologia SWOT que está melhor detalhada no documento de [Riscos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Riscos-do-Projeto).
 
 ## 4. Análise Qualitativa dos riscos
   
