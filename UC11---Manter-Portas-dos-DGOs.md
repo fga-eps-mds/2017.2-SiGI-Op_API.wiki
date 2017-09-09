@@ -1,4 +1,4 @@
-# UC08 - Manter Portas dos DGOs
+# UC11 - Manter Portas dos DGOs
 ## Sumário
 1. [Descrição](#1-descri%C3%A7%C3%A3o)    
 2. [Atores](#2-atores)    
@@ -13,7 +13,7 @@
 [Regras de Negócios](#regras-de-negócio)   
   1. [Dados das Portas dos DGOs](#1-rn01-criar-ipa)     
 ***
-## UC05 - manter Portas dos DGOs
+## UC11 - manter Portas dos DGOs
 ### 1. Descrição
 <div align="justify">Esta funcionalidade possibilita ao usuário realizar as quatro operações básicas de manipulação de dados de um sistema, ou seja, cadastrar, atualizar e excluir informações sobre Portas dos DGOs.</div>
 
