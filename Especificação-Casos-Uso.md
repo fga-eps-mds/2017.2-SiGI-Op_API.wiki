@@ -5,7 +5,7 @@
 |:-:|:-:|:-:|:-:|
 |03/09/2017|0.1|Iniciação do documento|Lucas Vitor|
 |04/09/2017|0.2|UC02 e UC03|Andrew Lucas|
-|08/09/2017|0.3|UC04, UC05 e UC06|Filipe Toyoshima|
+|08/09/2017|0.3|UC04, UC05, UC06 e UC07|Filipe Toyoshima|
 
 
 ## Introdução
@@ -17,4 +17,5 @@
 [UC03 - Manter Sites](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC03-Manter-Sites)  
 [UC04 - Manter Nobreaks](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC04---Manter-Nobreaks)   
 [UC05 - Manter Geradores](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC05---Manter-Geradores)  
-[UC06 - Manter Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC06---Manter-Switches)
+[UC06 - Manter Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC06---Manter-Switches)   
+[UC07 - Manter Slots dos Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC07-Manter-Slots-dos-Switches)
