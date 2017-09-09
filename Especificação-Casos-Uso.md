@@ -5,7 +5,7 @@
 |:-:|:-:|:-:|:-:|
 |03/09/2017|0.1|Iniciação do documento|Lucas Vitor|
 |04/09/2017|0.2|UC02 e UC03|Andrew Lucas|
-|08/09/2017|0.3|UC04, UC05, UC06, UC07 e UC08|Filipe Toyoshima|
+|08/09/2017|0.3|UC04, UC05, UC06, UC07, UC08, UC09 e UC10|Filipe Toyoshima|
 
 
 ## Introdução
@@ -20,4 +20,5 @@
 [UC06 - Manter Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC06---Manter-Switches)   
 [UC07 - Manter Slots dos Switches](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC07-Manter-Slots-dos-Switches)  
 [UC08 - Manter Portas dos Slots](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC08-Manter-Portas-dos-Slots)   
-[UC09 - Manter Conversores de Interface Gigabit](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC09---Manter-Conversores-de-Interface-Gigabit)
+[UC09 - Manter Conversores de Interface Gigabit](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC09---Manter-Conversores-de-Interface-Gigabit)  
+[UC10 - Manter Distribuidores Gerais Ópticos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC10---Manter-Distribuidores-Gerais-%C3%93pticos)  
