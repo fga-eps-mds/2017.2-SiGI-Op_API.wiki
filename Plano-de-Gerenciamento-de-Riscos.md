@@ -69,8 +69,23 @@ A resposta aos riscos é a atividade de reduzir as ameaças que podem interferir
 
 ## 7.1. Abordagem para riscos negativos
 
+### 7.1.1. Prevenir
+
+### 7.1.2. Transferir
+
+### 7.1.3. Mitigar
+
+### 7.1.4. Aceitar
 
 ## 7.2. Abordagem para riscos positivos
+
+### 7.2.1. Prevenir
+
+### 7.2.2. Transferir
+
+### 7.2.3. Mitigar
+
+### 7.2.4. Aceitar
 
 # 8. Controle de riscos
 
