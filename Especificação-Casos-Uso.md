@@ -23,5 +23,4 @@
 [UC09 - Manter Conversores de Interface Gigabit](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC09---Manter-Conversores-de-Interface-Gigabit)  
 [UC10 - Manter Distribuidores Gerais Ópticos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC10---Manter-Distribuidores-Gerais-%C3%93pticos)  
 [UC11 - Manter Portas dos DGOs](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC11---Manter-Portas-dos-DGOs)  
-
 [UC12 - Manter Fibras Ópticas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC12-Manter-Fibras-%C3%93pticas)   
