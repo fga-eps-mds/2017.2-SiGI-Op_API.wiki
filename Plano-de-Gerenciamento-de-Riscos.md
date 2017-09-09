@@ -56,6 +56,8 @@ Os riscos serão identificados como __positivos__ ou __negativos__ e possuirão 
 
 
 ## 5. Análise Qualitativa dos riscos
+
+A análise qualitativa dos riscos se dá na priorização dos riscos a fim de que seja possível observar a relação entre sua probabilidade de ocorrência e impacto. Isso torna fácil para os gerentes focar nos riscos de alta prioridade.
   
 ## 6. Análise Quantitativa dos riscos
 
