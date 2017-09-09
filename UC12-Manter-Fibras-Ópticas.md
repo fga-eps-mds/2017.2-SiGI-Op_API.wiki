@@ -84,6 +84,22 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 
 ### 1. [RN01] Criar Site
 
+|Nome do Campo|Formato|Obrigatoriedade|
+|:-:|:-:|:-:|
+|Código(id)|Numérico|Sim|
+|Código do trecho de cabo|Numérico|Sim|
+|Código (id) do tubeloose|Numérico| Sim|
+|Proprietário|| Sim|
+|Situação|Texto de até 50 caracteres| Sim|
+|Informação|Texto de até 50 caracteres| Sim|
+|Porta DGO|Selecionar entre um dos DGOs cadastrados no sistema| Sim|
+|Caixa de Emenda|Selecionar entre uma das Caixas de Emendas cadastradas no sistema| Sim|
+|Trecho|Selecionar entre um dos Trechos cadastrados no sistema| Sim|
+|Tubeloose|Selecionar entre um dos Tubelooses cadastrados no sistema| Sim|
+|Fibras de Uplink|Selecionar entre uma das Fibras de Uplink cadastradas no sistema| Sim|
+|Fibras Óptica|Selecionar entre uma das Fibras Ópticas cadastradas no sistema| Sim|
+
+
 |Nome do Campo    |Formato                          |Obrigatoriedade||:-:              |:-:                              |:-:            |:-:                 |
 |Código(id)            |Texto de até 100 caracteres      |Sim            |                    |
 |Código do trecho de cabo         |Decimal de até 6 digitos decimais|Sim            |                    |
