@@ -71,8 +71,6 @@ A resposta aos riscos é a atividade de reduzir as ameaças que podem interferir
 
 ## 7.2. Abordagem para riscos positivos
 
-A resposta aos riscos consiste na atividade de aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto, assim permitindo a abordade dos riscos por prioridades.
-
 # 8. Controle de riscos
 
 O controle dos riscos é a concretização das respostas levantados para os riscos. Como cada risco deve receber uma abordagem diferente para ser contornado, a equipe decidiu por utilizar das __reuniões__ a fim de gerenciar os riscos do projeto. Nessa fase também são identificados novos riscos e há avaliação da eficácia do processo de riscos durante todo projeto.
