@@ -73,11 +73,19 @@ A resposta aos riscos é a atividade de reduzir as ameaças que podem interferir
 
 ### 7.1.1. Prevenir
 
+A prevenção de riscos é uma estratégia de resposta ao risco em que a equipe tenta eliminar ou proteger o projeto de seu impacto, e envolve alteração no plano de gerenciamento do projeto para eliminar essa ameaça completamente.
+
 ### 7.1.2. Transferir
+
+Essa estratégia envolve transferir o impacto de uma ameaça para terceiros, ou seja, passar a responsabilidade do problema para outra equipe, isso não garante que esse risco está eliminado.
 
 ### 7.1.3. Mitigar
 
+Mitigar o risco é uma resposta em que a equipe do projeto age para reduzir a probabilidade ou impacto do risco. A adoção de ações antecipadas para reduzir a probabilidade/impacto de um risco é mais eficaz que tentar reparar o risco após a ocorrência do mesmo.
+
 ### 7.1.4. Aceitar
+
+Essa estragégia envolve a aceitação da equipe quanto ao risco, de forma que a equipe só agirá para contorná-lo se ele realmente ocorrer. Adota-se a mesma quando não é viável abordar um risco específico de qualquer outra forma.
 
 ## 7.2. Abordagem para riscos positivos
 
