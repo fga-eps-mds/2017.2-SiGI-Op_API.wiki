@@ -1,6 +1,8 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 22/08/2017 | 0.1      | Criação da estrutura do documento | Gustavo Lopes
+08/09/2017 | 0.2      | Tópicos 2 e 3 | Gustavo Lopes
+09/09/2017 | 0.2      | Restante dos tópicos | Gustavo Lopes
 
 ## Sumário
 
