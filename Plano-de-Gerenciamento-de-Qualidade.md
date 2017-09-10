@@ -3,6 +3,8 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 08/09/2017 | 0.1      | Início do documento, Introdução, Processos | Harrison Pedro
+10/09/2017 | 0.2      | Planejamento, Garantia de Qualidade, Controle de Qualidade | Harrison Pedro
+
 
 ## Sumário
 
@@ -11,7 +13,7 @@
 3. [Planejamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Qualidade#3-planejamento)
 4. [Garantia de Qualidade](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Qualidade#4-garantia-de-qualidade)
 5. [Controle de Qualidade](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Qualidade#5-controle-de-qualidade)
-6. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Qualidade#6-referencias-bibliograficas)
+6. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Qualidade#6-referências-bibliográficas)
 
 # 1. Introdução
 <p align = "justify"> Esse documento visa identificar indicadores relevantes ao projeto e como obtê-los garantindo conformidade com os requisítos levantados. E também determinar como a política de qualidade será implementada pela equipe do projeto no decorrer das atividades.
