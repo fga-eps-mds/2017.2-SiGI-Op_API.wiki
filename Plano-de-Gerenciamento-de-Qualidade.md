@@ -48,3 +48,23 @@
 
 <br>
 <img src="https://i.imgur.com/fyCEOts.png" width="700" align="center">
+
+##### 3.1.1 Construção Mensurável
+<p align = "justify">Essa etapa consiste na definição das seguintes entidades:
+
+* Medida básica: Medida que inclui um único atributo, ou seja, inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método. E devem ser documentadas da seguinte forma:
+
+| Campo                       | Descrição                      |
+| --------------------------- | ------------------------------ |
+| **Nome**                    | Nome da medida básica coletada |
+| **Descrição**                    | Descreve brevemente a medida|
+| **Categoria**                    | Categoria ao qual se encaixa a medida|
+| **Atributos**                    | Indicar quais são os atributos associados|
+| **Tipo de obtenção**                    | Subjetiva | Objetiva|
+| **Tipo de escala**                    | Nominal | Ordinal | Intervalo | Razão|
+| **Valores limites**                    | Indicar os possíveis valores aceitáveis|
+| **Unidade**                    | Unidade de medida da métrica|
+| **Método ou procedimento para coleta**                    | Procedimentos coleta dos dados|
+| **Local de armazenamento**                    | Local de armazenamento das medidas|
+
+* Medida derivada: 
