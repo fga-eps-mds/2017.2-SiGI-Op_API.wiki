@@ -28,8 +28,23 @@
 
 #### 3.1.1 Modelo de Processo
 <p align = "justify">Esse modelo serve de guia para condução das atividades de medição em um projeto de software. Abaixo está ilustrado o processo básico desse modelo.
+<br>
+<img src="https://i.imgur.com/tesdlEN.png" width="700" align="center">
 
+##### 3.1.1.1 Estabelecer e sustentar comprometimento
+<p align = "justify">Inclui atividades comuns a qualquer projeto, como obter comprometimento organizacional, definir responsabilidades, prover recursos e rever o progresso da mensuração.
 
+##### 3.1.1.2 Planejar medição
+<p align = "justify">Inclui atividades como identificar e priorizar necessidades de informação, selecionar e especificar as medidas a serem utilizadas no projeto e integrar mensuração aos processos do projeto.
 
-<img src="https://i.imgur.com/tesdlEN.png" height="400">
+##### 3.1.1.3 Executar medição
+<p align = "justify">Inclui atividades como coletar e processar dados, analisar dados e produzir recomendações para a equipe.
 
+##### 3.1.1.4 Avaliar medição
+<p align = "justify">Inclui atividades como avaliar as medidas, avaliar o processo de mensuração e identificar e implementar melhorias.
+
+#### 3.1.2 Modelo de Informação
+<p align = "justify">Define uma estrutura de como definir as medidas que irão ser utilizadas no projeto. Abaixo está ilustrado como esse modelo é estruturado.
+
+<br>
+<img src="https://i.imgur.com/fyCEOts.png" width="700" align="center">
