@@ -52,7 +52,7 @@
 ##### 3.1.1 Construção Mensurável
 <p align = "justify">Essa etapa consiste na definição das seguintes entidades:
 
-* Medida básica: Medida que inclui um único atributo, ou seja, inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método. E devem ser documentadas da seguinte forma:
+* **Medida básica**: Medida que inclui um único atributo, ou seja, inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método. E devem ser documentadas da seguinte forma:
 
 | Campo                       | Descrição                      |
 | --------------------------- | ------------------------------ |
@@ -67,7 +67,7 @@
 | **Método ou procedimento para coleta**                    | Procedimentos coleta dos dados|
 | **Local de armazenamento**                    | Local de armazenamento das medidas|
 
-* Medida derivada: Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos. Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função. E devem ser documentadas da seguinte maneira:
+* **Medida derivada**: Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos. Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função. E devem ser documentadas da seguinte maneira:
 
 | Campo                       | Descrição                      |
 | --------------------------- | ------------------------------ |
@@ -83,7 +83,7 @@
 | **Método ou procedimento para coleta**                    | Procedimentos coleta dos dados|
 | **Local de armazenamento**                    | Local de armazenamento das medidas|
 
-* Indicadores: Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas. Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador. E devem ser documentados da seguinte forma:
+* **Indicadores**: Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas. Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador. E devem ser documentados da seguinte forma:
 
 | Campo                       | Descrição                      |
 | --------------------------- | ------------------------------ |
