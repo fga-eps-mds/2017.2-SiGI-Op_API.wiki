@@ -67,4 +67,38 @@
 | **Método ou procedimento para coleta**                    | Procedimentos coleta dos dados|
 | **Local de armazenamento**                    | Local de armazenamento das medidas|
 
-* Medida derivada: 
+* Medida derivada: Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos. Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função. E devem ser documentadas da seguinte maneira:
+
+| Campo                       | Descrição                      |
+| --------------------------- | ------------------------------ |
+| **Nome**                    | Nome da medida derivada coletada |
+| **Descrição**                    | Descreve brevemente a medida|
+| **Categoria**                    | Categoria ao qual se encaixa a medida|
+| **Atributos**                    | Indicar quais são os atributos associados|
+| **Medidas básicas relacionadas**                    | Indicar quais são as medidas básicas associadas|
+| **Fórmula de obtenção**                    | Indicar como pode ser calculada ou obtida|
+| **Tipo de escala**                    | Nominal | Ordinal | Intervalo | Razão|
+| **Valores limites**                    | Indicar os possíveis valores aceitáveis|
+| **Unidade**                    | Unidade de medida da métrica|
+| **Método ou procedimento para coleta**                    | Procedimentos coleta dos dados|
+| **Local de armazenamento**                    | Local de armazenamento das medidas|
+
+* Indicadores: Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas. Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador. E devem ser documentados da seguinte forma:
+
+| Campo                       | Descrição                      |
+| --------------------------- | ------------------------------ |
+| **Nome**                    | Nome do indicador |
+| **Descrição**                    | Descreve brevemente o indicador|
+| **Categoria**                    | Categoria ao qual se encaixa o indicador|
+| **Categorização**                    | Indicar quais são as medidas associadas|
+| **Local de armazenamento**                    | Local de acesso ao indicador|
+| **Análise do indicador**                    | Indicar quais são os valores aceitáveis|
+| **Ações recomendadas**                    | Descreve quais ações são recomendáveis para a análise do indicador|
+
+# 4. Garantia de Qualidade
+
+<p align = "justify">A garantia de qualidade será alcançada através da aplicação dos processos do **PSM**, logo ela será alcançada por meio da verificação da qualidade dos resultados obtidos através das medições realizadas.
+
+# 5. Controle de Qualidade
+
+
