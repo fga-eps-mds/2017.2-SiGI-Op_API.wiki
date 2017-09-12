@@ -11,7 +11,7 @@
    4.2. [Pós-condições](#42-pós-condições)     
 
 [Regras de Negócios](#regras-de-negócio)   
-  1. [Criar Fibra Óptica](#1-rn01-criar-fibra-óptica)     
+  1. [Criar Fibra Óptica](#1-rn01-criar-fibra-optica)     
 ***
 ## UC12 - Manter Fibras Ópticas
 ### 1. Descrição 
@@ -21,7 +21,6 @@
 <div align="justify">Técnico.</div>
 
 ### 3. Fluxo de Eventos
-
 #### 3.1. Fluxo Básico
 <div align="justify">
     
