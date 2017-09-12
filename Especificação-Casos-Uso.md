@@ -8,7 +8,7 @@
 |08/09/2017|0.3|UC04, UC05, UC06, UC07, UC08, UC09, UC10 e UC11|Filipe Toyoshima|
 |09/09/2017|0.4|UC12|William Almeida|
 |11/09/2017|0.5|UC13, UC14, UC15, UC16, UC17, UC18, UC19, UC20, UC21, UC22, UC23 e UC24|Andrew Lucas|
-
+|11/09/2017|0.6|UC25, UC26, UC27 | Eduardo Lima |
 
 
 ## Introdução
@@ -32,7 +32,7 @@
 [UC14 - Manter Fibras de Uplink](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC14-Manter-Fibras-de-Uplink)  
 [UC15 - Manter Reservas Técnicas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC15-Manter-Reservas-Técnicas)  
 [UC16 - Manter Caixa Subterrânea](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC16-Manter-Caixa-Subterrânea)  
-[UC17 - Manter Caixa de Emenenda](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC17-Manter-Caixa-de-Emenda)  
+[UC17 - Manter Caixa de Emenda](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC17-Manter-Caixa-de-Emenda)  
 [UC18 - Manter Postes](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC18-Manter-Postes)  
 [UC19 - Manter Trechos de Cabo](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC19-Manter-Trechos-de-Cabo)  
 [UC20 - Manter Cabos de Acesso](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC20-Manter-Cabos-de-Acesso)  
@@ -40,5 +40,6 @@
 [UC22 - Manter Incidentes](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC22-Manter-Incidentes)  
 [UC23 - Manter Tubelooses](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC23-Manter-Tubelooses)  
 [UC24 - Manter Jumpers](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC24-Manter-Jumpers)  
-[UC25 - Identificar defeitos por queda de concentrador](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-25---Identificar-defeitos-por-queda-de-concentrador)
-[UC26 - Identificar fibras fundidas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-26---Identificar-fibras-fundidas#3-fluxo-de-eventos)
+[UC25 - Identificar defeitos por queda de concentrador](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-25---Identificar-defeitos-por-queda-de-concentrador)  
+[UC26 - Identificar fibras fundidas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-26---Identificar-fibras-fundidas#3-fluxo-de-eventos)  
+[UC27 - Detalhas cabos de segmentos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC27---Detalhar-Cabos-de-Segmentos)  
