@@ -82,7 +82,7 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 
 ## Regras de Negócio
 
-### 1. [RN01] Criar Site
+### 1. [RN01] Criar Fibra Óptica
 
 |Nome do Campo|Formato|Obrigatoriedade|
 |:-:|:-:|:-:|
