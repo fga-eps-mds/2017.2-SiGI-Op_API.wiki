@@ -28,3 +28,8 @@ Técnico.
 Caso o técnico não selecione o concentrador a ser testado, o sistema exibe uma mensagem de erro e retorna à página anterior para o preenchimento dos dados novamente.
 #### [FE02] - Não há sistemas afetados
 Caso não sejam encontrados nenhum subsistema afetado pela queda do concentrador, é mostrada a mensagem "Não há componentes afetados pela queda deste concentrador."
+
+### 4. Condições
+####4.1 Pré-condições
+Para identificar o defeito de um concentrador, o técnico deverá estar logado.
+Para consultar as relações de um concentrador, este deve estar cadastrado no sistema.
