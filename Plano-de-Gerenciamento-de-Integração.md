@@ -15,3 +15,21 @@
 
 3. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#3-referências-bibliográficas)
 
+# 1. Introdução
+
+# 2. Processo de Gerenciamento de Integração
+
+## 2.1. Desenvolver o Termo de Abertura do Projeto
+
+## 2.2 Desenvolver o Plano de Gerenciamento
+
+## 2.3. Orientar e Gerenciar
+
+## 2.4. Monitorar e Controlar
+
+## 2.5. Controle integrado de mudanças
+
+# 3. Referências Bibliográficas
+
+<p align="justify"> * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
+
