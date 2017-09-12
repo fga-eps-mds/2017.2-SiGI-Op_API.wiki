@@ -89,7 +89,7 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Código(id)|Numérico|Sim|
 |Código do trecho de cabo|Numérico|Sim|
 |Código (id) do tubeloose|Numérico| Sim|
-|Proprietário|| Sim|
+|Proprietário|Texto de até 20 caracteres| Sim|
 |Situação|Texto de até 50 caracteres| Sim|
 |Informação|Texto de até 50 caracteres| Sim|
 |Porta DGO|Selecionar entre um dos DGOs cadastrados no sistema| Sim|
