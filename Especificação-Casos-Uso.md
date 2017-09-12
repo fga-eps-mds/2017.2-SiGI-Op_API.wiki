@@ -9,7 +9,7 @@
 |09/09/2017|0.4|UC12|William Almeida|
 |11/09/2017|0.5|UC13, UC14, UC15, UC16, UC17, UC18, UC19, UC20, UC21, UC22, UC23 e UC24|Andrew Lucas|
 |11/09/2017|0.6|UC25, UC26, UC27 | Eduardo Lima |
-
+|11/09/2017|0.6|UC28 e UC29 | William Almeida |
 
 ## Introdução
 <div align="justify">Este documento tem como finalidade demonstrar as ações e especificações referentes a implementação dos casos de uso do projeto SiGI-Op, mostrando seu fluxo principal, alternativo e de exceção. O sistema aqui descrito foi desenvolvido nas matérias de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos, e que possui a GigaCandanga como cliente. </div>
