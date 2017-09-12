@@ -17,8 +17,8 @@
 
 # 1. Introdução
 
-Este documento tem o objetivo de apresentar um processo para gerenciamento de integração do projeto, incluindo atividades para identificar, definir, combinar, unificar e coordernar os vários processos e atividades dentro dos grupos de processos do projeto.
-O gerenciamento de integração inclui características de unificação, consolidação, comunicação e ações integradoras essenciais para a execução do projeto de forma controlada até a conclusão do mesmo.
+<p align="justify"> Este documento tem o objetivo de apresentar um processo para gerenciamento de integração do projeto, incluindo atividades para identificar, definir, combinar, unificar e coordernar os vários processos e atividades dentro dos grupos de processos do projeto.
+O gerenciamento de integração inclui características de unificação, consolidação, comunicação e ações integradoras essenciais para a execução do projeto de forma controlada até a conclusão do mesmo. </p>
 
 # 2. Processo de Gerenciamento de Integração
 
