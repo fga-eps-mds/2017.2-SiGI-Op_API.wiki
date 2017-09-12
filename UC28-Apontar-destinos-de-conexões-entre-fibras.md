@@ -22,7 +22,7 @@ Técnico.
  
 1 - O técnico seleciona a opção "Rotas das Fibras".  
 2 - O sistema apresenta uma página listando as fibras.  
-3 - O técnico seleciona a fibra que deseja saber a rota. [FE01] 
+3 - O técnico seleciona a fibra que deseja saber a rota. [FE01]   
 4 - O sistema apresenta uma página detalhando as ligações da fibra selecionada.  
 5 - O caso de uso é encerrado. 
 </div>
