@@ -117,7 +117,7 @@ Acesso em: 30/08/2017.
 |UC26: Identificar fibras fundidas|Mostra a numeração das fibras fundidas|
 |UC27: Detalhar cabos de segmentos|Exibe informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento.|
 |UC28: Apontar destinos de conexões entre fibras|Exibe informações sobre as fibras conectadas às portas dos switches e o destino final da conexão.|
-|UC29: Identificar defeitos por rompimento de trecho de cabo|Identifica rompimentos nos trechos de cabos que estam causando defeito na rede|
+|UC29: Identificar defeitos por rompimento de trecho de cabo|Identifica rompimentos nos trechos de cabos que estão causando defeito na rede|
 
 
 ## 5. Visão Lógica
