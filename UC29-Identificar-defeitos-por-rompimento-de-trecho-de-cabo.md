@@ -19,7 +19,7 @@ Técnico.
 1 - O sistema retorna a numeração de cada um dos trechos de cabos cadastrados que se rompem e as relações entre si. [FE01]
 
 #### 3.2 Fluxo de Exceção
-**[FE01] - Não há trechos de cabos rompidos**
+**[FE01] - Não há trechos de cabos rompidos**  
 Caso não sejam encontrados nenhum grupo de cabos rompidos, será mostrado a mensagem "Não foram encontrados trechos de cabos rompidos."
 
 
