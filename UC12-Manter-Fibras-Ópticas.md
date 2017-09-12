@@ -27,11 +27,11 @@
 **Início do fluxo**: técnico pretende cadastrar uma nova fibra óptica, então seleciona a opção "Fibras Ópticas".
  
 1 - O técnico seleciona a opção "Cadastrar Fibras Ópticas". [FA01, FA02]  
-2 - O sistema apresenta uma página com informações referentes a Fibras Ópticas.  
-3 - O técnico preenche os dados sobre a fibra óptica a ser cadastrada. [RN01] 
-4 - O técnico seleciona a opção para salvar as informações, clicando no botão 'Salvar'. 
-5 - O sistema valida as informações inseridas. [FE01, FE02] 
-6 - O sistema salva as novas informações. 
+2 - O sistema apresenta uma página com informações referentes a Fibras Ópticas.    
+3 - O técnico preenche os dados sobre a fibra óptica a ser cadastrada. [RN01]  
+4 - O técnico seleciona a opção para salvar as informações, clicando no botão 'Salvar'.  
+5 - O sistema valida as informações inseridas. [FE01, FE02]  
+6 - O sistema salva as novas informações.  
 7 - O caso de uso é encerrado. 
 </div>
 
