@@ -14,7 +14,6 @@ Técnico.
 
 ### 3. Fluxo de Eventos
 #### 3.1 Fluxo Básico
-### 3.1. Fluxo Básico
 <div align="justify">
     
 **Início do fluxo**: técnico pretende checar a rota de uma fibra, então seleciona a opção "Fibras Ópticas" ou "Fibras de Uplink".
@@ -28,7 +27,7 @@ Técnico.
 
 #### 3.3. Fluxo de Exceção
 <div align="justify">
-####[FE01] - Fibra não selecionada
+**[FE01] - Fibra não selecionada
 Caso o técnico não selecione nenhuma fibra, o sistema irá mostrar um mensagem alertando o usuário para selecionar uma fibra.  
 </div>
 
