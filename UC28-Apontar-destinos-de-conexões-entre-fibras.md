@@ -25,7 +25,6 @@ Técnico.
 4 - O sistema apresenta uma página detalhando as ligações da fibra selecionada. 
 5 - O caso de uso é encerrado. 
 </div>
-#### 3.2 Fluxo de Exceção
 
 #### 3.3. Fluxo de Exceção
 <div align="justify">
