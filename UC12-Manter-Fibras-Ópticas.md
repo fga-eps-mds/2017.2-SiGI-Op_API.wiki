@@ -24,7 +24,7 @@
 #### 3.1. Fluxo Básico
 <div align="justify">
     
-**Início do fluxo**: técnico pretende cadastrar um novo site de uma instituição participante, então seleciona a opção "Fibras Ópticas".
+**Início do fluxo**: técnico pretende cadastrar uma nova fibra óptica, então seleciona a opção "Fibras Ópticas".
  
 1 - O técnico seleciona a opção "Cadastrar Fibras Ópticas". [FA01, FA02]  
 2 - O sistema apresenta uma página com informações referentes a Fibras Ópticas.  
