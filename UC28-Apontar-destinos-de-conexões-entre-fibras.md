@@ -3,8 +3,10 @@
 1. [Descrição](#1-descrição)
 2. [Atores](#2-atores)
 3. [Fluxo de Eventos](#3-fluxo-de-eventos)
+   3.1. [Fluxo Básico](#31-fluxo-b%C3%A1sico)
+   3.2. [Fluxo de Exceção](#32-fluxo-de-exce%C3%A7%C3%A3o) 
 4. [Condições](4#-condições)
-
+  4.1. [Pré-condições](#41---pr%C3%A9-condi%C3%A7%C3%B5es)
 
 ### UC28 - Apontar destinos de conexões entre fibras
 ### 1. Descrição
