@@ -14,22 +14,25 @@ Técnico.
 
 ### 3. Fluxo de Eventos
 #### 3.1 Fluxo Básico
+### 3.1. Fluxo Básico
 <div align="justify">
     
-**Início do fluxo**: técnico pretende cadastrar uma nova fibra óptica, então seleciona a opção "Fibras Ópticas".
+**Início do fluxo**: técnico pretende checar a rota de uma fibra, então seleciona a opção "Fibras Ópticas" ou "Fibras de Uplink".
  
-1 - O técnico seleciona a opção "Cadastrar Fibras Ópticas". [FA01, FA02]  
-2 - O sistema apresenta uma página com informações referentes a Fibras Ópticas.  
-3 - O técnico preenche os dados sobre a fibra óptica a ser cadastrada. [RN01] 
-4 - O técnico seleciona a opção para salvar as informações, clicando no botão 'Salvar'. 
-5 - O sistema valida as informações inseridas. [FE01, FE02] 
-6 - O sistema salva as novas informações. 
-7 - O caso de uso é encerrado. 
+1 - O técnico seleciona a opção "Rotas das Fibras".  
+2 - O sistema apresenta uma página listando as fibras.  
+3 - O técnico seleciona a fibra que deseja saber a rota.
+4 - O sistema apresenta uma página detalhando as ligações da fibra selecionada. 
+5 - O caso de uso é encerrado. 
 </div>
 #### 3.2 Fluxo de Exceção
-#### [FE01] - Cabo não selecionado
-Caso o técnico não selecione nenhum cabo de segmento, o sistema irá mostrar um mensagem alertando o usuário para selecionar um cabo de segmento.
+<div align="justify">
+
+**[FE01] - Fibra não selecionada
+Caso o técnico não selecione nenhuma fibra, o sistema irá mostrar um mensagem alertando o usuário para selecionar uma fibra.  
+</div>
+
 
 ### 4. Condições
 #### 4.1 Pré-condições
-Para visualizar os dados referentes ao cabo de segmento, o técnico deverá estar logado.
+Para visualizar os dados referentes às fibras, o técnico deverá estar logado.
