@@ -40,3 +40,4 @@
 [UC22 - Manter Incidentes](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC22-Manter-Incidentes)  
 [UC23 - Manter Tubelooses](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC23-Manter-Tubelooses)  
 [UC24 - Manter Jumpers](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC24-Manter-Jumpers)  
+[UC25 - Identificar defeitos por queda de concentrador](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-25---Identificar-defeitos-por-queda-de-concentrador)
