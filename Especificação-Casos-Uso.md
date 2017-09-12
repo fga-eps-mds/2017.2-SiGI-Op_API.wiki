@@ -44,3 +44,4 @@
 [UC26 - Identificar fibras fundidas](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC-26---Identificar-fibras-fundidas#3-fluxo-de-eventos)  
 [UC27 - Detalhas cabos de segmentos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC27---Detalhar-Cabos-de-Segmentos)  
 [UC28 - Apontar destinos de conexões entre fibras](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC28-Apontar-destinos-de-conex%C3%B5es-entre-fibras#3-fluxo-de-eventos)  
+[UC29 - Identificar defeitos por rompimento de trecho de cabo](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/UC29-Identificar-defeitos-por-rompimento-de-trecho-de-cabo)  
