@@ -28,6 +28,7 @@ Técnico.
 #### 3.2 Fluxo de Exceção
 <div align="justify">
 
+#### 3.3. Fluxo de Exceção
 **[FE01] - Fibra não selecionada
 Caso o técnico não selecione nenhuma fibra, o sistema irá mostrar um mensagem alertando o usuário para selecionar uma fibra.  
 </div>
