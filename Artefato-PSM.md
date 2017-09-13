@@ -26,7 +26,7 @@ O objetivo desse documento é relatar os objetivos e as métricas que serão col
 | **Tipo de escala**          | Nominal |
 | **Valores limites**         | Max: 0 Min: todas as linhas do projeto|
 | **Unidade**                 | pep8 erro |
-| **Método ou procedimento para coleta**                    | Executar a ferrementa pep8 em seus devidos arquivos no projeto e seguindo os padrões estabelecidos nas folhas de estilo airbnb,airbnb css e Google HTML Style Guide |
+| **Método ou procedimento para coleta**                    | Executar a ferrementa pulint em seus devidos arquivos no projeto e seguindo os padrões estabelecidos nas folhas de estilo pip8, airbnb,airbnb css e Google HTML Style Guide |
 | **Local de armazenamento**   | Serão armazenadas na ferramenta stylesheets do Google|
 ### 3.1.2 Testes
 |||
