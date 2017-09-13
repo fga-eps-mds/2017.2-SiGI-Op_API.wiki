@@ -41,7 +41,7 @@
 
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Qualidade)  
 
-  - [Artefato PSM](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Artefato PSM)  
+  - [Artefato PSM](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Artefato-PSM)  
 
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
