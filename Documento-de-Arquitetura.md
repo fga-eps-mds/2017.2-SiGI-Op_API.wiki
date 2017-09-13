@@ -8,15 +8,14 @@
 |31/08/2017|0.2|Representação da Arquitetura| Eduardo Lima|
 |03/09/2017|0.2.1|Correção de erros ortográficos e de formatação|Lucas Vitor|
 |04/09/2017|0.3|Atualização da descrição dos casos de uso|Andrew Lucas|
-
+|13/09/2017|0.4|Correção do documento e atualização do diagrama de casos de uso|Andrew Lucas|
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](#11-prop%C3%B3sito)     
   1.2. [Escopo](#12-escopo)    
-  1.3. [Definições, acrônimos e abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)     
-  1.4. [Referências](#14-refer%C3%AAncias)    
-  1.5. [Visão geral](#15-vis%C3%A3o-geral)      
+  1.3. [Definições, acrônimos e abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)         
+  1.4. [Visão geral](#15-vis%C3%A3o-geral)      
 2. [Representação da Arquitetura]()   
 3. [Metas e Restrições da Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)   
     3.1 [Metas](#31-metas)      
@@ -43,12 +42,11 @@
 
 **IPas -** Instituição Participante, Qualquer instituição conectada à GigaCandanga.<br>
 **DGO -** Distribuidores Gerais Ópticos, Equipamento utilizado para acomodar e proteger as conexões ópticas.<br>
-**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.</div>
+**Gbic -** Conversores de Interface Gigabit, Transceptor óptico interno usado em switches nas conexões de cabeamento estruturado.<br>
+**Site -** local onde os equipamentos de conexão com a GigaCandanga se encontram em uma IPa.</div>
 
-### 1.4. Referências
-Plano de projeto SiGI Operativo v1.3 - Marcio Victorino e João Victor
 
-### 1.5. Visão geral
+### 1.4. Visão geral
 <div align="justify">
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
     
@@ -73,12 +71,12 @@ Acesso em: 30/08/2017.
 
 ### 3.2 Restrições da Arquitetura
 <div align="justify">
-    A pilha do sistema será Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
+    As tecnologias escolhidas são Python3 com framework Django REST API, VueJS e PostgreSQL. Como back-end será utilizado o Django, para cálculos, consultas no banco de dados, etc. Para a parte de interface o VueJS será a tecnologia a ser utilizada e o PostgreSQL será o banco de dados.
     Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </div>
 
 ## 4. Visão dos Casos de Uso
-![](https://image.ibb.co/jn0tu5/casodeuso.png)
-[Clique aqui para ver a imagem maior](https://image.ibb.co/jn0tu5/casodeuso.png)
+![](https://image.ibb.co/fXggya/Use_Case_Diagram.png)
+[Clique aqui para ver a imagem maior](https://image.ibb.co/fXggya/Use_Case_Diagram.png)
 
 ### 4.1. Atores de Caso de Uso
     
@@ -123,12 +121,12 @@ Acesso em: 30/08/2017.
 ## 5. Visão Lógica
 
 <a href="https://image.ibb.co/gdDFuF/classes.png"><img src="https://image.ibb.co/gdDFuF/classes.png" alt="classes" border="0"></a>
-Clique na imagem para visualizar
+[Clique na imagem para visualizar](href="https://image.ibb.co/gdDFuF/classes.png)
 
 ## 6. Visão de Implementação
 
 <div align="justify">
-    O sistema adotado será o MTV (Model, Template, View), característico do framework da linguagem Django, sendo semelhante ao MVC, mais comum em outros frameworks. Na parte "Model", serão feitas as alterações relacionadas as informações, à "data" do sistema, incluindo validações, comportamentos e relacionamentos com outras informações. A parte "Template" é responsável pela forma da apresentação na página Web, fazendo o papel que a "View" faria em outros frameworks. Enquanto isso, a "View" da MTV fica responsável pela "ponte" entre a "Model" e a "Template", é uma função de retorno para uma URL específica, por que esta função de retorno descreve qual informação é apresentada.</div>
+    O sistema adotado será o MTV (Model, Template, View), característico do framework da linguagem Django, sendo semelhante ao MVC, mais comum em outros frameworks. Na camada "Model", serão feitas as alterações relacionadas as informações, à "data" do sistema, incluindo validações, comportamentos e relacionamentos com outras informações. A camada "Template" é responsável pela forma da apresentação na página Web, fazendo o papel que a "View" faria em outros frameworks. Enquanto isso, a "View" da MTV fica responsável pela "ponte" entre a "Model" e a "Template", é uma função de retorno para uma URL específica, por que esta função de retorno descreve qual informação é apresentada.</div>
 
 
 ## 8. Tamanho e Desempenho
