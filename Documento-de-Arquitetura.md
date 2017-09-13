@@ -66,7 +66,7 @@ Acesso em: 30/08/2017.
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
 <div align="justify">
-    O sistema que irá ser desenvolvido tem como meta, ser suportado pelos navegadores web, como Google Chrome, Mozilla Firefox, Microsoft Edge entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualização de todo o sistema.</div>
+    O sistema que irá ser desenvolvido tem como meta arquitetural, ser suportado pelos navegadores web, como Google Chrome 60 ou superior, Mozilla Firefox 55 ou superior, Microsoft Edge 15 ou superior, Safari 8 ou superior, Internet Explorer 9 ou superior entre outros, com rapidez e agilidade. Além de entregar um sistema funcional ao usuário, o software tem como meta também a organização e estruturação de todo o código para a fácil manutenção e atualização de todo o sistema.</div>
 
 ### 3.2 Restrições da Arquitetura
 <div align="justify">
