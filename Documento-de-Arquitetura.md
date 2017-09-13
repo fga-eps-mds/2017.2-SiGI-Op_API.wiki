@@ -28,7 +28,6 @@
 7. [Visão de Dados](#7-vis%C3%A3o-de-dados)   
   7.1. [MER - Modelo Entidade Relação](#71-mer-modelo-entidade-rela%C3%A7%C3%A3o)   
   7.2. [DER - Diagrama Entidade Relação](#72-der-diagrama-entidade-rela%C3%A7%C3%A3o)
-8. [Tamanho e Desempenho](#8-tamanho-e-desempenho)
 ***
 ## 1. Introdução
 ### 1.1. Propósito 
@@ -127,9 +126,3 @@ Acesso em: 30/08/2017.
 
 <div align="justify">
     O sistema adotado será o MTV (Model, Template, View), característico do framework da linguagem Django, sendo semelhante ao MVC, mais comum em outros frameworks. Na camada "Model", serão feitas as alterações relacionadas as informações, à "data" do sistema, incluindo validações, comportamentos e relacionamentos com outras informações. A camada "Template" é responsável pela forma da apresentação na página Web, fazendo o papel que a "View" faria em outros frameworks. Enquanto isso, a "View" da MTV fica responsável pela "ponte" entre a "Model" e a "Template", é uma função de retorno para uma URL específica, por que esta função de retorno descreve qual informação é apresentada.</div>
-
-
-## 8. Tamanho e Desempenho
-<div align="justify">
-A rede GigaCandanga possui uma grande complexidadade, com bastantes subdivisões nos seus segmentos e certas especialidades. A quantidade de dados para ser armazenada é extensa por conta dessa complexidade. O desempenho da aplicação web dependerá principalmente da máquina do usuário, pois a programação irá seguir boas práticas para a boa experiência do técnico que usará a aplicação.
-</div>
