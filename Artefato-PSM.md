@@ -1,9 +1,86 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+13/09/2017 | 0.1      | Início do documento | Guilherme Sant'Ana
+
 # 1. Introdução
 O objetivo desse documento é relatar os objetivos e as métricas que serão coletadas durante o período da disciplina, visando auxiliar na concretização das expectativas dos integrantes e para assegurar a entrega no prazo e de um produto de qualidade para o cliente final.
 # 2. Necessidades de informação
 ## 2.1 Objetivos
-  * Qualidade
+  * Qualidade do Produto  
+      * O software será o principal responsável por gerenciar uma importante rede de comunicações mantida por funcionários técnicos e professores da universidade de brasília, dessa forma a alta qualidade do produto é uma caracteristica indispensável para a solução do problema enfrentado pela equipe de gestão da rede.  
+## 2.2 Necessidades de Informação  
+  * Qualidade do Código 
+    * As caracteristicas do código do produto como complexidade, testes e folha de estilo mostram a robustez do software produzido.
 # 3.Medidas
 ## 3.1 Medida básica
+### 3.1.1 Folha de estilo  
+|||
+| :----- | :----- |
+| **Nome**                    | Folha de estilo |
+| **Descrição**               | Somatório dos erros encontrados referentes a folha de estilo padrão da linguagem utilizada |
+| **Categoria**               | Qualidade do Produto |
+| **Atributos**               | Código |
+| **Tipo de obtenção**        | Objetiva |
+| **Tipo de escala**          | Nominal |
+| **Valores limites**         | Max: 0 Min: todas as linhas do projeto|
+| **Unidade**                 | pep8 erro |
+| **Método ou procedimento para coleta**                    | Executar a ferrementa pep8 em seus devidos arquivos no projeto e seguindo os padrões estabelecidos nas folhas de estilo airbnb,airbnb css e Google HTML Style Guide |
+| **Local de armazenamento**   | Serão armazenadas na ferramenta stylesheets do Google|
+### 3.1.2 Testes
+|||
+| :----- | :----- |
+| **Nome**                    | Testes |
+| **Descrição**               | quantidade  de linhea onde foram realizados testes no código |
+| **Categoria**               | Qualidade do Produto |
+| **Atributos**               | Código |
+| **Tipo de obtenção**        | Objetiva |
+| **Tipo de escala**          | Nominal |
+| **Valores limites**         | Max: somatório de todas as linhas do código Min: 0 |
+| **Unidade**                 | linhas testadas |
+| **Método ou procedimento para coleta**                    | Execução do coveralls |
+| **Local de armazenamento**   | Armazenado no coveralls|
+### 3.1.3 Complexidade Ciclomática
+|||
+| :----- | :----- |
+| **Nome**                    | Complexidade ciclomática |
+| **Descrição**               | Avalia a complexidade ciclomática das funções do código |
+| **Categoria**               | Qualidade do Produto |
+| **Atributos**               | Código |
+| **Tipo de obtenção**        | Objetiva |
+| **Tipo de escala**          | Nominal |
+| **Valores limites**         | Max:  Min:  |
+| **Unidade**                 | -- |
+| **Método ou procedimento para coleta**  | -- |
+| **Local de armazenamento**  | Serão armazenadas na ferramenta stylesheets do Google |
+### 3.1.3 Total de linhas
+|||
+| :----- | :----- |
+| **Nome**                    | Total de linhas |
+| **Descrição**               | Somatório das linhas inseridas |
+| **Categoria**               | Qualidade do Produto |
+| **Atributos**               | Código |
+| **Tipo de obtenção**        | Objetiva |
+| **Tipo de escala**          | Razão |
+| **Valores limites**         | Max: total de linhas do projeto Min: 0 |
+| **Unidade**                 | número de linhas de código |
+| **Método ou procedimento para coleta**  | Utilizando a ferramento Coveralls |
+| **Local de armazenamento**  | Serão armazenadas na ferramenta Coveralls |
 ## 3.2 Medida derivada
+### 3.2.1 Cobertura de Testes
+|||
+| :----| :----|
+| **Nome**                    | Cobertura de testes |
+| **Descrição**                    | Medir a porcentagem de testes realizados no código|
+| **Categoria**                    | Qualidade do Produto|
+| **Atributos**                    | Código|
+| **Medidas básicas relacionadas**                    | Linhas testadas e total de linhas|
+| **Fórmula de obtenção**                    | linhas testadas/total de linhas|
+| **Tipo de escala**                    | Razão|
+| **Valores limites**                    | Max: 100% Min: 0%|
+| **Unidade**                    | Porcentagem do código testado|
+| **Método ou procedimento para coleta**          | Execução do coveralls|
+| **Local de armazenamento**                    | Será armazenado na ferramento coveralls|
+
 ## 3.3 Indicador
