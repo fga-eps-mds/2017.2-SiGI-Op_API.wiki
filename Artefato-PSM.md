@@ -116,8 +116,38 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Valores limites**                    | Max: 100% Min: 0%|
 | **Unidade**                    | Porcentagem do código testado|
 | **Método ou procedimento para coleta**          | Execução do coveralls|
-| **Local de armazenamento**                    | Será armazenado na ferramento coveralls|
+| **Local de armazenamento**                    | Será armazenado na ferramenta coveralls|
 
 
 
 ## 3.3 Indicador
+### 3.3.1 Segurança do Produto
+|||
+| :----| :----|
+|**Nome**|garante o produto em funcionamento|
+|**Descrição**|As funcionalidades dos software são avaliadas quanto ao funcionamento esperado|
+|**Categoria**|Qualidade do produto|
+|**Categorização**|Cobertura de código|
+|**Local de armazenamento**|ferramenta coveralls|
+|**Análise do indicador**|A cobertura final do produto deve ser de 90%|
+|**Ações recomendadas**|Para realizar a build é necessário atingir a porcentagem de teste especificada|
+### 3.3.2 Manutenibilidade
+|||
+| :----| :----|
+|**Nome**|garante a evolução do produto|
+|**Descrição**|O estilo de código é avaliado|
+|**Categoria**|Qualidade do produto|
+|**Categorização**|Duplicação do código, Folha de estilo e Complexidade ciclomática|
+|**Local de armazenamento**|pylint|
+|**Análise do indicador**|A duplicação de código não deve ultrapassar 30% do total de linhas e o código deve seguir o estilo proposto pela equipe|
+|**Ações recomendadas**|Análise das métricas ao final de toda sprint|
+### 3.3.3 Dedicação 
+|||
+| :----| :----|
+|**Nome**|garante que os integrantes do time se comprometerão com o desenvolvimento do produto|
+|**Descrição**|As horas de cada integrante são monitoradas|
+|**Categoria**|Dedicação|
+|**Categorização**|Coleta de horas trabalhadas|
+|**Local de armazenamento**|Será armazenada na ferramenta stylesheets do Google|
+|**Análise do indicador**|Cada integrante deverá possuir mais de 10 horas de trabalho por semana|
+|**Ações recomendadas**|Monitoramento das atividades dos integrantes durante a sprint|
