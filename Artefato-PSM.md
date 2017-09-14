@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 13/09/2017 | 0.1      | Início do documento | Guilherme Sant'Ana
+14/09/2017 | 0.2      | Indicadores | Guilherme Sant'Ana
 
 # 1. Introdução
 O objetivo desse documento é relatar os objetivos e as métricas que serão coletadas durante o período da disciplina, visando auxiliar na concretização das expectativas dos integrantes e para assegurar a entrega no prazo e de um produto de qualidade para o cliente final.
