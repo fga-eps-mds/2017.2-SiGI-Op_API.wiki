@@ -141,7 +141,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 |**Categorização**|Duplicação do código, Folha de estilo e Complexidade ciclomática|
 |**Local de armazenamento**|pylint|
 |**Análise do indicador**|A duplicação de código não deve ultrapassar 30% do total de linhas e o código deve seguir o estilo proposto pela equipe|
-|**Ações recomendadas**|Análise das métricas ao final de toda sprint|
+|**Ações recomendadas**|Análise das métricas ao final de toda iteração|
 ### 3.3.3 Dedicação 
 |||
 | :----| :----|
@@ -151,4 +151,4 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 |**Categorização**|Coleta de horas trabalhadas|
 |**Local de armazenamento**|Será armazenada na ferramenta stylesheets do Google|
 |**Análise do indicador**|Cada integrante deverá possuir mais de 10 horas de trabalho por semana|
-|**Ações recomendadas**|Monitoramento das atividades dos integrantes durante a sprint|
+|**Ações recomendadas**|Monitoramento das atividades dos integrantes durante a iteração|
