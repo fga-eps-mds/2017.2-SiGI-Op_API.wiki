@@ -22,6 +22,10 @@ O gerenciamento de integração inclui características de unificação, consoli
 
 # 2. Processo de Gerenciamento de Integração
 
+O processo de gerenciamento de integração possui cinco atividades e está definido abaixo.
+
+![Processo de gerenciamento de integração](https://i.imgur.com/Yvctj5h.png)
+
 ## 2.1. Desenvolver o Termo de Abertura do Projeto
 
 ## 2.2 Desenvolver o Plano de Gerenciamento
