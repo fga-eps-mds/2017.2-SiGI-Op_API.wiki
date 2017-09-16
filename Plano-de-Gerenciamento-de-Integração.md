@@ -28,8 +28,8 @@ O processo de gerenciamento de integração possui cinco atividades e está defi
 
 ## 2.1. Desenvolver o Termo de Abertura do Projeto
 
-<p align="justify">  O termo de abertura do projeto é o documento que autoriza formalmente a existência de um projeto e garante ao gerente do projeto a autoridade para investimento de recursos no mesmo. São documentas as necessidades, premissas, restrições, e requisitos de alto nível do cliente.
-Este termo está melhor descrito [aqui](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Termo-de-Abertura-do-Projeto-(TAP)). </p>
+O termo de abertura do projeto é o documento que autoriza formalmente a existência de um projeto e garante ao gerente do projeto a autoridade para investimento de recursos no mesmo. São documentas as necessidades, premissas, restrições, e requisitos de alto nível do cliente.
+Este termo está melhor descrito [aqui](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Termo-de-Abertura-do-Projeto-(TAP)).
 
 ## 2.2 Desenvolver o Plano de Gerenciamento
 
