@@ -53,7 +53,7 @@ Logo abaixo estão representados termos presentes no modelo de dados e que são 
 
 * Reserva Técnica: Conjunto de fibras reserva para eventual substituição de fibras que forem danificadas.
 
-* Site: local onde os equipamentos de conexão com a GigaCandanga seencontram em uma IPa.
+* Site: local onde os equipamentos de conexão com a GigaCandanga se encontram em uma IPa.
 
 * Slot: slot pertencente a um Switch.
 
