@@ -14,7 +14,7 @@
 
 <p align="center"> <a href="https://i.imgur.com/JeE4TCQ.png"> Clique aqui para ampliar a imagem
 
-## Construção do software - Versão 0.3
+## Construção do software - Versão 0.4
 
 <p align="center"> <img src="https://i.imgur.com/CgBZiXJ.png">
 
