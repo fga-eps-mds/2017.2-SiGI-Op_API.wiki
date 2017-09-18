@@ -70,7 +70,24 @@ O processo Orientar e gerenciar o trabalho do projeto também requer análise de
 
 * Reparo de defeito: atividade intencional para modificar um produto ou componente do mesmo.
 
+A ferramenta utilizada será as Reuniões.
+
 ## 2.4. Monitorar e Controlar
+
+Esse é o processo de acompanhamento, análise e registro do progresso para atender aos objetivos especificados no plano de gerenciamento de projeto, tem como principal benefício a facilidade dos stakeholders entenderem a situação atual do projeto, as decisões tomadas, cronograma e escopo.
+Esse processo diz respeito a:
+
+* Comparação do desempenho real do projeto com o plano de gerenciamento do projeto;
+
+* Avaliação do desempenho para determinar se quaisquer ações corretivas ou preventivas são indicadas e então recomendá-las, se necessário;
+
+* Identificação de novos riscos e análise, acompanhamento e monitoramento dos já existentes;
+
+* Manutenção de uma base de informações precisas e oportunas a respeito do produto e suas documentações;
+
+* Fornecimento das previsões para a atualização de informações atuais de custos e cronograma;
+
+* Monitoramento da execução de mudanças aprovadas
 
 ## 2.5. Controle integrado de mudanças
 
