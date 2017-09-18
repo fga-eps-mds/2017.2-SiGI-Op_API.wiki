@@ -33,7 +33,12 @@ Este termo está melhor descrito [aqui](https://github.com/fga-gpp-mds/2017.2-Si
 
 ## 2.2 Desenvolver o Plano de Gerenciamento
 
+Essa atividade envolve desenvolver o plano de gerenciamento do projeto, que consiste em definir, preparar e coordenar os planos auxiliares, de forma a integrá-los em um plano de gerenciamento de projeto abrangente. Essa atividade beneficia o andamento do projeto, já que é criado um documento que define a base de todo trabalho do projeto.
+O plano de gerenciamento de projeto está detalhado [aqui](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Plano-de-Gerenciamento-do-Projeto).
+
 ## 2.3. Orientar e Gerenciar
+
+
 
 ## 2.4. Monitorar e Controlar
 
