@@ -1,6 +1,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 12/09/2017 | 0.1      | Estrutura do documento | Gustavo Lopes
+18/09/2017 | 0.2      | Adição de todos tópicos faltantes | Gustavo Lopes
 
 ## Sumário
 
@@ -89,7 +90,13 @@ Esse processo diz respeito a:
 
 * Monitoramento da execução de mudanças aprovadas
 
+As reuniões também servirão como ferramentas nessa etapa do processo.
+
 ## 2.5. Controle integrado de mudanças
+
+Consiste no processo de revisar todas as solicitações de mudança, aprovar e gerenciar essas mudanças, tem como benefício a consideração de forma integrada das mudanças documentadas no âmbito do projeto, que podem levar ou não aos objetivos definidos no plano de gerenciamento do projeto.
+As mudanças podem ser solicitadas por qualquer parte interessada do projeto, mas devem ser documentadas e lançadas no sistema de gerenciamento de mudanças, onde tal requisição esperará para ser aprovada ou rejeitada por uma pessoa responsável pelo gerenciamento de projeto. As mudanças aprovadas podem exigir ajustes no plano de gerenciamento, ou em outros documentos do projeto.
+A situação pós-avalicação da requisição da mudança deve ser exibida pela equipe de gerência com justificativa de tal decisão.
 
 # 3. Referências Bibliográficas
 
