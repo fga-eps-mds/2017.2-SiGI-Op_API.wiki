@@ -39,7 +39,7 @@ O plano de gerenciamento de projeto está detalhado [aqui](https://github.com/fg
 
 ## 2.3. Orientar e Gerenciar
 
-Essa atividade consiste no processo de liderança e realização do trabalho definido no plano de gerenciamento de projeto e na aplicação das mudanças aprovadas para atingir os objetivos de tal documento, essa etapa do processo beneficia o andamento do projeto de forma que há um fornecimento do gerenciamento geral do trabalho. Para atingir tais objetivos, existem atividades nesse subprocesso, são elas:
+<p align="justify"> Essa atividade consiste no processo de liderança e realização do trabalho definido no plano de gerenciamento de projeto e na aplicação das mudanças aprovadas para atingir os objetivos de tal documento, essa etapa do processo beneficia o andamento do projeto de forma que há um fornecimento do gerenciamento geral do trabalho. Para atingir tais objetivos, existem atividades nesse subprocesso, são elas: <\p>
 
 * Executar as atividades para alcançar os objetivos do projeto;
 
@@ -75,7 +75,7 @@ A ferramenta utilizada será as Reuniões.
 
 ## 2.4. Monitorar e Controlar
 
-Esse é o processo de acompanhamento, análise e registro do progresso para atender aos objetivos especificados no plano de gerenciamento de projeto, tem como principal benefício a facilidade dos stakeholders entenderem a situação atual do projeto, as decisões tomadas, cronograma e escopo.
+<p align="justify"> Esse é o processo de acompanhamento, análise e registro do progresso para atender aos objetivos especificados no plano de gerenciamento de projeto, tem como principal benefício a facilidade dos stakeholders entenderem a situação atual do projeto, as decisões tomadas, cronograma e escopo. <\p>
 Esse processo diz respeito a:
 
 * Comparação do desempenho real do projeto com o plano de gerenciamento do projeto;
@@ -94,9 +94,9 @@ As reuniões também servirão como ferramentas nessa etapa do processo.
 
 ## 2.5. Controle integrado de mudanças
 
-Consiste no processo de revisar todas as solicitações de mudança, aprovar e gerenciar essas mudanças, tem como benefício a consideração de forma integrada das mudanças documentadas no âmbito do projeto, que podem levar ou não aos objetivos definidos no plano de gerenciamento do projeto.
-As mudanças podem ser solicitadas por qualquer parte interessada do projeto, mas devem ser documentadas e lançadas no sistema de gerenciamento de mudanças, onde tal requisição esperará para ser aprovada ou rejeitada por uma pessoa responsável pelo gerenciamento de projeto. As mudanças aprovadas podem exigir ajustes no plano de gerenciamento, ou em outros documentos do projeto.
-A situação pós-avalicação da requisição da mudança deve ser exibida pela equipe de gerência com justificativa de tal decisão.
+<p align="justify"> Consiste no processo de revisar todas as solicitações de mudança, aprovar e gerenciar essas mudanças, tem como benefício a consideração de forma integrada das mudanças documentadas no âmbito do projeto, que podem levar ou não aos objetivos definidos no plano de gerenciamento do projeto.
+As mudanças podem ser solicitadas por qualquer parte interessada do projeto, mas devem ser documentadas e lançadas no sistema de gerenciamento de mudanças, onde tal requisição esperará para ser aprovada ou rejeitada por uma pessoa responsável pelo gerenciamento de projeto. As mudanças aprovadas podem exigir ajustes no plano de gerenciamento, ou em outros documentos do projeto. <\p>
+<p align="justify"> A situação pós-avalicação da requisição da mudança deve ser exibida pela equipe de gerência com justificativa de tal decisão. <\p>
 
 # 3. Referências Bibliográficas
 
