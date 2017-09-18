@@ -38,7 +38,37 @@ O plano de gerenciamento de projeto está detalhado [aqui](https://github.com/fg
 
 ## 2.3. Orientar e Gerenciar
 
+Essa atividade consiste no processo de liderança e realização do trabalho definido no plano de gerenciamento de projeto e na aplicação das mudanças aprovadas para atingir os objetivos de tal documento, essa etapa do processo beneficia o andamento do projeto de forma que há um fornecimento do gerenciamento geral do trabalho. Para atingir tais objetivos, existem atividades nesse subprocesso, são elas:
 
+* Executar as atividades para alcançar os objetivos do projeto;
+
+* Criar as entregas do projeto para atender o trabalho planejado do projeto;
+
+* Fornecer, treinar e gerenciar os membros da equipe alocados no projeto;
+
+* Obter, gerenciar e usar recursos; 
+
+* Implementar os padrões e métodos planejados;
+
+* Estabelecer e gerenciar os canais de comunicação da equipe do projeto;
+
+* Gerar dados de desempenho do trabalho;
+
+* Emitir solicitações de mudança e implementar tais mudanças no escopo do projeto;
+
+* Gerenciar os riscos e implementar atividades de respostas aos mesmos;
+
+* Gerencias as partes interessadas e seu engajamento;
+
+* Coletar e documentar a experiência obtida de forma a implementar atividades para melhorar o processo utilizado;
+
+O processo Orientar e gerenciar o trabalho do projeto também requer análise de impacto das mudanças e implementação de tais, utilizando de:
+
+* Ação corretiva: atividade intencional que realinha o desempenho dos trabalhos do projeto com o plano de gerenciamento de projeto
+
+* Ação preventiva: atividade intencional para garantir que o trabalho futuro do projeto seja alinhado com o plano de gerenciamento
+
+* Reparo de defeito: atividade intencional para modificar um produto ou componente do mesmo.
 
 ## 2.4. Monitorar e Controlar
 
