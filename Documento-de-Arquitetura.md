@@ -9,6 +9,8 @@
 |03/09/2017|0.2.1|Correção de erros ortográficos e de formatação|Lucas Vitor|
 |04/09/2017|0.3|Atualização da descrição dos casos de uso|Andrew Lucas|
 |13/09/2017|0.4|Correção do documento e atualização do diagrama de casos de uso|Andrew Lucas|
+|20/09/2017|0.5|Alteração do tópico 2. Representação da Arquitetura|Andrew Lucas|
+
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)   
@@ -16,7 +18,7 @@
   1.2. [Escopo](#12-escopo)    
   1.3. [Definições, acrônimos e abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)         
   1.4. [Visão geral](#15-vis%C3%A3o-geral)      
-2. [Representação da Arquitetura]()   
+2. [Representação da Arquitetura](#2-representa%C3%A7%C3%A3o-da-arquitetura)   
 3. [Metas e Restrições da Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)   
     3.1 [Metas](#31-metas)      
     3.2 [Restrições da Arquitetura](#32-restri%C3%A7%C3%B5es-da-arquitetura)
@@ -50,18 +52,15 @@
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
     
 ## 2. Representação da Arquitetura
-O projeto irá utilizar a arquitetura MTV(Model-View-Template) inerente ao Django em conjunto com a biblioteca Vue.js para as funcionalidades da interface.
+Para desenvolver o projeto serão utilizados dois modelos de aquitetura, um no desenvlvimento da API REST e outro no desenvolvimento da aplicação front-end.  <br>
+Para o desenvlvimento do front-end será utilizado o VueJs, que é um framework java script, que utiliza a metodologia **MVVM (Model-View-ViewModel)**. A Model representa os dados que estamos lidando, na camada View contém comportamentos, eventos, e ligaçãos com os dados, e por fim a ViewModel, é a camada responsável pela ligação entre a Model e a View, contendo os métodos, comandos e outros pontos que ajudem a manter o estado da View e manipular a Model a partir de ações na View.  <br>
+Resumidamente no MVVM, a Model contém os dados, a View contém os dados formatados para visualização e a ViewModel atua como ligação entre as duas camadas.<br>
 
-![](https://i.imgur.com/kyDoddZ.png)
-**Imagem 1-** Mapa de Funcionamento da Arquitetura MTV, em que o desenvolvedor fornece o Modelo, a View e o Template ao Django que os dispõe em uma URL para o usuário.
+No desenvolvimento da API REST será utilizado o framework Django em conjunto com o Django REST framework. O Django é um framework que utiliza da arquitetura **MTV (Model-Template-View)**, que comparado a estrutura **MVC (Model-View-Controller)**, a View é a camada chamada de Templates. O Controller, do MVC, está na View do MTV e parte embutida dentro do próprio Django e a model continua sendo a model mesmo. Porém, no projeto não utilizaremos a camada template do Django, pois o VueJs fará esse papel. Essa ligação entre o VueJs e a API REST, será feita através de métodos do protocolo HTTP através da URL.<br>
 
-**Fonte**: <https://www.tutorialspoint.com/django/django_overview.htm>
-Acesso em: 30/08/2017.
+Segue ilustração da arquitetura utilizada no projeto:<br>
 
-* O **modelo** (M) é a camada de acesso de dados, ou seja, tudo em relação a como acessá-la, qual sua relação com o projeto e como validá-la.
-* O **template** (T) é a camada de apresentação. Ele é responsável por como algo deve ser mostrado em uma página.
-* O **view** (V) é a camada de lógica do sistema, responsável pela relação entre o modelo e o template, atuando como uma ponte entre os dois.
-
+![](https://image.ibb.co/dZxU9Q/Arquitura_FINAL.png)
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1 Metas
