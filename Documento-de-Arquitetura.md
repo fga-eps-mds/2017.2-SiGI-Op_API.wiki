@@ -52,7 +52,9 @@
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
     
 ## 2. Representação da Arquitetura
-Para desenvolver o projeto serão utilizados dois modelos de aquitetura, um no desenvlvimento da API REST e outro no desenvolvimento da aplicação front-end.  <br>
+<div align="justify">  
+
+Para desenvolver o projeto serão utilizados dois modelos de aquitetura, um no desenvlvimento da API REST e outro no desenvolvimento da aplicação front-end.  <br>  
 Para o desenvlvimento do front-end será utilizado o VueJs, que é um framework java script, que utiliza a metodologia **MVVM (Model-View-ViewModel)**. A Model representa os dados que estamos lidando, na camada View contém comportamentos, eventos, e ligaçãos com os dados, e por fim a ViewModel, é a camada responsável pela ligação entre a Model e a View, contendo os métodos, comandos e outros pontos que ajudem a manter o estado da View e manipular a Model a partir de ações na View.  <br>
 Resumidamente no MVVM, a Model contém os dados, a View contém os dados formatados para visualização e a ViewModel atua como ligação entre as duas camadas.<br>
 
