@@ -10,6 +10,8 @@
 |04/09/2017|0.3|Atualização da descrição dos casos de uso|Andrew Lucas|
 |13/09/2017|0.4|Correção do documento e atualização do diagrama de casos de uso|Andrew Lucas|
 |20/09/2017|0.5|Alteração do tópico 2. Representação da Arquitetura|Andrew Lucas|
+|21/09/2017|0.6|Adição do caso de uso Manter Usuário|Andrew Lucas|
+
 
 
 ## Sumário
