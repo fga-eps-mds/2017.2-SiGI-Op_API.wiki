@@ -90,3 +90,5 @@ No passo 3 do fluxo básico ou no 5 do [FA01], caso o técnico preencha algum da
 |Tipo             |Texto                        |Sim            |Gestor, Técnico   |
 |Prioridade       |Inteiro                      |Sim            |                  |
 |IPa              |Um objeto da Classe IPa      |Sim            |                  |
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
