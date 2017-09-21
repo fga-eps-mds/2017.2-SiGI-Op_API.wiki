@@ -86,3 +86,5 @@ No passo 3 do fluxo básico ou no 5 do [FA01], caso o técnico preencha algum da
 |:-:|:-:|:-:|:-:|
 |Nome da IPA|Texto com no máximo 100 caracteres|Sim||
 |Tipo|Texto com no máximo 100 caracteres|Sim|Hospital, Museu, Instituição de Ensino, Instituição de Pesquisa, Biblioteca|
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
