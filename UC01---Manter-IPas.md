@@ -85,6 +85,4 @@ No passo 3 do fluxo básico ou no 5 do [FA01], caso o técnico preencha algum da
 |Nome do Campo|Formato|Obrigatoriedade|Valores|
 |:-:|:-:|:-:|:-:|
 |Nome da IPA|Texto com no máximo 100 caracteres|Sim||
-|Tipo|Texto com no máximo 100 caracteres|Sim|Hospital, Museu, Instituição de Ensino, Instituição de Pesquisa, Biblioteca||
-|Data de Inclusão|Data|Sim||
-|Data de Saída|Data|Não||
+|Tipo|Texto com no máximo 100 caracteres|Sim|Hospital, Museu, Instituição de Ensino, Instituição de Pesquisa, Biblioteca|
