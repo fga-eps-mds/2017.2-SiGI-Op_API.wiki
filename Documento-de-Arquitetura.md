@@ -107,15 +107,15 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
 |UC18: Manter Postes|Cria, edita e exclui dados sobre Postes|
 |UC19: Manter Trechos de Cabo|Cria, edita e exclui dados sobre Trechos de Cabo|
 |UC20: Manter Cabos de Acesso|Cria, edita e exclui dados sobre Cabos de Acesso|
-|UC21: Manter Cabos de Segmento|Cria, edita e exclui dados sobre Cabos de Segmentos|
-|UC22: Manter Incidentes|Cria, edita e exclui dados sobre Incidentes|
-|UC23: Manter Tubelooses|Cria, edita e exclui dados sobre Tubelooses|
-|UC24: Manter Jumpers|Cria, edita e exclui dados sobre Jumpers|
-|UC25: Identificar defeitos por queda de concentrador|Identifica defeitos causados pela queda de um concentrador|
-|UC26: Identificar fibras fundidas|Mostra a numeração das fibras fundidas|
-|UC27: Detalhar cabos de segmentos|Exibe informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento.|
-|UC28: Apontar destinos de conexões entre fibras|Exibe informações sobre as fibras conectadas às portas dos switches e o destino final da conexão.|
-|UC29: Identificar defeitos por rompimento de trecho de cabo|Identifica rompimentos nos trechos de cabos que estão causando defeito na rede|
+|UC21: Manter Incidentes|Cria, edita e exclui dados sobre Incidentes|
+|UC22: Manter Tubelooses|Cria, edita e exclui dados sobre Tubelooses|
+|UC23: Manter Jumpers|Cria, edita e exclui dados sobre Jumpers|
+|UC24: Identificar defeitos por queda de concentrador|Identifica defeitos causados pela queda de um concentrador|
+|UC25: Identificar fibras fundidas|Mostra a numeração das fibras fundidas|
+|UC26: Detalhar cabos de segmentos|Exibe informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento.|
+|UC27: Apontar destinos de conexões entre fibras|Exibe informações sobre as fibras conectadas às portas dos switches e o destino final da conexão.|
+|UC28: Identificar defeitos por rompimento de trecho de cabo|Identifica rompimentos nos trechos de cabos que estão causando defeito na rede|
+|UC29: Manter Usuário|Cria, edita e exclui usuários do sistema, e manter sessão|
 
 
 ## 5. Visão Lógica
