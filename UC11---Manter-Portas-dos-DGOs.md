@@ -87,4 +87,6 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |:-:|:-:|:-:|
 |Identificador|Numérico|Sim|
 |Tipo de Conexão|SC ou LC|Sim|
-|DGO|Selecionar entre um dos DGOs cadastrados no sistema| Sim|
+|DGO|Chave estrangeira de DGO| Sim|
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
