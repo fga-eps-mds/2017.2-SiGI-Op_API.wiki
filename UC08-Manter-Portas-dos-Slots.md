@@ -86,6 +86,7 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Nome do Campo|Formato|Obrigatoriedade|
 |:-:|:-:|:-:|
 |Identificador|Numérico|Sim|
-|Slot de Switch|Escolher um Slot já cadastrado no sistema| Sim|
 |Tipo de Porta|Texto de até 10 caracteres|Sim|
-|Banda|Ponto Flutuante|Sim|
+|Slot|Chave estrangeria de Slot| Sim|
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
