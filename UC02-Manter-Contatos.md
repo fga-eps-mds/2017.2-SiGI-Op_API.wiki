@@ -89,6 +89,6 @@ No passo 3 do fluxo básico ou no 5 do [FA01], caso o técnico preencha algum da
 |Email            |Texto de até 100 caracteres  |Sim            |                  |
 |Tipo             |Texto                        |Sim            |Gestor, Técnico   |
 |Prioridade       |Inteiro                      |Sim            |                  |
-|IPa              |Um objeto da Classe IPa      |Sim            |                  |
+|IPa              |Chave estrangeira de IPa     |Sim            |                  |
 
 [Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
