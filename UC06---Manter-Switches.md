@@ -90,3 +90,6 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Fabricante|Texto com no máximo 100 caracteres|Sim|
 |Quantidade de Slots|Inteiro|Sim|
 |Número de Patrimônio|Numérico|Sim|
+|Site|Chave estrangeira de Site|Sim|
+
+[Voltar para índice](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Especifica%C3%A7%C3%A3o-Casos-Uso)    
