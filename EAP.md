@@ -18,12 +18,12 @@
 <p align = "center"><b>EAP - Versão 0.4</b> <br><br>
 
 <img src="http://i.imgur.com/KU1tZQ4.png" width=1400>
-<p align = "center">EAP - Versão 0.3 <br><br>
+<p align = "center"><b>EAP - Versão 0.3</b> <br><br>
 
 <img src="http://i.imgur.com/DZNfGTy.png" width=1400>
-<p align = "center">EAP - Versão 0.2 <br><br>
+<p align = "center"><b>EAP - Versão 0.2</b> <br><br>
 
 <img src="http://i.imgur.com/LZ44jCP.png" width=1400>
-<p align = "center">EAP - Versão 0.1 <br><br>
+<p align = "center"><b>EAP - Versão 0.1</b> <br><br>
 
 
