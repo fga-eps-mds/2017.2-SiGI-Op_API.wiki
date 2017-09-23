@@ -11,6 +11,7 @@
 |13/09/2017|0.4|Correção do documento e atualização do diagrama de casos de uso|Andrew Lucas|
 |20/09/2017|0.5|Alteração do tópico 2. Representação da Arquitetura|Andrew Lucas|
 |21/09/2017|0.6|Adição do caso de uso Manter Usuário|Andrew Lucas|
+|23/09/2017|0.7|Atualização do diagrama de casos de uso|Andrew Lucas|
 
 
 
@@ -77,8 +78,8 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
     Para ter acesso ao sistema o usuário necessitará de ter acesso a Internet. </div>
 
 ## 4. Visão dos Casos de Uso
-![](https://image.ibb.co/fXggya/Use_Case_Diagram.png)
-[Clique aqui para ver a imagem maior](https://image.ibb.co/fXggya/Use_Case_Diagram.png)
+![](https://image.ibb.co/fHWgtk/Use_Case_Diagram2.png)
+[Clique aqui para ver a imagem maior](https://image.ibb.co/fHWgtk/Use_Case_Diagram2.png)
 
 ### 4.1. Atores de Caso de Uso
     
