@@ -129,3 +129,8 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
 
 <div align="justify">
     O sistema adotado será o MTV (Model, Template, View), característico do framework da linguagem Django, sendo semelhante ao MVC, mais comum em outros frameworks. Na camada "Model", serão feitas as alterações relacionadas as informações, à "data" do sistema, incluindo validações, comportamentos e relacionamentos com outras informações. A camada "Template" é responsável pela forma da apresentação na página Web, fazendo o papel que a "View" faria em outros frameworks. Enquanto isso, a "View" da MTV fica responsável pela "ponte" entre a "Model" e a "Template", é uma função de retorno para uma URL específica, por que esta função de retorno descreve qual informação é apresentada.</div>
+
+## 7. Descrição do Banco de dados
+
+<div align="justify">
+  A implementação fará uso do Sistema de Banco de Dados PostgreSQL, que é um sistema relacional open source. A escolha de um banco de dados relacional se deu através do escopo do problema, que exige um grande volume de informações e de relacionametos entre essas informações. Atualmente, o sistema PostgreSQL não tem um limite para o tamanho da base de dados, e suporta até até 32 TB por tabela. Inclui a maior parte dos tipos SQL:2008, incluindo INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL e TIMESTAMP. </div>
