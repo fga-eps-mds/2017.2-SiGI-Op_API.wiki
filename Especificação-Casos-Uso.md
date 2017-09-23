@@ -12,6 +12,8 @@
 |11/09/2017|0.6|UC28 e UC29 | William Almeida |
 |21/09/2017|0.7|Atualização do UC02 | Andrew Lucas |
 |21/09/2017|0.8|Remoção do caso Manter Cabo de Segmentos, Alteração do caso UC14 e renumeração dos casos | Andrew Lucas |
+|21/09/2017|0.9|Correção do caso Manter Reserva Técnica | William Almeida |
+
 
 
 ## Introdução
