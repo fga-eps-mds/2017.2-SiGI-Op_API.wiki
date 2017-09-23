@@ -12,6 +12,7 @@
 |31/08/2017|0.5|Adição dos requisitos|Filipe Toyoshima|
 |13/09/2017|0.6|Atualização do tópico 2.3 e correção de formatação|Andrew Lucas|
 |23/09/2017|0.7|Atualização do tópico 3.7 e 5|Andrew Lucas|
+|23/09/2017|0.8|Atualização do tópico 5|Filipe Toyoshima|
 
 
 # Sumário
@@ -49,7 +50,7 @@
 
 # 1. Introdução
 ## 1.1. Objetivo
-<div align="justify"> O objetivo deste documento é coletar, analisar e definir necessidades e recursos de alto-nível acerca do projeto do Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP).</div> 
+<div align="justify"> O objetivo deste documento é coletar, analisar e definir necessidades e recursos de alto-nível acerca do projeto do Sistema de Gerênciamento de Infraestrutura - Operativo (SiGI-OP).</div>
 
 ## 1.2. Escopo
 <div align="justify">
@@ -210,18 +211,24 @@ Para atender a demanda do usuário final, o produto deverá dispor dos seguintes
 |Geradores|Criar, visualizar, editar e deletar|Checar se está relacionado com um Site válido|
 |Switches|Criar, visualizar, editar e deletar. A visualização deve dispor de portas conectas, fibras conectadas e destino|Checar se está relacionado com um Site válido|
 |Slots dos Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Switch válido|
-|Porta dos Slots Switches|Criar, visualizar, editar e deletar|Checar se está relacionado com um Slot de Switch válido|
+|Porta dos Slots Switches|Criar, visualizar, editar e deletar. Exibir destino dos cabos conectados|Checar se está relacionado com um Slot de Switch válido|
 |Conversores de Interface Gigabit|Criar, visualizar, editar e deletar|Checar se está relacionado com uma PortaSlot e com duas Portas DGOs.
 |Distribuidores Gerais Ópticos (DGO's)|Criar, visualizar, editar e deletar|-|
 |Portas dos DGOs|Criar, visualizar, editar e deletar|Verificar se está relacionado a um DGO válido|
 |Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
-|Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
-|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar possibilidade de falha com base em Machine Learning|
+|Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|Identificar rompimento nos trechos. Identificar fibras fundidas|
+|Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, estados dos fibras e caixas de emenda do segmento visualizado|Alertar possibilidade de falha com base em Machine Learning|
 |Uplink|Criar, visualizar, editar e deletar|-|
 |Reservas Técnicas|Criar, visualizar, editar e deletar|-|
 |Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
 |Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
 |Postes|Criar, visualizar, editar e deletar|-|
+|Trechos de Cabos|Criar, visualizar, editar e deletar|-|
+|Cabos de acesso|Criar, visualizar, editar e deletar|-|
+|Incidentes|Criar, visualizar, editar e deletar|-|
+|Jumpers|Criar, visualizar, editar e deletar|-|
+|Usuário|Criar, visualizar, editar, deletar e manter sessão|-|
+
 
 # 6. Restrições
 
