@@ -87,6 +87,6 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |:-:|:-:|:-:|
 |Identificador|Numérico|Sim|
 |Comprimento|Ponto Flutuante|Sim|
-|Infraestrutura|subterrânea, aérea. (mapeada pelas tabelas de relacionamento com Postes e Caixas Subterrâneas)| Sim|
+|Código(Cod)|String| Sim|
 |Latitude|Ponto FLutuante| Sim|
 |Longitude|Ponto FLutuante| Sim|
