@@ -90,5 +90,3 @@ Caso o técnico preencha algum dado inválido em um dos campos de preenchimento,
 |Código(Cod)|String| Sim|
 |Latitude|Ponto Flutuante| Sim|
 |Longitude|Ponto Flutuante| Sim|
-|Poste|Seleciona algum entre os postes cadastrados no sistema| Sim|
-|Caixa Subterrânea|Seleciona alguma entre as caixas subterrâneas cadastradas no sistema| Sim|
