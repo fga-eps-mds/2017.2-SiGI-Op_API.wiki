@@ -11,6 +11,7 @@
 |31/08/2017|0.4.1|Correção de formatação|Filipe Toyoshima|
 |31/08/2017|0.5|Adição dos requisitos|Filipe Toyoshima|
 |13/09/2017|0.6|Atualização do tópico 2.3 e correção de formatação|Andrew Lucas|
+|23/09/2017|0.7|Atualização do tópico 3.7 e 5|Andrew Lucas|
 
 
 # Sumário
@@ -162,7 +163,7 @@ A forma como é realizada a gestão de dados da estrutura da rede GigaCandanga n
 * Fibras Ópticas
 * Cabos de Fibras Ópticas
 * Segmentos
-* Fibras de Uplink
+* Uplink
 * Reservas Técnicas
 * Caixas de Emenda
 * Caixas Subterrâneas
@@ -216,7 +217,7 @@ Para atender a demanda do usuário final, o produto deverá dispor dos seguintes
 |Fibras Ópticas|Criar, visualizar, editar e deletar. Checar numeração que recebe em todo o "trajeto"|Verificar se está relacionado a um cabo válido|
 |Cabos de Fibras Ópticas|Criar, visualizar, editar e deletar|-|
 |Segmentos|Criar, visualizar, editar e deletar. A visualização deve dispor de fibra, fibras disponíveis e caixas de emenda do segmento visualizado|Alertar possibilidade de falha com base em Machine Learning|
-|Fibras de Uplink|Criar, visualizar, editar e deletar|-|
+|Uplink|Criar, visualizar, editar e deletar|-|
 |Reservas Técnicas|Criar, visualizar, editar e deletar|-|
 |Caixas de Emenda|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
 |Caixas Subterrâneas|Criar, visualizar, editar e deletar|Verificar se está relacionado a um cabo válido|
