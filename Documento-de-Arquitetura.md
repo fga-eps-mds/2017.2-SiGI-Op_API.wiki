@@ -12,6 +12,7 @@
 |20/09/2017|0.5|Alteração do tópico 2. Representação da Arquitetura|Andrew Lucas|
 |21/09/2017|0.6|Adição do caso de uso Manter Usuário|Andrew Lucas|
 |23/09/2017|0.7|Atualização do diagrama de casos de uso|Andrew Lucas|
+|25/09/2017|0.8|Descrições do banco de dados|Filipe Toyoshima|
 
 
 
@@ -30,12 +31,12 @@
   4.2. [Descrições de Casos de Uso](#42-descri%C3%A7%C3%B5es-de-casos-de-uso)     
 5. [Visão Lógica](#5-vis%C3%A3o-l%C3%B3gica)     
 6. [Visão de Implementação](#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)    
-7. [Visão de Dados](#7-vis%C3%A3o-de-dados)   
+7. [Visão de Dados](#7-descrição-do-banco-de-dados)   
   7.1. [MER - Modelo Entidade Relação](#71-mer-modelo-entidade-rela%C3%A7%C3%A3o)   
   7.2. [DER - Diagrama Entidade Relação](#72-der-diagrama-entidade-rela%C3%A7%C3%A3o)
 ***
 ## 1. Introdução
-### 1.1. Propósito 
+### 1.1. Propósito
 <div align="justify">Este documento fornece uma visão arquitetural abrangente do projeto SiGI-Op, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.</div>
 
 ### 1.2. Escopo
@@ -53,7 +54,7 @@
 ### 1.4. Visão geral
 <div align="justify">
     Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta 4 visões diferentes, são elas: de casos de uso, lógica, de implementação e de dados, além de descrever os requisitos e objetivos do software que têm algum impacto sobre a arquitetura;</div>
-    
+
 ## 2. Representação da Arquitetura
 <div align="justify">  
 
@@ -82,7 +83,7 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
 [Clique aqui para ver a imagem maior](https://image.ibb.co/fHWgtk/Use_Case_Diagram2.png)
 
 ### 4.1. Atores de Caso de Uso
-    
+
 |  **Ator**  | **Descrição** |
 |-:|:-|
 | Técnico | Profissional responsável por administrar os dados |
@@ -135,3 +136,13 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
 
 <div align="justify">
   A implementação fará uso do Sistema de Banco de Dados PostgreSQL, que é um sistema relacional open source. A escolha de um banco de dados relacional se deu através do escopo do problema, que exige um grande volume de informações e de relacionametos entre essas informações. Atualmente, o sistema PostgreSQL não tem um limite para o tamanho da base de dados, e suporta até até 32 TB por tabela. Inclui a maior parte dos tipos SQL:2008, incluindo INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL e TIMESTAMP. </div>
+
+### 7.1. Digrama de Entidade relacional
+
+<a href="https://image.ibb.co/gB7MuQ/MER_SIGI_OP_v6_0.png"><img src="https://preview.ibb.co/dMNAok/MER_SIGI_OP_v6_0.png" alt="MER SIGI OP v6 0" border="0" /></a><br>
+Clique na imagem para vê-la em tamanho máximo
+
+### 7.2. Diagrama Lógico
+
+<a href="https://image.ibb.co/djz6Tk/Sigi_op_v9_0_architect_1.png"><img src="https://image.ibb.co/djz6Tk/Sigi_op_v9_0_architect_1.png" alt="Sigi_op_v9_0_architect_1" border="0"></a>
+Clique na imagem para vê-la em tamanho máximo
