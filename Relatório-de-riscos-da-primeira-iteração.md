@@ -20,7 +20,7 @@ Encontrou-se muita dificuldade com a tecnologia no início do desenvolvimento do
 
 ## R08 - Os requisitos não foram entendidos corretamente pela equipe de desenvolvimento
 
-Encontrou-se grande dificuldade de entender o que seria o sistema no decorrer da documentação do projeto, para isso foi realizado contato constante com o representante do cliente Pedro Sozin, onde todas dúvidas eram tiradas com ele,já que ele é um membro antigo do projeto GigaCandanga.
+Encontrou-se grande dificuldade de entender o que seria o sistema no decorrer da documentação do projeto, para isso foi realizado contato constante com o representante do cliente Pedro Sozin, onde todas dúvidas eram tiradas com ele através de reuniões e troca de e-mails, já que ele é um membro com mais experiência no projeto GigaCandanga.
 
 ## R11 - Grande número de dados serão modelados no sistema e estes possuem muitas dependências entre si 
 
