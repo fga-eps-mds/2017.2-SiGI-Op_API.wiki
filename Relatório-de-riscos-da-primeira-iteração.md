@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 21/09/2017 | 0.1      | Criação do documento | Gustavo Lopes
+25/09/2017 | 0.2      | Inserção do tópico de riscos observados | Gustavo Lopes
 
 # Introdução
 
