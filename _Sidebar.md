@@ -39,7 +39,7 @@
 
    - [Riscos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Riscos-do-Projeto)
 
-   - [Relatório de riscos da primeira iteração](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Relatório-de-riscos-da-primeira-iteração)
+   - [Relatório de riscos da primeira etapa](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Relatório-de-riscos-da-primeira-etapa)
 
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Custos)
 
