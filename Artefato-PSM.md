@@ -31,8 +31,8 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Tipo de obtenção**        | Objetiva |
 | **Tipo de escala**          | Nominal |
 | **Valores limites**         | Max: 0 Min: todas as linhas do projeto|
-| **Unidade**                 | pep8 erro |
-| **Método ou procedimento para coleta**                    | Executar a ferrementa pylint em seus devidos arquivos no projeto e seguindo os padrões estabelecidos nas folhas de estilo pip8, airbnb,airbnb css e Google HTML Style Guide |
+| **Unidade**                 | reports flake8 |
+| **Método ou procedimento para coleta**                    | Executar a ferrementa flake8 em seus devidos arquivos no projeto e seguindo os padrões estabelecidos nas folhas de estilo pip8, airbnb,airbnb css e Google HTML Style Guide |
 | **Local de armazenamento**   | Serão armazenadas na ferramenta stylesheets do Google|
 ### 3.1.2 Testes
 |||
@@ -47,19 +47,6 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Unidade**                 | linhas testadas |
 | **Método ou procedimento para coleta**                    | Execução do coveralls |
 | **Local de armazenamento**   | Armazenado no coveralls|
-### 3.1.3 Complexidade Ciclomática
-|||
-| :----- | :----- |
-| **Nome**                    | Complexidade ciclomática |
-| **Descrição**               | Avalia a complexidade ciclomática das funções do código |
-| **Categoria**               | Qualidade do Produto |
-| **Atributos**               | Código |
-| **Tipo de obtenção**        | Objetiva |
-| **Tipo de escala**          | Nominal |
-| **Valores limites**         | Max:  Min:  |
-| **Unidade**                 | -- |
-| **Método ou procedimento para coleta**  | -- |
-| **Local de armazenamento**  | Serão armazenadas na ferramenta stylesheets do Google |
 ### 3.1.3 Total de linhas
 |||
 | :----- | :----- |
@@ -71,7 +58,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Tipo de escala**          | Razão |
 | **Valores limites**         | Max: total de linhas do projeto Min: 0 |
 | **Unidade**                 | número de linhas de código |
-| **Método ou procedimento para coleta**  | Utilizando a ferramento Coveralls |
+| **Método ou procedimento para coleta**  | Utilizando a ferramenta Coveralls |
 | **Local de armazenamento**  | Serão armazenadas na ferramenta Coveralls |
 ### 3.1.4 Horas Trabalhadas
 |||
