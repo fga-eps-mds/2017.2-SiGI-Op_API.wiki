@@ -125,7 +125,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 |**Nome**|garante a evolução do produto|
 |**Descrição**|O estilo de código é avaliado|
 |**Categoria**|Qualidade do produto|
-|**Categorização**|Duplicação do código, Folha de estilo e Complexidade ciclomática|
+|**Categorização**|Duplicação do código, Folha de estilo|
 |**Local de armazenamento**| flake8 |
 |**Análise do indicador**|A duplicação de código não deve ultrapassar 30% do total de linhas e o código deve seguir o estilo proposto pela equipe|
 |**Ações recomendadas**|Análise das métricas ao final de toda iteração|
