@@ -7,7 +7,7 @@
 
 # Introdução
 
-Este documento visa apresentar os riscos que trouxeram problemas durante a realização da primeira iteração de desenvolvimento da disciplina antes da release 01.
+Este documento visa apresentar os riscos que trouxeram problemas durante a realização da primeira etapa da disciplina de GPP e MDS.
 
 # Riscos
 
