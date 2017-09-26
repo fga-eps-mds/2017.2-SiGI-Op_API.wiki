@@ -85,7 +85,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Tipo de escala**          | Razão |
 | **Valores limites**         | Max: Todas as linhas do código  Min: 0|
 | **Unidade**                 | código duplicado |
-| **Método ou procedimento para coleta**                    | -- |
+| **Método ou procedimento para coleta**                    | Code Climate |
 | **Local de armazenamento**   | Serão armazenadas na ferramenta stylesheets do Google|
 
 [//]: # (pandas ??)
@@ -126,7 +126,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 |**Descrição**|O estilo de código é avaliado|
 |**Categoria**|Qualidade do produto|
 |**Categorização**|Duplicação do código, Folha de estilo e Complexidade ciclomática|
-|**Local de armazenamento**|pylint|
+|**Local de armazenamento**| flake8 |
 |**Análise do indicador**|A duplicação de código não deve ultrapassar 30% do total de linhas e o código deve seguir o estilo proposto pela equipe|
 |**Ações recomendadas**|Análise das métricas ao final de toda iteração|
 ### 3.3.3 Dedicação 
