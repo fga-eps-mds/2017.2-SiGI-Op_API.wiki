@@ -109,7 +109,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 
 
 ## 3.3 Indicador
-### 3.3.1 Segurança do Produto
+### 3.3.1 Robustez do Produto
 |||
 | :----| :----|
 |**Nome**|garante o produto em funcionamento|
