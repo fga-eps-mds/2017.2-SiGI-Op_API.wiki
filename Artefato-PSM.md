@@ -71,7 +71,7 @@ funcionários técnicos e professores da universidade de brasília, dessa forma 
 | **Tipo de escala**          | Razão |
 | **Valores limites**         | Max: Não possui  Min: 0|
 | **Unidade**                 | horas |
-| **Método ou procedimento para coleta**                    | Será utilizada a ferramenta Wakatime e a planilha de horas disponível para todos os integrante no Google drive |
+| **Método ou procedimento para coleta**                    | Será utilizada a planilha de horas disponível para todos os integrante no Google drive |
 | **Local de armazenamento**   | Serão armazenadas na ferramenta stylesheets do Google|
 
 ### 3.1.4 Duplicação de código
