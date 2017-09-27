@@ -6,7 +6,7 @@
 
 **Release 1**
 
-* [Apresentação]()
+* [Apresentação](https://docs.google.com/presentation/d/1qJJpKJu9ji-xdcFTzXOdEjqGJV6mI7x-gh-QeusNUow/edit?usp=sharing)
 * [Postmortem](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Postmortem)
 
 ----
