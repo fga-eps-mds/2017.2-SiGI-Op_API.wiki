@@ -74,4 +74,9 @@
 
 * [Glossário](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Glossário)
 
+* [Planilha de horas GPP](https://docs.google.com/spreadsheets/d/1zQTBXzEG2ilVfFKp4YuX7VG2obxeGi_xk0mNW0HrUAk/edit?usp=sharing)
+
+* [Planilha de horas MDS](https://docs.google.com/spreadsheets/d/1LNvwcdfQeryKKON0dDnyCs-jtkMPNAuu04cjXNaZa1A/edit?usp=sharing)
+
+
 ----
