@@ -13,6 +13,7 @@
 |21/09/2017|0.6|Adição do caso de uso Manter Usuário|Andrew Lucas|
 |23/09/2017|0.7|Atualização do diagrama de casos de uso|Andrew Lucas|
 |25/09/2017|0.8|Descrições do banco de dados|Filipe Toyoshima|
+|27/09/2017|0.9|Atualização da visão Lógica|Filipe Toyoshima|
 
 
 
@@ -124,8 +125,8 @@ Segue ilustração da arquitetura utilizada no projeto:<br>
 
 ## 5. Visão Lógica
 
-<a href="https://image.ibb.co/gdDFuF/classes.png"><img src="https://image.ibb.co/gdDFuF/classes.png" alt="classes" border="0"></a>
-[Clique na imagem para visualizar](href="https://image.ibb.co/gdDFuF/classes.png)
+<a href="https://image.ibb.co/iX0kr5/Class_Diagram.png"><img src="https://image.ibb.co/iX0kr5/Class_Diagram.png" alt="classes" border="0"></a>
+Clique na imagem para visualizar
 
 ## 6. Visão de Implementação
 
