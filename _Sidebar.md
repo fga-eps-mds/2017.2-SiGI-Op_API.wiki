@@ -2,6 +2,13 @@
 
 <img src="logo_gigacandanga.png" alt="GigaCandanga logo">
 
+---
+
+**Release 1**
+
+* [Apresentação]()
+* [Postmortem](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Postmortem)
+
 ----
 
 **MDS**
@@ -68,8 +75,3 @@
 * [Glossário](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Glossário)
 
 ----
-
-**Apresentações**
-
-----
-
