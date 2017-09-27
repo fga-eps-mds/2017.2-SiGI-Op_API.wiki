@@ -5,6 +5,8 @@
 31/08/2017 | 0.1      | Início do documento | Gustavo Lopes
 03/09/2017 | 0.2     | Adição dos requisitos funcionais | Gustavo Lopes
 03/09/2017 | 0.3     | Finalização da matriz | Gustavo Lopes
+27/09/2017 | 0.3     | Atualização da matriz | Gustavo Lopes
+
 
 ## Sumário
 
@@ -55,6 +57,8 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |NE01| Controle da infraestrutura de rede| Tudo está registrado em planilhas Excel | Criação de uma aplicação web para facilitar a visualização desses dados, além de facilitar o registro dos mesmos|
 |NE02| Controle sobre manutenções na rede| Tudo está registrado em planilhas Excel | A aplicação web permitiria que essas manutenções ficassem registradas no sistema de forma que a equipe técnica note a existência de requisições de manutenção de forma mais prática |
 |NE03| Controlar funcionamento da rede| Tudo está registrado em planilhas Excel e anotações da equipe técnica | A aplicação web permitiria monitorar o funcionamento dessa rede de forma dinâmica e eficiente |
+|NE04| Gerência de usuários | Qualquer integrande da equipe pode atualizar as planilhas | A aplicação web permitiria controlar a equipe através de diferentes perfis. |
+
 
 # 5. Definição dos requisitos funcionais
 
@@ -89,6 +93,8 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |RF27| O sistema permitirá visualizar informações sobre as fibras, seus estados e sobre as caixas de emenda de um cabo de segmento. |
 |RF28|  O sistema permitirá visualizar informações sobre as fibras conectadas às portas dos switches e o destino final da conexão. |
 |RF29| O sistema permitirá ao usuário cadastrar, selecionar, atualizar e excluir dados sobre Segmentos. |
+|RF30| O sistema permitirá a gerência de equipes e seus papés. |
+
 
 # 6. Definição dos casos de uso
 
@@ -123,50 +129,50 @@ Este documento tem o objetivo de exibir a matriz de rastreabilidade dos requisit
 |UC27| Detalhar cabos de segmentos|
 |UC28| Apontar destinos de conexões entre fibras|
 |UC29| Identificar defeitos por rompimento de trecho de cabo|
+|UC30| Manter Usuários|
 
 # 7. Visão da matriz Necessidade x Requisitos
 
 
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|RF29|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  | X  | X  | X  | X  |   |   |   |   |   | X|
-|**NE02**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X   |   |   |   |   |   |   |   |   |   |   |   |   | |
-|**NE03**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   | X  | X  | X  | X  |  X | |
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17|RF18|RF19|RF20|RF21|RF22|RF23|RF24|RF25|RF26|RF27|RF28|RF29|RF30|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**NE01**| X   |  X  |  X  |  X  |  X  |  X  |  X  |   X |  X  | X   |  X  |  X |  X  |  X  |  X  |    |  X |  X | X  | X  | X  | X  | X  |   |   |   |   |   | X| |
+|**NE02**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X   |   |   |   |   |   |   |   |   |   |   |   |   | | |
+|**NE03**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   | X  | X  | X  | X  |  X | | |
+|**NE04**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | | X |
 
 # 8. Visão da matriz Requisitos x Casos de Uso
-
-|        |UC01|UC02|UC03|UC04|UC05|UC06|UC07|UC08|UC09|UC10|UC11|UC12|UC13|UC14|UC15|UC16|UC17|UC18|UC19|UC20|UC21|UC22|UC23|UC24|UC25|UC26|UC27|UC28|UC29|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**RF01**|  X  |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |  | 
-|**RF02**|    |  X  |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF03**|    |    |  X  |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF04**|    |    |    |  X  |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF05**|    |    |    |    |  X  |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF06**|    |    |    |    |    |  X  |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF07**|    |    |    |    |    |    |  X  |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF08**|    |    |    |    |    |    |    |  X  |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF09**|    |    |    |    |    |    |    |    |  X  |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF10**|    |    |    |    |    |    |    |    |    |   X |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF11**|    |    |    |    |    |    |    |    |    |    |  X  |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF12**|    |    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF13**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   | X  |   |   |   |   |   |   |   |   |   |   |
-|**RF14**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   | X  |   |   |   |   |   |   |   |   |
-|**RF15**|    |    |    |    |    |    |    |    |    |    |    |   |    |  X  |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF16**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |  X  |    |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF17**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     | X  |   |   |   |   |   |   |   |   |   |   |   |   |
-|**RF18**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X  |   |   |   |   |   |   |   |   |   |   |   |   | |
-|**RF19**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   | X  |   |   |   |   |   |   |   |   |   |   | |
-|**RF20**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   | X  |   |   |   |   |   |   |   |   | |
-|**RF21**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |  X |   |   |   |   |   |   | |
-|**RF22**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   X |   |   |   |   | |
-|**RF23**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   | X  |   |   |   |   |   | |
-|**RF24**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |  X |   |   |   | |
-|**RF25**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | X |
-|**RF26**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   | X  |   |   | |
-|**RF27**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |  X |   | |
-|**RF28**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |  X | |
-|**RF29**|    |    |    |    |    |    |    |    |    |    |    |   |  X  |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | |
-
-# 9. Representação visual da matriz
-
-![Representação visual da matriz](http://i.imgur.com/tJAG8Tw.png)
+       
+|
+|UC01|UC02|UC03|UC04|UC05|UC06|UC07|UC08|UC09|UC10|UC11|UC12|UC13|UC14|UC15|UC16|UC17|UC18|UC19|UC20|UC21|UC22|UC23|UC24|UC25|UC26|UC27|UC28|UC29| UC30|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**RF01**|  X  |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |  | |
+|**RF02**|    |  X  |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF03**|    |    |  X  |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF04**|    |    |    |  X  |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF05**|    |    |    |    |  X  |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF06**|    |    |    |    |    |  X  |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF07**|    |    |    |    |    |    |  X  |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF08**|    |    |    |    |    |    |    |  X  |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF09**|    |    |    |    |    |    |    |    |  X  |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF10**|    |    |    |    |    |    |    |    |    |   X |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF11**|    |    |    |    |    |    |    |    |    |    |  X  |   |    |    |    |     |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF12**|    |    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF13**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   | X  |   |   |   |   |   |   |   |   |   |   | |
+|**RF14**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   | X  |   |   |   |   |   |   |   |   | |
+|**RF15**|    |    |    |    |    |    |    |    |    |    |    |   |    |  X  |    |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF16**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |  X  |    |   |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF17**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     | X  |   |   |   |   |   |   |   |   |   |   |   |   | |
+|**RF18**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |  X  |   |   |   |   |   |   |   |   |   |   |   |   | | |
+|**RF19**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   | X  |   |   |   |   |   |   |   |   |   |   | | |
+|**RF20**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   | X  |   |   |   |   |   |   |   |   | | |
+|**RF21**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |  X |   |   |   |   |   |   | | |
+|**RF22**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   X |   |   |   |   | | |
+|**RF23**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   | X  |   |   |   |   |   | | |
+|**RF24**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |  X |   |   |   | | |
+|**RF25**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | X | |
+|**RF26**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |     |   |   |   |   |   |   |   |   |   | X  |   |   | | |
+|**RF27**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |  X |   | | |
+|**RF28**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |  X | | |
+|**RF29**|    |    |    |    |    |    |    |    |    |    |    |   |  X  |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | | |
+|**RF30**|    |    |    |    |    |    |    |    |    |    |    |   |    |    |    |    |   |   |   |   |   |   |   |   |   |   |   |   | | X |
