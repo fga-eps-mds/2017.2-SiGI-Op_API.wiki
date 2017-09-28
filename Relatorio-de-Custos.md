@@ -22,8 +22,6 @@
 <img src="spi_cpi.png">
 </p>
 
-# 5. Considerações
-
-# 6. Planilha Completa de Custos
+# 5. Planilha Completa de Custos
 
 [Acesse neste link.](https://docs.google.com/spreadsheets/d/1e_GZA_nCEmMnUwbHmgmX05-s--wyNMVUSIuQrhcMxto/edit?usp=sharing)
