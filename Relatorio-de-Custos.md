@@ -19,7 +19,7 @@
 # 4. Gráfico IDC x IDP
 
 <p align="center">
-<img src="spi_cpi">
+<img src="spi_cpi.png">
 </p>
 
 # 5. Considerações
