@@ -51,6 +51,8 @@
 
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Custos)
 
+   - [Relatório de Custos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Relatorio-de-Custos)
+
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Plano-de-Gerenciamento-de-Qualidade)  
 
   - [Artefato PSM](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Artefato-PSM)  
