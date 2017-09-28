@@ -178,7 +178,7 @@ Além disso, é necessário que a aplicação mantenha a integridade com a reali
 </div>
 
 ## 3.8.2 HPE OneView
-<div align="justify"> O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do pdroduto acompanha a complexidade do projeto.
+<div align="justify"> O HPE OneView permite que você use um enfoque inovador para o gerenciamento de infraestrutura, com base em inteligência definida por software. Sua infraestrutura é moldada a partir das necessidades do cliente, assim o preço do produto acompanha a complexidade do projeto.
 
 <b>[Link para referência](https://www.hpe.com/br/pt/integrated-systems/software.html)</b>
 </div>
