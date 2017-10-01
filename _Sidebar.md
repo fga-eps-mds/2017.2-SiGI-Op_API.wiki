@@ -2,6 +2,20 @@
 
 <img src="logo_gigacandanga.png" alt="GigaCandanga logo">
 
+
+---
+
+**Sprints**
+
+* Sprint 0
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Sprint-0-planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Sprint-0-resultados)
+
+* Sprint 1
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Sprint-1-planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/Sprint-1-resultados)
+
+
 ---
 
 **Release 1**
