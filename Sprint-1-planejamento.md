@@ -34,7 +34,14 @@ Eduardo Lima | Desenvolvedor  |
 
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
- |  | | | |
+US01 |  | __8__ | | __Nova__ |
+US02 |  |  __8__ | | __Nova__|
+US03 |  |  __8__ || __Nova__|
+US08 |  |  __5__ || __Nova__ |
+US20 |  |  __5__ || __Nova__|
+US25 |  |  __5__ || __Nova__|
+
+__Total de pontos__: 39 pontos
 
 ### Critérios de aceitação
 
