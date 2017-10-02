@@ -8,10 +8,51 @@
 
 ## Reunião
 
+A reunião se deu na Universidade de Brasília - Campus Gama, no dia 01/10/2017, no horário de 09:00h às 12:20h.
+
 ## Papéis
+
+**Nome** | **Papel** |
+---------|------------|
+Gustavo Lopes | Scrum Master |
+Leonardo Lazarte | Product Owner |
+Mateus Andrade | Desenvolvedor  |
+Felipe Osório | Desenvolvedor  |
+Harrison Pedro | Desenvolvedor  |
+Guilherme Sant'Ana | Desenvolvedor  |
+Filipe Toyoshima | Desenvolvedor  |
+Andrew Lucas | Desenvolvedor  |
+Lucas Vitor | Desenvolvedor  |
+William Almeida | Desenvolvedor  |
+João Pedro | Desenvolvedor  |
+Gabriel Alves | Desenvolvedor  |
+Eduardo Lima | Desenvolvedor  |
 
 ## Backlog
 
 ## Pareamento
 
+* Gustavo Lopes e Mateus Andrade
+* Felipe Osório e William Almeida
+* Harrison Pedro e Guilherme Sant'Ana
+* Eduardo Lima e Gabriel Alves
+* Filipe Toyoshima e João Pedro
+* Lucas Vitor e Andrew Lucas
+
 ## Quadro de Presença
+
+
+**Nome** | **Presente?** |
+---------|------------|
+Gustavo Lopes | :white_check_mark: |
+Mateus Andrade | :x:  |
+Felipe Osório | :white_check_mark:  |
+Harrison Pedro | :white_check_mark:  |
+Guilherme Sant'Ana | :white_check_mark:  |
+Filipe Toyoshima | :white_check_mark:  |
+Andrew Lucas | :white_check_mark:  |
+Lucas Vitor | :white_check_mark:  |
+William Almeida | :white_check_mark: |
+João Pedro | :x:  |
+Gabriel Alves | :white_check_mark:  |
+Eduardo Lima | :white_check_mark:  |
