@@ -57,15 +57,14 @@ __Total de pontos__: 39 pontos
 
 **ID**| **Critérios de Aceitação**|
 ------------|------------|
-| US01 | |
-| US02 | |
-| US03 | |
-| US08 | |
-| US20 | |
-| US25 | |
+| US01 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar NoBreaks.</li> <li> O NoBreak deverá pertencer a um site previamente criado. </li> <li> As informações sobre um Nobreak devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul> |
+| US02 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Geradores.</li> <li> O Gerador deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
+| US03 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Geradores.</li> <li> O Gerador deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
+| US08 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Segmentos.</li> </ul> |
+| US20 | <ul><li> Apenas usuários logados poderão ver as páginas que envolvem gerenciamento de infraestrutura da rede.</li> <li> O usuário que não estiver logado, deverá ser redirecionado para a página de login caso tente acessar os dados da rede a partir da URL. </li> </ul>|
+| US25 | <ul><li> Ao cadastrar um DGO suas portas devem ser criadas automaticamente a partir do número de portas fornecidas no campo Nº de portas, todas com valores de disponibilidade falso, que representam que a porta está disponível.</li> <li> Após a criação das portas, essas serão mostradas quando o usuário selecionar um determinado DGO. </li> <li> O administrador/técnico poderar alterar o estado das portas quando for necessário para indicar que a mesma está sendo utilizada. </li> </ul> |
 
 ## Quadro de Presença
-
 
 **Nome** | **Presente?** |
 ---------|------------|
