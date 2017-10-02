@@ -10,6 +10,16 @@
 
 A reunião se deu na Universidade de Brasília - Campus Gama, no dia 01/10/2017, no horário de 09:00h às 12:20h.
 
+## Pareamento estabelecido
+
+* Gustavo Lopes e Mateus Andrade
+* Felipe Osório e William Almeida
+* Harrison Pedro e Guilherme Sant'Ana
+* Eduardo Lima e Gabriel Alves
+* Filipe Toyoshima e João Pedro
+* Lucas Vitor e Andrew Lucas
+
+
 ## Papéis
 
 **Nome** | **Papel** |
@@ -53,15 +63,6 @@ __Total de pontos__: 39 pontos
 | US08 | |
 | US20 | |
 | US25 | |
-
-## Pareamento
-
-* Gustavo Lopes e Mateus Andrade
-* Felipe Osório e William Almeida
-* Harrison Pedro e Guilherme Sant'Ana
-* Eduardo Lima e Gabriel Alves
-* Filipe Toyoshima e João Pedro
-* Lucas Vitor e Andrew Lucas
 
 ## Quadro de Presença
 
