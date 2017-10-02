@@ -47,7 +47,12 @@ __Total de pontos__: 39 pontos
 
 **ID**| **Critérios de Aceitação**|
 ------------|------------|
-| | |
+| US01 | |
+| US02 | |
+| US03 | |
+| US08 | |
+| US20 | |
+| US25 | |
 
 ## Pareamento
 
