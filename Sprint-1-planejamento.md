@@ -28,7 +28,19 @@ João Pedro | Desenvolvedor  |
 Gabriel Alves | Desenvolvedor  |
 Eduardo Lima | Desenvolvedor  |
 
-## Backlog
+## Backlog da Sprint
+
+### Histórias Selecionadas
+
+**ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
+---------|------------|------------|------------|------------|
+ |  | | | |
+
+### Critérios de aceitação
+
+**ID**| **Critérios de Aceitação**|
+------------|------------|
+| | |
 
 ## Pareamento
 
