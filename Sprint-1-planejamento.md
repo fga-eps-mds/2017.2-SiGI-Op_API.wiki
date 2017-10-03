@@ -49,7 +49,7 @@ US02 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e 
 US03 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Switches com o objetivo de manter a base de dados consistente. |  __8__ | __Eduardo Lima e Gabriel Alves__ | __Nova__|
 US08 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Segmentos com o objetivo de manter a base de dados consistente. |  __5__ | __Lucas Vitor e Andrew Lucas__ | __Pendência__ |
 US20 | Eu como administrador quero que apenas usuários cadastrados possam acessar as páginas relacionadas a infra-estrutura da rede, com o objetivo de manter sigilo em relação a tais dados. |  __5__ | __Mateus Andrade e Gustavo Lopes__ | __Nova__|
-US25 | Eu como administrador/técnico quero que as portas pertencentes a um DGO sejam criadas automaticamente,com o objetivo de evitar o trabalho de digitar o número de portas existentes e seus dados de forma manual. |  __5__ || __Nova__|
+US25 | Eu como administrador/técnico quero que as portas pertencentes a um DGO sejam criadas automaticamente,com o objetivo de evitar o trabalho de digitar o número de portas existentes e seus dados de forma manual. |  __5__ | __Filipe Toyoshima e João Pedro__ | __Nova__|
 TS02 | Realização de deploy contínuo. |  __5__ |__Mateus Andrade e Gustavo Lopes__| __Nova__|
 
 __Total de pontos__: 44 pontos
