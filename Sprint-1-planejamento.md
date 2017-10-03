@@ -47,7 +47,7 @@ Eduardo Lima | Desenvolvedor  |
 US01 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Nobreaks com o objetivo de manter a base de dados consistente.  | __8__ | __Felipe Osório e William Almeida__| __Nova__ |
 US02 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Geradores com o objetivo de manter a base de dados consistente. |  __8__ | __Harrison Pedro e Guilherme Sant'Ana__ | __Nova__|
 US03 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Switches com o objetivo de manter a base de dados consistente. |  __8__ | __Eduardo Lima e Gabriel Alves__ | __Nova__|
-US08 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Segmentos com o objetivo de manter a base de dados consistente. |  __5__ |  | __Pendência__ |
+US08 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Segmentos com o objetivo de manter a base de dados consistente. |  __5__ | __Lucas Vitor e Andrew Lucas__ | __Pendência__ |
 US20 | Eu como administrador quero que apenas usuários cadastrados possam acessar as páginas relacionadas a infra-estrutura da rede, com o objetivo de manter sigilo em relação a tais dados. |  __5__ | __Mateus Andrade e Gustavo Lopes__ | __Nova__|
 US25 | Eu como administrador/técnico quero que as portas pertencentes a um DGO sejam criadas automaticamente,com o objetivo de evitar o trabalho de digitar o número de portas existentes e seus dados de forma manual. |  __5__ || __Nova__|
 TS02 | Realização de deploy contínuo. |  __5__ |__Mateus Andrade e Gustavo Lopes__| __Nova__|
