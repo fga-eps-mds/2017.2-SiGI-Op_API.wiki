@@ -50,9 +50,11 @@ US03 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e 
 US08 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Segmentos com o objetivo de manter a base de dados consistente. |  __5__ | __Lucas Vitor e Andrew Lucas__ | __Pendência__ |
 US20 | Eu como administrador quero que apenas usuários cadastrados possam acessar as páginas relacionadas a infra-estrutura da rede, com o objetivo de manter sigilo em relação a tais dados. |  __5__ | __Mateus Andrade e Gustavo Lopes__ | __Nova__|
 US25 | Eu como administrador/técnico quero que as portas pertencentes a um DGO sejam criadas automaticamente,com o objetivo de evitar o trabalho de digitar o número de portas existentes e seus dados de forma manual. |  __5__ | __Filipe Toyoshima e João Pedro__ | __Nova__|
-TS02 | Realização de deploy contínuo. |  __5__ |__Mateus Andrade e Gustavo Lopes__| __Nova__|
+TS02 | Eu como desenvolvedor quero manter o deploy contínuo da aplicação. |  __5__ |__Mateus Andrade e Gustavo Lopes__| __Nova__|
+TS03 | Eu como desenvolvedor desejo que os arquivos do front-end sejam componetizados de forma que a leitura esteja facilitada. |  __5__ | | __Nova__|
+TS04 | Eu como desenvolvedor preciso que o Docker esteja configurado de forma a manter os ambientes de desenvolvimento padronizados. |  __3__ || __Nova__|
 
-__Total de pontos__: 44 pontos
+__Total de pontos__: 52 pontos
 
 ### Critérios de aceitação
 
