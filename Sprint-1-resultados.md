@@ -29,6 +29,8 @@ __Pontos entregues: 23/49__
 
 ## Retrospectiva
 
+![Quadro de Retrospectiva](https://i.imgur.com/ZXYdGse.png)
+
 ## EVM
 
 ## Quadro de presença das Dailies
