@@ -27,9 +27,21 @@ __Pontos entregues: 23/49__
 
 ## Velocity
 
+![Velocity](https://i.imgur.com/gmxjEnL.png)
+
+O velocity da Sprint 1 foi de 23 pontos, a evolução desse valor vai ser visualizado ao decorrer das sprints futuras.
+
 ## Retrospectiva
 
 ![Quadro de Retrospectiva](https://i.imgur.com/ZXYdGse.png)
+
+### Ações tomadas
+
+* Em relação a demora para iniciar tarefas ,durante a sprint review, foi-se discutido a importância de iniciar as tarefas mais cedos, e já foi alertado para o Scrum Master tomar atitudes de forma que a equipe se concientize de forma a codificar e resolver as Issues levantadas para entrega ou reconhecimento de problemas de forma antecipada. 
+
+* Em relação a dificuldade com componetização, testes de front-end e as pendências(refletidas apenas nas tarefas de front-end), foi-se decidido aumentar a quantidade de estudo e buscar voluntários que entendem melhor de VueJS para dar dicas sobre essas dificuldades. 
+
+* Em relação a comunicação com o PO, foi proposto o envio de relatórios semanais, além de um encontro presencial semanal na sede da GigaCandanga.
 
 ## EVM
 
