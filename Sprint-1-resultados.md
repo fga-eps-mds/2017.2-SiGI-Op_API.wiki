@@ -43,8 +43,6 @@ O velocity da Sprint 1 foi de 23 pontos, a evolução desse valor vai ser visual
 
 * Em relação a comunicação com o PO, foi proposto o envio de relatórios semanais, além de um encontro presencial semanal na sede da GigaCandanga.
 
-## EVM
-
 ## Quadro de presença das Dailies
 
 **Integrante / Dia** | **02/10** | **03/10** | **04/10** | **05/10** | **06/10** | **07/10** | **08/10**
