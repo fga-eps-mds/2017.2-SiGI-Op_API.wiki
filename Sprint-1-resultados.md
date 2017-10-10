@@ -6,7 +6,27 @@
 
 # Resultados da Sprint 1
 
-A seguir está descrito os quadros em relação as histórias planejadas para a Sprint, onde algumas histórias foram quebradas em tarefas de back-end e front-end.
+
+## Quadro de presença das Dailies
+
+**Integrante / Dia** | **02/10** | **03/10** | **04/10** | **05/10** | **06/10** | **07/10** | **08/10**
+---------|---|---|---|---|---|---|---
+Gustavo Lopes | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:white_check_mark: |
+Harrison Pedro | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:|:white_check_mark: |:x: |
+Guilherme Sant'Ana | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: | :x:|:x: | :white_check_mark:|
+Felipe Osório | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :x:| :white_check_mark:|
+Mateus Andrade | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: |:white_check_mark: |:x: |:x: |
+Filipe Toyoshima | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:| :white_check_mark:|
+Gabriel Alves | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: | :white_check_mark: |:x: |:x: |
+Lucas Vitor | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:x: |
+Andrew Lucas | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:| :white_check_mark: |
+Eduardo Lima | :white_check_mark:  |:white_check_mark: |:white_check_mark:  |:white_check_mark: |:white_check_mark: | :white_check_mark:| :x:|
+João Pedro | :white_check_mark:  | :white_check_mark:| :white_check_mark: |:white_check_mark: |:white_check_mark: |:white_check_mark: |:x: |
+William Almeida | :white_check_mark:  | :white_check_mark: | :white_check_mark: |:white_check_mark: | :white_check_mark:|:white_check_mark: | :white_check_mark:|
+
+## Status das Histórias de usuário planejadas
+
+A seguir estão descritos os quadros em relação as histórias planejadas para a Sprint, onde algumas histórias foram quebradas em tarefas de back-end e front-end.
 
 **Histórias de Usuário** | **Status** |
 ---------|------------|
@@ -43,19 +63,14 @@ O velocity da Sprint 1 foi de 23 pontos, a evolução desse valor vai ser visual
 
 * Em relação a comunicação com o PO, foi proposto o envio de relatórios semanais, além de um encontro presencial semanal na sede da GigaCandanga.
 
-## Quadro de presença das Dailies
+## Cobertura de Testes
 
-**Integrante / Dia** | **02/10** | **03/10** | **04/10** | **05/10** | **06/10** | **07/10** | **08/10**
----------|---|---|---|---|---|---|---
-Gustavo Lopes | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:white_check_mark: |
-Harrison Pedro | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:|:white_check_mark: |:x: |
-Guilherme Sant'Ana | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: | :x:|:x: | :white_check_mark:|
-Felipe Osório | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :x:| :white_check_mark:|
-Mateus Andrade | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: |:white_check_mark: |:x: |:x: |
-Filipe Toyoshima | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:| :white_check_mark:|
-Gabriel Alves | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: | :white_check_mark: |:x: |:x: |
-Lucas Vitor | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:x: |
-Andrew Lucas | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:| :white_check_mark: |
-Eduardo Lima | :white_check_mark:  |:white_check_mark: |:white_check_mark:  |:white_check_mark: |:white_check_mark: | :white_check_mark:| :x:|
-João Pedro | :white_check_mark:  | :white_check_mark:| :white_check_mark: |:white_check_mark: |:white_check_mark: |:white_check_mark: |:x: |
-William Almeida | :white_check_mark:  | :white_check_mark: | :white_check_mark: |:white_check_mark: | :white_check_mark:|:white_check_mark: | :white_check_mark:|
+Foi proposto que para se obter um produto de qualidade, a cobertura de testes tem que estar acima de 90%. Abaixo estão descritos os relatórios da ferramenta Coveralls em relação aos repositórios de front-end e back-end.
+
+A cobertura do back-end está em 100%, a facilidade na realização das tarefas desse repositório facilitou atingir tal objetivo.
+
+![Coveralls API](https://i.imgur.com/DohSU55.png)
+
+A cobertura do front-end está abaixo de 5%, o que é o mesmo valor desde a Relase 01, isso se deve a dificuldade em realizar os testes com a tecnologia como foi discutido no quadro de retrospectiva da sprint, além de que nenhuma tarefa de front-end foi entregue nessa sprint. O objetivo é melhorar esse aspecto compensando essas dívidas técnicas nas próximas sprints.
+
+![Coveralls Front-end](https://i.imgur.com/x3h4GZm.png)
