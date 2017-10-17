@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 16/10/2017 | 0.1      | Quadro de presença e estrutura do documento | Felipe Osório
+17/10/2017 | 0.2      | Status das Histórias, Burndown, Velocity, Retrospectiva e Cobertura de testes | Felipe Osório
 
 # Resultados da Sprint 1
 
