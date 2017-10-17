@@ -49,4 +49,6 @@ __Pontos entregues: 28/37__
 
 ## Retrospectiva
 
+![Retrospectiva](https://i.imgur.com/1nxOcjz.png)
+
 ## Cobertura de Testes
