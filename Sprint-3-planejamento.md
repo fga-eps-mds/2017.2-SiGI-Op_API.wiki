@@ -44,25 +44,25 @@ Eduardo Lima | Desenvolvedor  |
 
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
-US03 | Testar front end de Switches.  | __5__ | | __Nova__ |
-US07 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Fibras Oticas com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
+US03 | Testar front end de Switches.  | __5__ | | __Pendência__ |
 US011 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Cabos de Acesso com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 US14 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Jumpers com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
+TS01 | Eu, como desenvolvedor desejo validar os campos dos inputs das funcionalidades já existentes.  |  __3__ | | __Pendência__|
 TS02 | Eu como desenvolvedor quero integrar o front-end ao deploy continuo. |  __3__ | __Mateus Andrade e Felipe Osorio__| __Pendência__|
 TS05 | Eu como desenvolvedor desejo que os todos os arquivos ja criados do front-end sejam componentizados de forma que estejam padronizados. |  __5__ | __Guilherme Sant'Ana e Filipe Toyoshima__ | __Pendência__|
 
-__Total de pontos__: 37 pontos
+__Total de pontos__: 35 pontos
 
 ### Critérios de aceitação
 
 **ID**| **Critérios de Aceitação**|
 ------------|------------|
 | US03 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Switches.</li> <li> O Switch deverá pertencer a um site previamente criado. </li> <li> As informações sobre um Switch devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul> |
-| US07 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Fibras Oticas.</li> <li> O Fibras Oticas deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
-| US03 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Geradores.</li> <li> O Gerador deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
-| US08 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Segmentos.</li> </ul> |
-| US20 | <ul><li> Apenas usuários logados poderão ver as páginas que envolvem gerenciamento de infraestrutura da rede.</li> <li> O usuário que não estiver logado, deverá ser redirecionado para a página de login caso tente acessar os dados da rede a partir da URL. </li> </ul>|
-| US25 | <ul><li> Ao cadastrar um DGO suas portas devem ser criadas automaticamente a partir do número de portas fornecidas no campo Nº de portas, todas com valores de disponibilidade falso, que representam que a porta está disponível.</li> <li> Após a criação das portas, essas serão mostradas quando o usuário selecionar um determinado DGO. </li> <li> O administrador/técnico poderar alterar o estado das portas quando for necessário para indicar que a mesma está sendo utilizada. </li> </ul> |
+| US11 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Cabos de acesso.</li> <li> O Cabo de acesso deverá pertencer a um Site e DGO previamente criados. </li> <li> As informações sobre um Cabos de acesso devem ser todas apresentadas de forma que também seja detalhado dados de seu Site e DGO. </li> </ul>|
+| US14 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Jumpers.</li> <li> O Jumper deverá pertencer a duas portas DGO's previamente criadas. </li> <li> As informações sobre um Jumper devem ser todas apresentadas de forma que também seja detalhado dados dos seus DGO's. </li> </ul>|
+| TS01 | <ul><li>Todos os tipos de campo texto e numérico devem ser validados, considerando seus limites máximos, mínimos e campo vazio. </li> <li> Todos os campos que são considerados únicos, não poderão ser salvos com valores repetidos no banco. </li> </ul>|
+| TS02 | <ul><li> Haja integração com o deploy do backend com o do fronted. </li> </ul> |
+| TS05 | <ul><li> Todos os componentes estejam padronizados com a modularização dos mesmos. </li> </ul> |
 
 ## Quadro de Presença
 
