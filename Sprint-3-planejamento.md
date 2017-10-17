@@ -44,7 +44,7 @@ Eduardo Lima | Desenvolvedor  |
 
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
-US03 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Switches com o objetivo de manter a base de dados consistente.  | __5__ | | __Nova__ |
+US03 | Testar front end de Switches.  | __5__ | | __Nova__ |
 US07 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Fibras Oticas com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 US011 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Cabos de Acesso com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 US14 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Jumpers com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
@@ -57,8 +57,8 @@ __Total de pontos__: 37 pontos
 
 **ID**| **Critérios de Aceitação**|
 ------------|------------|
-| US01 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar NoBreaks.</li> <li> O NoBreak deverá pertencer a um site previamente criado. </li> <li> As informações sobre um Nobreak devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul> |
-| US02 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Geradores.</li> <li> O Gerador deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
+| US03 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Switches.</li> <li> O Switch deverá pertencer a um site previamente criado. </li> <li> As informações sobre um Switch devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul> |
+| US07 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Fibras Oticas.</li> <li> O Fibras Oticas deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
 | US03 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Geradores.</li> <li> O Gerador deverá pertencer a um Site previamente criado. </li> <li> As informações sobre um Gerador devem ser todas apresentadas de forma que também seja detalhado dados de seu Site. </li> </ul>|
 | US08 | <ul><li>O administrador/técnico deverá ser capaz de criar/editar/selecionar/deletar Segmentos.</li> </ul> |
 | US20 | <ul><li> Apenas usuários logados poderão ver as páginas que envolvem gerenciamento de infraestrutura da rede.</li> <li> O usuário que não estiver logado, deverá ser redirecionado para a página de login caso tente acessar os dados da rede a partir da URL. </li> </ul>|
