@@ -52,3 +52,11 @@ __Pontos entregues: 28/37__
 ![Retrospectiva](https://i.imgur.com/1nxOcjz.png)
 
 ## Cobertura de Testes
+
+A cobertura de testes do backend permance em 100%.
+
+![BackEnd](https://imgur.com/z19JB9j.png)
+
+A cobertura de testes do front aumentou pois foi possível realizar o teste das requisições GET, mas somente foram testado nesse quesito os componentes que foram desenvolvidos durante essa sprint.
+
+![FrontEnd](https://imgur.com/9OmLVNf.png)
