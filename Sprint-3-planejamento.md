@@ -44,14 +44,14 @@ Eduardo Lima | Desenvolvedor  |
 
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
-US06 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover GBICs com o objetivo de manter a base de dados consistente.  | __8__ | | __Nova__ |
+US03 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Switches com o objetivo de manter a base de dados consistente.  | __5__ | | __Nova__ |
 US07 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Fibras Oticas com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 US011 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Cabos de Acesso com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
-US14 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Jumpers com o objetivo de manter a base de dados consistente. |  __5__ |  | __Nova__|
+US14 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Jumpers com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 TS02 | Eu como desenvolvedor quero integrar o front-end ao deploy continuo. |  __3__ | __Mateus Andrade e Felipe Osorio__| __Pendência__|
-TS05 | Eu como desenvolvedor desejo que os todos os arquivos ja criados do front-end sejam componentizados de forma que estejam padronizados. |  __5__ | __Harrison Pedro e Joao Pedro__ | __Pendência__|
+TS05 | Eu como desenvolvedor desejo que os todos os arquivos ja criados do front-end sejam componentizados de forma que estejam padronizados. |  __5__ | __Guilherme Sant'Ana e Filipe Toyoshima__ | __Pendência__|
 
-__Total de pontos__: 40 pontos
+__Total de pontos__: 37 pontos
 
 ### Critérios de aceitação
 
