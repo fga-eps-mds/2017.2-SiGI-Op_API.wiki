@@ -25,9 +25,27 @@ William Almeida | :white_check_mark:  | :x: | :white_check_mark: |:white_check_m
 
 ## Status das Histórias de usuário planejadas
 
+A seguir estão descritos os quadros em relação as histórias planejadas para a Sprint.
+
+**Histórias de Usuário** | **Status** |
+---------|------------|
+US01 | <ul> <li> Front-end: __Concluído__</li> </ul>     |
+US02 | <ul> <li> Front-end: __Concluído__</li> </ul>      |
+US08 | <ul> <li> Front-end: __Concluído__</li> </ul>    |
+US09 | <ul> <li> Back-end: __Concluído__ </li> <li> Front-end: __Concluído__</li> </ul>      |
+US27 | <ul> <li> Back-end: __Concluído__ </li> <li> Front-end: __Concluído__</li> </ul>      |
+US25 | <ul> <li> __Não Concluído__ </li> </ul> |
+US23 | <ul> <li> __Não Concluído__ </li> </ul> |
+
+__Pontos entregues: 28/37__
+
 ## Burndown
 
+![Burndown](https://i.imgur.com/bnw5q8Q.png)
+
 ## Velocity
+
+![Velocity](https://i.imgur.com/D7MWbF3.png)
 
 ## Retrospectiva
 
