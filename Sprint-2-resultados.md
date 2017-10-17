@@ -36,7 +36,7 @@ US08 | <ul> <li> Front-end: __Concluído__</li> </ul>    |
 US09 | <ul> <li> Back-end: __Concluído__ </li> <li> Front-end: __Concluído__</li> </ul>      |
 US27 | <ul> <li> Back-end: __Concluído__ </li> <li> Front-end: __Concluído__</li> </ul>      |
 US25 | <ul> <li> __Não Concluído__ </li> </ul> |
-US23 | <ul> <li> __Não Concluído__ </li> </ul> |
+TS02 | <ul> <li> __Não Concluído__ </li> </ul> |
 
 __Pontos entregues: 28/37__
 
