@@ -45,7 +45,7 @@ Eduardo Lima | Desenvolvedor  |
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
 US03 | Testar front end de Switches.  | __5__ | | __Pendência__ |
-US011 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Cabos de Acesso com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
+US011 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Cabos de Acesso com o objetivo de manter a base de dados consistente. |  __8__ | __Harrison Pedro e Joao Pedro__  | __Nova__|
 US14 | Eu como administrador/técnico desejo cadastrar, selecionar, atualizar e remover Jumpers com o objetivo de manter a base de dados consistente. |  __8__ |  | __Nova__|
 TS01 | Eu, como desenvolvedor desejo validar os campos dos inputs das funcionalidades já existentes.  |  __3__ | | __Pendência__|
 TS02 | Eu como desenvolvedor quero integrar o front-end ao deploy continuo. |  __3__ | __Mateus Andrade e Felipe Osorio__| __Pendência__|
