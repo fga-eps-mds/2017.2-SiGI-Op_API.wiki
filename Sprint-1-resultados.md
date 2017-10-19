@@ -68,9 +68,9 @@ O velocity da Sprint 1 foi de 23 pontos, a evolução desse valor vai ser visual
 
 Foi proposto que para se obter um produto de qualidade, a cobertura de testes tem que estar acima de 90%. Abaixo estão descritos os relatórios da ferramenta Coveralls em relação aos repositórios de front-end e back-end.
 
-A cobertura do back-end está em 100%, a facilidade na realização das tarefas desse repositório facilitou atingir tal objetivo.
+A cobertura do back-end está em 66%, faltando testar apenas as models presents nos apps.
 
-![Coveralls API](https://i.imgur.com/DohSU55.png)
+![Cobertura API](https://i.imgur.com/ZDFQhRh.jpg)
 
 A cobertura do front-end está abaixo de 5%, o que é o mesmo valor desde a Relase 01, isso se deve a dificuldade em realizar os testes com a tecnologia como foi discutido no quadro de retrospectiva da sprint, além de que nenhuma tarefa de front-end foi entregue nessa sprint. O objetivo é melhorar esse aspecto compensando essas dívidas técnicas nas próximas sprints.
 
