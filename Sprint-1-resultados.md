@@ -12,7 +12,7 @@
 
 **Integrante / Dia** | **02/10** | **03/10** | **04/10** | **05/10** | **06/10** | **07/10** | **08/10**
 ---------|---|---|---|---|---|---|---
-Gustavo Lopes | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:white_check_mark: |
+Gustavo Lopes | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark: ark:|:white_check_mark: |
 Harrison Pedro | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:|:white_check_mark: |:x: |
 Guilherme Sant'Ana | :white_check_mark:  |:white_check_mark: | :white_check_mark: |:white_check_mark: | :x:|:x: | :white_check_mark:|
 Felipe Osório | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :x:| :white_check_mark:|
@@ -70,7 +70,7 @@ Foi proposto que para se obter um produto de qualidade, a cobertura de testes te
 
 A cobertura do back-end está em 66%, faltando testar apenas as models presents nos apps.
 
-![Cobertura API](https://i.imgur.com/ZDFQhRh.jpg)
+![Cobertura API](https://i.imgur.com/KCaFQQL.png)
 
 A cobertura do front-end está abaixo de 5%, o que é o mesmo valor desde a Relase 01, isso se deve a dificuldade em realizar os testes com a tecnologia como foi discutido no quadro de retrospectiva da sprint, além de que nenhuma tarefa de front-end foi entregue nessa sprint. O objetivo é melhorar esse aspecto compensando essas dívidas técnicas nas próximas sprints.
 
