@@ -14,9 +14,9 @@ A reunião se deu na Universidade de Brasília - Campus Gama, no dia 23/10/2017,
 
 * Eduardo Lima e Lucas Vitor
 * Harrison Pedro e Filipe Toyoshima
-* Felipe Osorio e Guilherme Sant'Ana
+* Felipe Osório e Guilherme Sant'Ana
 * Mateus Andrade e William Almeida
-* Andrew Lucas e Joao Pedro
+* Andrew Lucas e João Pedro
 * Gustavo Lopes e Gabriel Alves 
 
 ## Papéis
