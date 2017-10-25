@@ -5,7 +5,7 @@
 16/10/2017 | 0.1      | Quadro de presença e estrutura do documento | Felipe Osório
 17/10/2017 | 0.2      | Status das Histórias, Burndown, Velocity, Retrospectiva e Cobertura de testes | Felipe Osório
 
-# Resultados da Sprint 1
+# Resultados da Sprint 2
 
 ## Quadro de presença das Dailies
 
