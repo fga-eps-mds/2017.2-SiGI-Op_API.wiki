@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 25/10/2017 | 0.1      | Inicio do documento | Harrison Pedro
+25/10/2017 | 0.2      | Retrospectiva | Harrison Pedro
 
 # Resultados da Sprint 3
 
@@ -51,7 +52,7 @@ __Pontos entregues: 30/44__ <p align = "justify">Foi planejado inicialmente para
 
 ## Retrospectiva
 
-![Retrospectiva]()
+![Retrospectiva](https://i.imgur.com/JtLCPVJ.png)
 
 ## Cobertura de Testes
 
