@@ -61,8 +61,6 @@ __Total de pontos__: 29 pontos
 | US32 | <ul><li> Cada elemento da rede deve estar posicionado na sua localização real </li> </ul> |
 | US34 | <ul><li> Deverão estar representadas no mapa as devidas conexões entre os componentes da mesma forma que as redes físicas</li> </ul> |
 
- com . Este mapa deverá estar exposto na tela após o login do usuário. </li> </ul> |
-
 ## Quadro de Presença
 
 **Nome** | **Presente?** |
