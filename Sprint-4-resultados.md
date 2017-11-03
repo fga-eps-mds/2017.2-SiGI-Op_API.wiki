@@ -43,7 +43,7 @@ __Pontos entregues: 8/29__ <p align = "justify">Foi planejado inicialmente para 
 
 ## Velocity
 
-![Velocity](https://github.com/SiGI-Op/imagens/blob/master/velocity4.png)
+![Velocity](https://github.com/SiGI-Op/imagens/blob/master/svelocity4.png)
 
 ## Retrospectiva
 
