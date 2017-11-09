@@ -44,8 +44,7 @@ Eduardo Lima | Desenvolvedor  |
 **ID** | **História** | **Pontuação** | **Responsáveis** | **Status** |
 ---------|------------|------------|------------|------------|
 US 38 | Eu como administrador desejo cadastrar grupos novos de usuários para separar por papéis | __5__ | __Guilherme Sant'Ana e Willian Silva__ | __Nova__
-US 37 | Eu como usuário desejo uma fonte maior para melhor visualizar as informações no SiGI-Op | __1__ |
-__Felipe Osório e Lucas Vitor__ | __Nova__
+US 37 | Eu como usuário desejo uma fonte maior para melhor visualizar as informações no SiGI-Op | __1__ | __Felipe Osório e Lucas Vitor__ | __Nova__
 US 32 | Eu como usuário desejo ver os componentes da rede GigaCandanga em um mapa para melhor visualizar a estrutura da rede| __8__ | __Harrison e Andrew__ | __Pendência__
 US 36 | Eu como usuário desejo receber a resposta das minhas requisiçôes de maneira paginada para recebê-las com o tempo adequado | __3__ |__Gustavo e Gabriel__ | __Nova__
 US 35 | Eu como usuário desejo ter o campo de busca em todas as tabelas para que seja possível buscar os elementos | __3__ | __Eduardo e João__ | __Nova__
