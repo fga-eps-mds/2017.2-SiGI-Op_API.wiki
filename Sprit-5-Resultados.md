@@ -11,17 +11,17 @@
 **Integrante / Dia** | **31/10** | **01/11** | **02/11** | **03/11** | **04/11** | **05/11** | **06/11**
 ---------|---|---|---|---|---|---|---
 Gustavo Lopes | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:white_check_mark: |
-Harrison Pedro | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:|:x: |:white_check_mark: |
-Guilherme Sant'Ana | :x: |:x: | :white_check_mark: |:white_check_mark:| :white_check_mark:|:white_check_mark: | :x:|
-Felipe Osório | :x:  |:white_check_mark: | :x: | :white_check_mark:| :white_check_mark:| :x:| :white_check_mark:|
-Mateus Andrade | :x:  |:white_check_mark: | :x: |:white_check_mark:|:x: |:x: |:x:|
+Harrison Pedro | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :x: | :white_check_mark:| :x: | :white_check_mark: |
+Guilherme Sant'Ana | :x: | :x: | :white_check_mark: |:white_check_mark:| :white_check_mark:|:white_check_mark: | :white_check_mark: |
+Felipe Osório | :x:  | :x: | :x: | :white_check_mark:| :white_check_mark:| :x:| :white_check_mark:|
+Mateus Andrade | :x:  |:white_check_mark: | :x: |:white_check_mark:| :white_check_mark: | :x: | :white_check_mark: |
 Filipe Toyoshima | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:| :white_check_mark:|
-Gabriel Alves | :x:  |:x: | :x: |:white_check_mark: | :white_check_mark: |:x: |:white_check_mark: |
+Gabriel Alves | :x:  |:x: | :x: |:white_check_mark: | :white_check_mark: | :x: |:white_check_mark: |
 Lucas Vitor | :white_check_mark:  | :white_check_mark:| :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark:|:white_check_mark: |
-Andrew Lucas | :x:  |:white_check_mark: | :x: | :white_check_mark:| :white_check_mark:| :x:| :x: |
-Eduardo Lima | :white_check_mark:  |:white_check_mark: |:white_check_mark:  |:white_check_mark: |:white_check_mark: | :x:| :x:|
-João Pedro | :x:  | :x: | :white_check_mark: |:white_check_mark: |:x: |:x: |:x: |
-William Almeida | :x: | :white_check_mark: | :x: |:white_check_mark: | :x:|:white_check_mark:| :white_check_mark:|
+Andrew Lucas | :white_check_mark:  |:white_check_mark: | :white_check_mark: | :white_check_mark:| :white_check_mark:| :white_check_mark: | :white_check_mark: |
+Eduardo Lima | :white_check_mark:  |:white_check_mark: |:white_check_mark:  |:white_check_mark: |:white_check_mark: | :white_check_mark: | :white_check_mark: |
+João Pedro | :x:  | :x: | :white_check_mark: |:white_check_mark: | :x: |:x: | :x: |
+William Almeida | :white_check_mark: | :x: | :white_check_mark: |:white_check_mark: | :x: |:white_check_mark:| :white_check_mark:|
 
 ## Status das Histórias de usuário planejadas
 
