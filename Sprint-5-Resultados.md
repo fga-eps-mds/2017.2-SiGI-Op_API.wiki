@@ -40,8 +40,96 @@ __Pontos entregues: 14/23__
 
 ## Burndown
 
+<img src="burndown_sprint5.png" alt="Burndown Sprint 5">
+
 ## Velocity
+
+<img src="velocity_sprint5.png" alt="Velocity Sprint 5">
 
 ## Retrospectiva
 
+### Pontos positivos:
+
+- Comunicação com o cliente
+- Comunicação da equipe
+- Melhoria em relação a sprint passada
+
+### Pontos negativos:
+
+- A equipe não está trabalhando 10 horas
+- Dificuldades com pareamento
+- Histórias complexas
+- Histórias não concluídas
+- Deploy
+- Projeto desandando
+- Modelo Entitade - Relacionamento errado
+- Simpósio de segurança
+- Requisitos errados
+
+### Pontos a melhorar:
+
+- Levar o projeto a sério, temos cliente real!
+- Implementar testes de aceitação
+- Mais reuniões presenciais da equipe
+- Continuação de pareamento a histórias incompletas
+- Marcar reunião com o técnico da GigaCandanga
+
 ## Cobertura de testes
+
+A Sprint terminou com 66% de cobertura de testes na API, houve um aumento não muito significativo devido a US 38 utilizar recursos padrões de usuário providos pelo framework.
+
+```
+Name                                           Stmts   Miss  Cover
+------------------------------------------------------------------
+dgo/__init__.py                                    0      0   100%
+dgo/admin.py                                       0      0   100%
+dgo/migrations/0001_initial.py                     7      0   100%
+dgo/migrations/__init__.py                         0      0   100%
+dgo/models.py                                     24     24     0%
+dgo/serializers.py                                25      0   100%
+dgo/views.py                                      19      0   100%
+gbic/__init__.py                                   0      0   100%
+gbic/admin.py                                      0      0   100%
+gbic/models.py                                     7      7     0%
+gbic/serializers.py                               10      0   100%
+gbic/views.py                                      9      0   100%
+ipa/__init__.py                                    0      0   100%
+ipa/admin.py                                       0      0   100%
+ipa/migrations/0001_initial.py                     8      0   100%
+ipa/migrations/__init__.py                         0      0   100%
+ipa/models.py                                     49     49     0%
+ipa/serializers.py                                54      0   100%
+ipa/views.py                                      56      0   100%
+sigi_op/__init__.py                                0      0   100%
+sigi_op/serializers.py                            16      0   100%
+sigi_op/settings.py                               28     28     0%
+technical_reserve/__init__.py                      0      0   100%
+technical_reserve/admin.py                         1      1     0%
+technical_reserve/migrations/0001_initial.py       6      0   100%
+technical_reserve/migrations/__init__.py           0      0   100%
+technical_reserve/models.py                        7      7     0%
+technical_reserve/serializers.py                   6      0   100%
+technical_reserve/views.py                         7      0   100%
+underground_box/__init__.py                        0      0   100%
+underground_box/admin.py                           0      0   100%
+underground_box/migrations/0001_initial.py         7      0   100%
+underground_box/migrations/__init__.py             0      0   100%
+underground_box/models.py                         13     13     0%
+underground_box/serializers.py                    15      0   100%
+underground_box/views.py                          10      0   100%
+------------------------------------------------------------------
+TOTAL                                            384    129    66%
+----------------------------------------------------------------------
+Ran 34 tests in 0.156s
+```
+
+O projeto do front-end terminou com 38% de cobertura, mesma taxa da sprint anterior.
+
+```
+=============================== Coverage summary ===============================
+Statements   : 40% ( 96/240 )
+Branches     : 11.11% ( 2/18 )
+Functions    : 28% ( 7/25 )
+Lines        : 40% ( 96/240 )
+================================================================================
+```
