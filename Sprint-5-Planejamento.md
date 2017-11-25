@@ -4,7 +4,7 @@
 ---------|------------|---------------|---------------
 30/10/2017 | 0.1      | Introdução ao documento | Mateus Andrade
 
-# Sprint 4
+# Sprint 5
 
 ## Reunião
 
