@@ -4,7 +4,7 @@
 ---------|------------|---------------|---------------
 07/11/2017 | 0.1      | Inicio do documento | Mateus Andrade
 
-# Resultados da Sprint 4
+# Resultados da Sprint 5
 
 ## Quadro de presença das Dailies
 
