@@ -5,7 +5,7 @@
 16/11/2017 | 0.1      | Introdução do documento | Andrew Lucas
 19/11/2017 | 0.2      | Finalização do documento | Andrew Lucas
 
-# Sprint 4
+# Sprint 7
 
 ## Reunião
 
