@@ -56,14 +56,13 @@ Eduardo Lima | Desenvolvedor  |
 **Nome** | **Presente?** |
 ---------|------------|
 Gustavo Lopes | :white_check_mark: |
-Mateus Andrade | :white_check_mark:  |
-Felipe Osório | :white_check_mark:  |
+Mateus Andrade | :x:  |
+Felipe Osório | :x:  |
 Harrison Pedro | :white_check_mark:  |
 Guilherme Sant'Ana | :white_check_mark:  |
 Filipe Toyoshima | :white_check_mark:  |
-Andrew Lucas | :x:  |
+Andrew Lucas | :white_check_mark:  |
 Lucas Vitor | :white_check_mark:  |
-William Almeida | :x: |
-João Pedro | :x:  |
-Gabriel Alves | :x:  |
-Eduardo Lima | :white_check_mark:  |
+William Almeida | :white_check_mark: |
+João Pedro | :white_check_mark:  |
+Gabriel Alves | :white_check_mark:  | 
