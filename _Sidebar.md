@@ -33,7 +33,7 @@
 
 * Sprint 6
    - [Planejamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Sprint-6-planejamento)
-   - [Resultados](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Sprint-6)  
+   - [Resultados](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Sprint-6-Resultados)  
 
 * Sprint 7
    - [Planejamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Sprint-7-Planejamento)
