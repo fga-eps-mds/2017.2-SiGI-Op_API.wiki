@@ -45,14 +45,15 @@ Eduardo Lima | Desenvolvedor  |
 
 **Issue** | **História** | **Pontuação** |
 :--|---|:-:|
+\#122 |[Mostrar as conexões entre os componentes do mapa](https://github.com/fga-gpp-mds/2017.2-sigi-op_api/issues/122)| 8 |
 \#134 |[Realizar processos de criação de site](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/134)| 8 |
 \#135 |[Refatorar necessidade de alguns atributos.](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/135)| 3 |
 \#137 |[Criar barra superior](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/137)| 1 |
 \#138 |[Página de perfil do usuário](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/138)| 2 |
 \#139 |[Deploy Contínuo](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/139)| 3 |
-\#140 |[Iniciar sessão deslogado](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/140)||
+\#140 |[Iniciar sessão deslogado](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/140)|2|
 \#141 |[Corrigir Erros acusados pelo Pylint ](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/141)| 3 |
-||**Total de Pontos**|**20**|
+||**Total de Pontos**|**30**|
 
 ## Quadro de Presença
 
