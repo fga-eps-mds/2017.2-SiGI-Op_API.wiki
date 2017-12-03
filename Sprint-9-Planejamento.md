@@ -65,5 +65,5 @@ Filipe Toyoshima | :white_check_mark:  |
 Andrew Lucas | :white_check_mark:  |
 Lucas Vitor | :white_check_mark:  |
 William Almeida | :white_check_mark: |
-João Pedro | :x: :  |
+João Pedro | :x:  |
 Gabriel Alves | :x:  | 
