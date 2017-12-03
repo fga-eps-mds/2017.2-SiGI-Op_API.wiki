@@ -49,7 +49,7 @@ Eduardo Lima | Desenvolvedor  |
 \#155 |[Gerar Relatório](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/155)| 8 |
 \#159 |[CRUD de Fabricantes e modelos DGO](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/159)| 5 |
 \#152 |[Alterar estilo da fonte](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/152)| 2 |
-||**Total de Pontos novos**|** 36 **|
+||**Total de Pontos novos**|**36**|
 ||**Total de Pontos**|**46**|
 
 ## Quadro de Presença
