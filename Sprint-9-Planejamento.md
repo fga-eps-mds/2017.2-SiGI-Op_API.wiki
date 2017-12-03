@@ -58,7 +58,7 @@ Eduardo Lima | Desenvolvedor  |
 ---------|------------|
 Gustavo Lopes | :white_check_mark: |
 Mateus Andrade | :white_check_mark:  |
-Felipe Osório | :x:  |
+Felipe Osório | :white_check_mark: :  |
 Harrison Pedro | :white_check_mark:  |
 Guilherme Sant'Ana | :white_check_mark:  |
 Filipe Toyoshima | :white_check_mark:  |
