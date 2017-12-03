@@ -42,14 +42,15 @@ Eduardo Lima | Desenvolvedor  |
 
 **Issue** | **História** | **Pontuação** |
 :--|---|:-:|
-\#122 |[Mostrar as conexões entre os componentes do mapa](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/122)| 8 |
+\#136 |[Processo de criação de contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/136)| 8 |
 \#134 |[Realizar processos de criação de site](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/134)| 8 |
-\#135 |[Refatorar necessidade de alguns atributos.](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/135)| 3 |
-\#150 |[Refatorar busca em tabela](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/150)| 5 |
-\#151 |[Refatorar menu](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/151)| 3 |
-\#152 |[Alterar estilo de fonte](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/152)| 2 |
-\#153 |[Alterar ícones das entidades no mapa](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/153)| 3 |
-||**Total de Pontos**|**32**|
+\#157 |[Cadastro de usuários a partir de grupos.](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/157)| 13 |
+\#158 |[Corrigir urls de requisição](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/158)| 2 |
+\#155 |[Gerar Relatório](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/155)| 8 |
+\#159 |[CRUD de Fabricantes e modelos DGO](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/159)| 5 |
+\#152 |[Alterar estilo da fonte](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/152)| 2 |
+||**Total de Pontos novos**|** 36 **|
+||**Total de Pontos**|**46**|
 
 ## Quadro de Presença
 
