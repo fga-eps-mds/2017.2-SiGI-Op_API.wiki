@@ -47,13 +47,22 @@ A seguir estão descritos os quadros em relação as histórias planejadas para 
 ## Retrospectiva
 
 ### Pontos positivos:
-- 
+- Fez a historia do mapa
+- Conseguiu tempo para o pareamento
 
 ### Pontos negativos:
-- 
+- Comunicação entre a equipe piorou
+- Provas e trabalhos finais tomando muita a atenção
+- Critério de aceitação das histórias não estão muito visíveis, e se agravou muito nas duas ultimas sprints. 
+- EVM desatualizada
+- Falta de proatividade e produtividade
+- Membros não estão justificando a ausência dos ritos do Scrum
 
 ### Pontos a melhorar:
-- 
+- Aumentar em 200% a produtividade
+- Passar a colocar os criterios de aceitacao nas issues
+- Descrever melhor as User Story
+- Pessoal ser mais proativos, pois muitos apenas esperam alguém falar o que tem que ser feito 
 
 ## Cobertura de testes
 
