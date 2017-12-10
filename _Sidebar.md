@@ -2,6 +2,11 @@
 
 <img src="logo_gigacandanga.png" alt="GigaCandanga logo">
 
+---
+
+**Release 2**
+
+- [Resultados](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/resultados-release-2)
 
 ---
 
