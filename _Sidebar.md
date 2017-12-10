@@ -6,7 +6,7 @@
 
 **Release 2**
 
-- [Resultados](https://github.com/fga-gpp-mds/2017.2-Grupo9/wiki/resultados-release-2)
+- [Resultados](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Resultados-da-Release-II)
 
 ---
 
