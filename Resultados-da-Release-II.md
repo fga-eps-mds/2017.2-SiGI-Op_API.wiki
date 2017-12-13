@@ -21,3 +21,5 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cvsv.png)
 ### 3.3.3 Índice de desempenho de custo x Índice de desempenho de prazo  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cpispi.png)
+### 3.3.4 Burndown
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/burndown.png)
