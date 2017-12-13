@@ -45,7 +45,7 @@ A seguir estão descritos os quadros em relação as histórias planejadas para 
 |**Total de Pontos**|**23**|
 
 
-## [Burndown](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API#reports?report=burndown&milestoneId=2944853&showPRs=false)
+## [Burndown](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Sprint-8-Resultados#reports?report=burndown&milestoneId=2954270)
 
 ## [Velocity](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API#reports?report=velocity)
 
