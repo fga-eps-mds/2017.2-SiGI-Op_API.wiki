@@ -43,7 +43,9 @@ A seguir estão descritos os quadros em relação as histórias planejadas para 
 
 ## [Burndown](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/pulls#reports?report=burndown&milestoneId=2923156&showPRs=false)
 
-## [Velocity](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API#reports?report=velocity)
+## Velocity
+
+![Velocity](https://i.imgur.com/NOmDeB2.png)
 
 ## Retrospectiva
 
