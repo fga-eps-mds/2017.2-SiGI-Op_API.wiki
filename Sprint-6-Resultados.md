@@ -68,7 +68,7 @@ TS02 Realizar Deploy do FrontEnd | <ul> <li> __Concluído__ </li> </ul> |
 Nenhuma das histórias teve PR aceito antes do término da Sprint, ocasionando em um Burndown que não caiu. Mas sabe-se que todas as histórias entregues foram enviadas entre o penúltimo e o último dia da Sprint.
 
 ## Velocity
-<img src="https://image.ibb.co/esEGQ6/vel.png" alt="Velocity Sprint 6">
+<img src="https://i.imgur.com/FPt18zI.png" alt="Velocity Sprint 6">
 
 ## Retrospectiva
 ### Pontos negativos:
