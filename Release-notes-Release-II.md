@@ -27,6 +27,7 @@
 - [x] Apontar destinos de conexões entre fibras
 - [x] Identificar defeitos por rompimento de trecho de cabo
 
-# Funcionalidades Adicionadas
+# Funcionalidades Adicionadas Concluídas
 - [x] Mostrar componentes no mapa
 - [x] Gerar relatório das estruturas
+- [x] Processo de criação de Contatos
