@@ -48,7 +48,7 @@ __Pontos entregues: 30/44__ <p align = "justify">Foi planejado inicialmente para
 
 ## Velocity
 
-![Velocity](https://i.imgur.com/5nRym0n.png)
+![Velocity](https://i.imgur.com/JqI2ugE.png)
 
 ## Retrospectiva
 
