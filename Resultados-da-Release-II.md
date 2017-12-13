@@ -14,6 +14,7 @@
 # 3 EVM
 ## 3.1 Avaliação da EVM 
 ## 3.2 Dados das Iterações  
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/dados1evm.png)
 ## 3.3 Gráficos  
 ### 3.3.1 Valor Planejado x Custo Real X Valor Agregado  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/pvacev.png)
