@@ -1,0 +1,24 @@
+# Funcionalidades Concluídas
+
+- [x] Manter usuário
+- [x] Manter IPAs
+- [x] Manter Contatos
+- [x] Mostrar componentes no mapa
+- [x] Gerar relatório das estruturas
+- [x] Manter doenças
+- [x] Manter IPas
+- [x] Manter Contatos
+- [x] Manter Sites
+- [x] Manter Nobreaks
+- [x] Manter Switches
+- [x] Manter Slots dos Switches
+- [x] Manter Portas dos Slots
+- [x] Manter Portas dos DGOs
+- [x] Manter Segmentos
+- [x] Manter Uplink
+- [x] Manter Reservas Técnicas
+- [x] Manter Caixa Subterrânea
+- [x] Manter Caixa de Emenda
+- [x] Manter Trechos de Cabo
+- [x] Manter Cabos de Acesso
+- [x] Manter Tubelooses
