@@ -5,6 +5,7 @@
 ---
 
 **Release 2**
+- [Apresentação]()
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Planejamento-da-Release-II)
 - [Resultados](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Resultados-da-Release-II)
 - [Release notes](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/wiki/Release-notes-Release-II)
