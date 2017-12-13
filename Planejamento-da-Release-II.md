@@ -27,6 +27,17 @@
 * O Product Owner representou a visão do cliente sobre o produto que estava sendo construido. Durante a R2 esse papel foi assumido pelo próprio cliente.
 
 # RoadMap  
+| Sprint| **User Stories** |
+|-----------|-----------|
+| Sprint 1 | US01 - Backend Manter Nobreaks |
+| Sprint 2 | US |
+| Sprint 3 | US |
+| Sprint 4 | US |
+| Sprint 5 | US |
+| Sprint 6 | US |
+| Sprint 7 | US |
+| Sprint 8 | US |
+| Sprint 9 | US |
 # Quadro de conhecimentos
 ## Antes  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentoAntes.png)  
