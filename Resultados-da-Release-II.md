@@ -1,3 +1,9 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+13/12/2017 | 0.1      | Criação do documento | Guilherme Sant'Ana, Gustavo Lopes
+
 1.[Indicadores de Qualidade do Processo](#1-indicadores-de-qualidade-do-processo)  
 2.[Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)  
 3.[EVM](#3-evm)  
