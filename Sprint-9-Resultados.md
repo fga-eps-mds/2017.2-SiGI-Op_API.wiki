@@ -53,5 +53,7 @@ A seguir estão descritos os quadros em relação as histórias planejadas para 
 
 ## Retrospectiva
 
+![Restrospectiva](https://i.imgur.com/gIqJQPo.png)
+
 ## Cobertura de testes
 
