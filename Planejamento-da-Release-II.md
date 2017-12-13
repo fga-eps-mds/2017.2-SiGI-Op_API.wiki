@@ -28,6 +28,7 @@
 
 # RoadMap  
 # Quadro de conhecimentos
-## Antes
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/Conhecimentos1.png)  
+## Antes  
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentoAntes.png)  
 ## Depois  
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentosDepois.png)  
