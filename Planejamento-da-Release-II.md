@@ -26,18 +26,63 @@
 ## Product Owner
 * O Product Owner representou a visão do cliente sobre o produto que estava sendo construido. Durante a R2 esse papel foi assumido pelo próprio cliente.
 
-# RoadMap  
-| Sprint| **User Stories** |
-|-----------|-----------|
-| Sprint 1 | US01 - Backend Manter Nobreaks |
-| Sprint 2 | US |
-| Sprint 3 | US |
-| Sprint 4 | US |
-| Sprint 5 | US |
-| Sprint 6 | US |
-| Sprint 7 | US |
-| Sprint 8 | US |
-| Sprint 9 | US |
+# Backlog 
+* Este backlog refere-se as **userstories** alocadas para serem desenvolvidas na R2.  
+
+| **User Stories** & **Technical Story**| Descrição|  
+|-----------|-----------|  
+US01| Backend Manter Nobreaks |  
+Us01| Front end Manter NoBreaks|
+US02|  Backend Manter Geradores|
+Us02| Front end Manter Geradores|
+US03|  Backend Manter Switches|
+Us03| Front end Manter Switches
+US04| Manter Slots do Switches (Back end)
+US04| Manter Slots do Switches (Front end)
+US08| Front-end Segmentos|
+US09| Manter Postes - Frontend|
+US10| Manter trechos de cabo - Frontend|
+US11| Manter cabos de acesso - Frontend|
+US14| Manter jumpers - Frontend
+US20| Restringir acesso de funcionalidades para usuários não logados|
+US25| Automatizar a criação de portas DGO - Backend|
+Us25| Porta DGO - front
+US26| Administrador cadastrar perfis de usuario
+US27| Manter Gbic - Frontend |
+US28| Manter jumpers - Backend
+US30| Manter cabos de acesso - Backend
+US31| Manter trechos de cabo - Backend
+US32| Mostrar componentes da rede no mapa
+US33| Incluir o mapa na aplicação
+US34| Mostrar as conexões entre os componentes do mapa
+US35| Colocar campo de busca em todas as tabelas (front-end)
+US36| Paginacao
+US37| Aumentar fonte do layout
+US38| Criar grupos de usuarios
+US39| Refatorar menu
+US40| Alterar estilo de fonte
+US41| Alterar ícones das entidades no mapa
+US42| Gerar relatório
+US43| Realizar processos de criação de site
+US44| Página de perfil do usuário
+US45| Cadastro de Usuarios a partir de Grupos
+US46| CRUD de Fabricantes e ModeloDGO
+US47| Processo de criacao de Contatos
+US48| Criar barra superior
+US49| Iniciar sessão deslogado
+TS01| Validar os campos dos inputs
+TS02| Deploy Backend|
+TS02| Realizar Deploy Frontend
+TS03| Deploy Contínuo
+TS04| Docker-BackEnd|
+TS05| Refatoracao
+TS07| Testes de aceitação 1
+TS08| Refatorar busca em tabela
+TS09| Corrigir Erros acusados pelo Pylint
+TS10| Corrigir urls de requisição
+
+
+
 # Quadro de conhecimentos
 ## Antes  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentoAntes.png)  
