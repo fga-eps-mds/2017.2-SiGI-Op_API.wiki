@@ -1,3 +1,9 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+01/10/2017 | 0.1      | Criação do documento | Guilherme Sant'Ana  
+
 # Rituais
 * Este tópico refere-se aos rituais planejamento, revisão e restrospectiva, que fazem parte da metodologia de desenvolvimento scrum, executados pelo time durante o processo de desenvolvimento.
 
