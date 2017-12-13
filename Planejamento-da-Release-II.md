@@ -43,7 +43,13 @@ US08| Front-end Segmentos|
 US09| Manter Postes - Frontend|
 US10| Manter trechos de cabo - Frontend|
 US11| Manter cabos de acesso - Frontend|
+US12| Manter Incidentes
 US14| Manter jumpers - Frontend
+US15| Identificar defeitos por queda de concentrador
+US16| Identificar fibras fundidas
+US17| Detalhar cabos de segmento
+US18| Visualizar destino de conexão entre fibras
+US19| Identificar defeitos por rompimento de trecho de cabo
 US20| Restringir acesso de funcionalidades para usuários não logados|
 US25| Automatizar a criação de portas DGO - Backend|
 Us25| Porta DGO - front
