@@ -13,6 +13,6 @@
 ### 3.4.1 Valor Planejado x Custo Real X Valor Agregado  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/pvacev.png)
 ### 3.4.2 Variação de Custo x Variação de Prazo  
-![](https://docs.google.com/spreadsheets/d/e/2PACX-1vTadRZB6GhAx_w6u9_BrgEmXClu-_dHcv1t1p-4ZWUJJZw3bGEvaew2mWVOjBc9ZKzyriFHWnpyMdc1/pubchart?oid=2042917105&format=interactive)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cvsv.png)
 ### 3.4.3 Índice de desempenho de custo x Índice de desempenho de prazo  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cpispi.png)
