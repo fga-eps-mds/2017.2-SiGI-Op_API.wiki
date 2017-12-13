@@ -1,12 +1,7 @@
 # Funcionalidades Concluídas
 
-- [x] Manter usuário
+- [x] Manter Usuário
 - [x] Manter IPAs
-- [x] Manter Contatos
-- [x] Mostrar componentes no mapa
-- [x] Gerar relatório das estruturas
-- [x] Manter doenças
-- [x] Manter IPas
 - [x] Manter Contatos
 - [x] Manter Sites
 - [x] Manter Nobreaks
@@ -21,4 +16,17 @@
 - [x] Manter Caixa de Emenda
 - [x] Manter Trechos de Cabo
 - [x] Manter Cabos de Acesso
-- [x] Manter Tubelooses
+- [x] Manter Tubelooses  
+
+# Funcionalidades excluídas
+
+- [x] Manter Incidentes
+- [x] Identificar defeitos por queda de concentrador
+- [x] Identificar fibras fundidas
+- [x] Detalhas cabos de segmentos
+- [x] Apontar destinos de conexões entre fibras
+- [x] Identificar defeitos por rompimento de trecho de cabo
+
+# Funcionalidades Adicionadas
+- [x] Mostrar componentes no mapa
+- [x] Gerar relatório das estruturas
