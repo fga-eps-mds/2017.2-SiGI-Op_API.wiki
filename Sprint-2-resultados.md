@@ -46,7 +46,7 @@ __Pontos entregues: 31/37__
 
 ## Velocity
 
-![Velocity](https://i.imgur.com/D7MWbF3.png)
+![Velocity](https://i.imgur.com/wYPfl0f.png)
 
 ## Retrospectiva
 
