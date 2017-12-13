@@ -38,7 +38,7 @@ US27 | <ul> <li> Back-end: __Concluído__ </li> <li> Front-end: __Concluído__</
 US25 | <ul> <li> __Não Concluído__ </li> </ul> |
 TS02 | <ul> <li> __Não Concluído__ </li> </ul> |
 
-__Pontos entregues: 28/37__
+__Pontos entregues: 31/37__
 
 ## Burndown
 
