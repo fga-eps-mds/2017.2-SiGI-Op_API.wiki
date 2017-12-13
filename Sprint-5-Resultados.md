@@ -44,7 +44,7 @@ __Pontos entregues: 14/23__
 
 ## Velocity
 
-<img src="velocity_sprint5.png" alt="Velocity Sprint 5">
+<img src="https://i.imgur.com/XUVFL08.png" alt="Velocity Sprint 5">
 
 ## Retrospectiva
 
