@@ -29,15 +29,20 @@ William Almeida | :x: | :white_check_mark: | :white_check_mark: | :x: | :white_c
 A seguir estão descritos os quadros em relação as histórias planejadas para a Sprint.
 
 **Issue** | **História** | **Pontuação** | **Status** |
-:--|---|:-:|:-:|
-\#122 |[Mostrar as conexões entre os componentes do mapa](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/122)| 8 | __Concluído__ |
-\#134 |[Realizar processos de criação de site](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/134)| 8 |  __Não Concluído__ |
-\#135 |[Refatorar necessidade de alguns atributos.](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/135)| 3 | __Concluído__ |
-\#150 |[Refatorar busca em tabela](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/150)| 5 | __Concluído__ |
-\#151 |[Refatorar menu](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/151)| 3 | __Concluído__ |
-\#152 |[Alterar estilo de fonte](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/152)| 2 | __Não Concluído__ |
-\#153 |[Alterar ícones das entidades no mapa](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/153)| 3 | __Concluído__ |
-||**Total de Pontos**|**22**|
+:--|---|---|:-:|
+\#136 |[Processo de criação de contatos](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/136)| 8 | **Concluída** |
+\#134 |[Realizar processos de criação de site](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/134)| 8 | **Não concluída**|
+\#157 |[Cadastro de usuários a partir de grupos.](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/157)| 13 | **Não concluída**|
+\#158 |[Corrigir urls de requisição](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/158)| 2 | **Não concluída**|
+\#155 |[Gerar Relatório](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/155)| 8 |**Concluída** |
+\#159 |[CRUD de Fabricantes e modelos DGO](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/159)| 5 | **Concluída** |
+\#152 |[Alterar estilo da fonte](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API/issues/152)| 2 |**Concluída** |
+
+-- | -- |
+---------|------------|
+|**Total de Pontos planejados feitos**|**21**|
+|**Total de Pontos adicionados feitos**|**2**|
+|**Total de Pontos**|**23**|
 
 
 ## [Burndown](https://github.com/fga-gpp-mds/2017.2-SiGI-Op_API#reports?report=burndown&milestoneId=2944853&showPRs=false)
