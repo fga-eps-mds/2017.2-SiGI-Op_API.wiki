@@ -15,7 +15,7 @@ Gustavo Lopes | :white_check_mark: | :white_check_mark: | :white_check_mark: | :
 Harrison Pedro | :white_check_mark:  |:x: | :white_check_mark:  | :white_check_mark: | :white_check_mark:| :x: | :white_check_mark: | :white_check_mark: |:white_check_mark: |:white_check_mark:|
 Guilherme Sant'Ana | :x: | :x: | :white_check_mark: |:white_check_mark:| :x:|:x: | :x: |:white_check_mark:|:white_check_mark:|:white_check_mark:
 Felipe Osório | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |:white_check_mark:|:white_check_mark: |:white_check_mark: |:white_check_mark: |
-Mateus Andrade | :x: | :x: | :white_check_mark: |:white_check_mark: | :x: | :white_check_mark: | :white_check_mark:|:white_check_mark: |:white_check_mark: |:white_check_mark: |
+Mateus Andrade | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: | :x: | :white_check_mark: | :white_check_mark:|:white_check_mark: |:white_check_mark: |:white_check_mark: |
 Filipe Toyoshima | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |:white_check_mark: |:white_check_mark: |:white_check_mark: |
 Gabriel Alves |:white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:|:white_check_mark: |:white_check_mark: |:white_check_mark: |
 Lucas Vitor | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: |:white_check_mark: |:white_check_mark: |
