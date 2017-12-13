@@ -25,3 +25,9 @@
 * Se encaixavam no time de desenvolvimentos os integrantes de **GPP** e **MDS** que não possuiam o papel de scrum master. Estes tinham somente a tarefa de desenvolver uma **userstory** em tempo hábil 
 ## Product Owner
 * O Product Owner representou a visão do cliente sobre o produto que estava sendo construido. Durante a R2 esse papel foi assumido pelo próprio cliente.
+
+# RoadMap  
+# Quadro de conhecimentos
+## Antes
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/Conhecimentos1.png)  
+## Depois  
