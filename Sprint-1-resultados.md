@@ -48,7 +48,7 @@ __Pontos entregues: 23/49__
 
 ## Velocity
 
-![Velocity](https://i.imgur.com/gmxjEnL.png)
+![Velocity](https://i.imgur.com/A1qfUfJ.png)
 
 O velocity da Sprint 1 foi de 23 pontos, a evolução desse valor vai ser visualizado ao decorrer das sprints futuras.
 
