@@ -61,6 +61,3 @@ A cobertura do back-end pode ser vista [aqui](https://coveralls.io/builds/146294
 Pode-se observar que a mesma continua em torno dos 98%.
 
 A cobertura do front-end continua por volta dos 30%, esta pode ser observada clicando neste [link](https://coveralls.io/builds/14588121). A meta é aumentar essa cobertura de forma que os métodos de requisição estejam testados até o dia da entrega.
-
-## Qualidade do código
-
