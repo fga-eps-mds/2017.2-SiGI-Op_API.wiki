@@ -13,7 +13,8 @@
 
 # 3 EVM
 ## 3.1 Avaliação da EVM 
-* É possível observar no gráfico 3.3.1 referente a valor planejado x valor agregado, sendo que o valor agregado representa o que realmente foi entregue na sprint, que existe uma diferença de entre os dois valores, esse fenômeno ocorreu pois, muitas __user stories__ não foram concluídas o que, por consequência, gerou um resultado abaixo do esperado.
+* É possível observar no gráfico 3.3.1 referente a **Valor planejado x Valor agregado**, que existe uma diferença de entre os valores agregado e planejado, esse fenômeno se dá pelo fato da equipe sempre estar com pendências ao término das sprints, de forma que a linha do valor agregado nunca acompanhasse o valor planejado.
+
 ## 3.2 Dados das Iterações  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/dados1evm.png)
 ## 3.3 Gráficos  
