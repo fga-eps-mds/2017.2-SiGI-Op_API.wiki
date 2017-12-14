@@ -23,7 +23,7 @@
 # Daily
 * Todas as dailys do time forma realizadas utilizando a ferramenta de comunicação slack, com exceção de alguns dias da semana, como terça-feira e quinta-feira, em que algumas dailys foram realizadas presencialmente após a aula de **MDS**.
 
-# Papeis
+# Papéis
 * Este tópico visa explicar quais papéis foram assumindos pelos integrantes das equipes de **GPP** e **MDS** durante o desenvolvimento do software.
 ## Scrum Master
 * O Scrum Master desempenhava funções com auxiliar integrantes com dificuldades nas resoluções das US, quando possível, manter o time fiel no cumprimento dos rituais propostos pela metodologia de desenvolvimento, documentar o planejamento e o resultado da sprint e desenvolver uma **userstory**.
