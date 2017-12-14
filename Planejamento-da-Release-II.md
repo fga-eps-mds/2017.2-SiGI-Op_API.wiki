@@ -17,8 +17,8 @@
 | 07/11 | 15:50 | Presencial | Revisão e retrospectiva da sprint 5 e Planejamento da sprint 6 |
 | 14/11 | 15:50 | Presencial | Revisão e retrospectiva da sprint 6 e Planejamento da Sprint 7 |
 | 22/11 | 21:00 | Não presencial | Revisão e retrospectiva da sprint 7 e Planejamento da Sprint 8 |
-| 29/11 | 21:00 | Presencial  | Revisão e retrospectiva da sprint 8 e Planejamento da Sprint 9 |
-| 09/12 | 21:00 | Presencial  | Revisão e retrospectiva da sprint 9|
+| 29/11 | 21:00 | Não presencial  | Revisão e retrospectiva da sprint 8 e Planejamento da Sprint 9 |
+| 09/12 | 21:00 | Não presencial  | Revisão e retrospectiva da sprint 9|
 
 # Daily
 * Todas as dailys do time forma realizadas utilizando a ferramenta de comunicação slack, com exceção de alguns dias da semana, como terça-feira e quinta-feira, em que algumas dailys foram realizadas presencialmente após a aula de **MDS**.
