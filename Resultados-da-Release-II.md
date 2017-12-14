@@ -25,8 +25,9 @@
 # 2. Indicadores de Qualidade do Código
 
 # 3. EVM
-## 3.1. Avaliação da EVM 
-* É possível observar no gráfico 3.3.1 referente a **Valor planejado x Valor agregado**, que existe uma diferença de entre os valores agregado e planejado, esse fenômeno se dá pelo fato da equipe sempre estar com pendências ao término das sprints, de forma que a linha do valor agregado nunca acompanhasse o valor planejado.
+Para a utilização da EVM em metodologias ágeis, foram necessárias algumas mudanças da EVM comumente utilizada em modelos tradicionais. Como por exemplo, o cálculo de esforço é dado pelos pontos das User Stories realizadas e não das horas trabalhadas.
+## 3.1. Avaliação da EVM
+* É possível observar no gráfico 3.3.1 referente a **Valor planejado x Valor agregado**, que o Real Acumulado e o Planejado Acumulado possui o mesmo valor durante toda a Release, pelo motivo de que o cálculo é feito a partir do valor da sprint e não dos pontos planejados. Logo é fácil observar que a linha do valor agregado difere da linha do valor planejado, pois esse fenômeno se dá pelo fato da equipe sempre estar com pendências ao término das sprints, de forma que a linha do valor agregado nunca acompanhasse o valor planejado.
 
 ## 3.2. Dados das Iterações  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/dados1evm.png)
