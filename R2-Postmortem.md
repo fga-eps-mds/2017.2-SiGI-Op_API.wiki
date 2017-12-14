@@ -43,12 +43,19 @@ Outro questionário foi realizado antes da R2 e foram encontrados os seguintes v
 
 ### Pontos Fortes
 
-* 
+* Aumento de portfólio
+* Aprendizado de novas tecnologias
+* Mais experiência com a metodologia ágil
+* Interação com cliente real
 
 ### Pontos Fracos
 
-*
+* Pouco empenho de alguns integrantes da equipe
+* Muita pendência técnica entre as sprints
+
  
 ### Aprendizado para projetos futuros
 
-* 
+* Não deixar as histórias para o FDS
+* Realizar o tracking de métricas desde o início do desenvolvimento
+* A comunicação entre o time é uma das principais características para levar ao sucesso
