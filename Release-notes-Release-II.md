@@ -5,6 +5,7 @@
 - [x] Manter Contatos
 - [x] Manter Sites
 - [x] Manter Nobreaks
+- [x] Manter Gerador
 - [x] Manter Switches
 - [x] Manter Slots dos Switches
 - [x] Manter Portas dos Slots
