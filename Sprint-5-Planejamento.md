@@ -23,9 +23,9 @@ A reunião se deu na Universidade de Brasília - Campus Gama, no dia 30/10/2017,
 
 **Nome** | **Papel** |
 ---------|------------|
-Guilherme Sant'Ana | Scrum Master |
+Guilherme Sant'Ana | Desenvolvedor |
 Leonardo Lazarte | Product Owner |
-Mateus Andrade | Desenvolvedor  |
+Mateus Andrade | Scrum Master  |
 Felipe Osório | Desenvolvedor  |
 Gustavo Lopes | Desenvolvedor  |
 Harrison Pedro | Desenvolvedor  |

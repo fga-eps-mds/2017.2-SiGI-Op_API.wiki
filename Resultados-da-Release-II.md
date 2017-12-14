@@ -28,6 +28,12 @@ Foi utilizado o Pylint como ferramenta de análise estática para gerar métrica
 
 ![Pylint - API](http://i67.tinypic.com/1pcpea.png)
 
+Em relação a cobertura de testes final, os seguintes links mostram os resultados de front-end e back-end respectivamente.
+
+* [Front-end](https://coveralls.io/github/fga-gpp-mds/2017.2-SiGI-Op?branch=master)
+
+* [Back-end](https://coveralls.io/github/fga-gpp-mds/2017.2-SiGI-Op_API?branch=master)
+
 # 3. EVM
 Para a utilização da EVM em metodologias ágeis, foram necessárias algumas mudanças da EVM comumente utilizada em modelos tradicionais. Como por exemplo, o cálculo de esforço é dado pelos pontos das User Stories realizadas e não das horas trabalhadas.
 ## 3.1. Avaliação da EVM
