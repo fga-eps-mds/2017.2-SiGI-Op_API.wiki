@@ -92,11 +92,3 @@ TS07| Testes de aceitação 1
 TS08| Refatorar busca em tabela
 TS09| Corrigir Erros acusados pelo Pylint
 TS10| Corrigir urls de requisição
-
-
-
-# Quadro de conhecimentos
-## Antes  
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentoAntes.png)  
-## Depois  
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/ConhecimentosDepois.png)  
