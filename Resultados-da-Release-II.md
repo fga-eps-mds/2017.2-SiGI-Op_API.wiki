@@ -40,7 +40,7 @@ Para a utilização da EVM em metodologias ágeis, foram necessárias algumas mu
 ### 3.3.1. Valor Planejado x Custo Real X Valor Agregado  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/pvacev.png)
 ### 3.3.2. Variação de Custo x Variação de Prazo  
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cvsv.png)
+![](https://i.imgur.com/Bat3gAJ.png)
 ### 3.3.3. Índice de desempenho de custo x Índice de desempenho de prazo  
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-SiGI-Op_API/R2/EVM/cpispi.png)
  
