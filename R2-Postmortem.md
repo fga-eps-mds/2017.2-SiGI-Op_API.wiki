@@ -56,6 +56,6 @@ Outro questionário foi realizado antes da R2 e foram encontrados os seguintes v
  
 ### Aprendizado para projetos futuros
 
-* Não deixar as histórias para o FDS
+* Não deixar as histórias para o final de semana
 * Realizar o tracking de métricas desde o início do desenvolvimento
 * A comunicação entre o time é uma das principais características para levar ao sucesso
