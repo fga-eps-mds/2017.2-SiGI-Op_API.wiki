@@ -133,3 +133,11 @@ Functions    : 28% ( 7/25 )
 Lines        : 40% ( 96/240 )
 ================================================================================
 ```
+
+## Métricas
+
+Nesta Sprint foram coletadas as métricas de acordo com o fechamento da tag `v1.5` da API com a ferramenta [Pylint](https://www.pylint.org/), a ferramenta gera métricas de acordo com o PEP8 e outras métricas relacionadas. O projeto do front-end não foram geradas métricas devido as regras serem definidas no momento da compilação se não estiver de acordo o projeto não é compilado e não foram geradas métricas relevantes de acordo com a ferramenta `eslint-metrics`, então será desconsiderada a partir desta sprint a parte do front-end uma vez que o projeto está totalmente de acordo com as regras definidas.
+
+Métricas da API geradas de acordo com a tag `v1.5`
+
+Your code has been rated at 5.08/10 (previous run: 9.63/10, -4.55)
