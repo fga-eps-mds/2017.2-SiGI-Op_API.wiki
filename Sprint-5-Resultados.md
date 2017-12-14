@@ -140,4 +140,6 @@ Nesta Sprint foram coletadas as métricas de acordo com o fechamento da tag `v1.
 
 Métricas da API geradas de acordo com a tag `v1.5`
 
+```
 Your code has been rated at 5.08/10 (previous run: 9.63/10, -4.55)
+```
