@@ -24,6 +24,10 @@
 
 # 2. Indicadores de Qualidade do Código
 
+Foi utilizado o Pylint como ferramenta de análise estática para gerar métricas na API, pelos motivos apresentados nos resultados das sprints anteriores não consideramos métricas para o front-end, visto que de acordo com a ferramenta utilizada não estávamos gerando ofensa.
+
+![Pylint - API](http://i67.tinypic.com/1pcpea.png)
+
 # 3. EVM
 Para a utilização da EVM em metodologias ágeis, foram necessárias algumas mudanças da EVM comumente utilizada em modelos tradicionais. Como por exemplo, o cálculo de esforço é dado pelos pontos das User Stories realizadas e não das horas trabalhadas.
 ## 3.1. Avaliação da EVM
